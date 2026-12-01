@@ -1,0 +1,482 @@
+[
+  {
+    "state": "after",
+    "route": "/",
+    "viewport": 1920,
+    "title": "Corpverse UAE — Corporate Sports & Tournaments, Dubai",
+    "h1": "Play foryour company.",
+    "width": 1920,
+    "height": 16911,
+    "internal": false
+  },
+  {
+    "state": "after",
+    "route": "/",
+    "viewport": 1440,
+    "title": "Corpverse UAE — Corporate Sports & Tournaments, Dubai",
+    "h1": "Play foryour company.",
+    "width": 1440,
+    "height": 15608,
+    "internal": false
+  },
+  {
+    "state": "after",
+    "route": "/",
+    "viewport": 820,
+    "title": "Corpverse UAE — Corporate Sports & Tournaments, Dubai",
+    "h1": "Play foryour company.",
+    "width": 820,
+    "height": 18450,
+    "internal": false
+  },
+  {
+    "state": "after",
+    "route": "/",
+    "viewport": 390,
+    "title": "Corpverse UAE — Corporate Sports & Tournaments, Dubai",
+    "h1": "Play foryour company.",
+    "width": 390,
+    "height": 19143,
+    "internal": false
+  },
+  {
+    "state": "after",
+    "route": "/tournaments",
+    "viewport": 1920,
+    "title": "Tournaments — Corpverse UAE",
+    "h1": "Tournaments",
+    "width": 1920,
+    "height": 3739,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments",
+    "viewport": 1440,
+    "title": "Tournaments — Corpverse UAE",
+    "h1": "Tournaments",
+    "width": 1440,
+    "height": 3238,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments",
+    "viewport": 820,
+    "title": "Tournaments — Corpverse UAE",
+    "h1": "Tournaments",
+    "width": 820,
+    "height": 3462,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments",
+    "viewport": 390,
+    "title": "Tournaments — Corpverse UAE",
+    "h1": "Tournaments",
+    "width": 390,
+    "height": 3582,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/padel-cup-5",
+    "viewport": 1920,
+    "title": "Padel Cup 5.0 — Corpverse UAE",
+    "h1": "Padel Cup 5.0",
+    "width": 1920,
+    "height": 4055,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/padel-cup-5",
+    "viewport": 1440,
+    "title": "Padel Cup 5.0 — Corpverse UAE",
+    "h1": "Padel Cup 5.0",
+    "width": 1440,
+    "height": 3396,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/padel-cup-5",
+    "viewport": 820,
+    "title": "Padel Cup 5.0 — Corpverse UAE",
+    "h1": "Padel Cup 5.0",
+    "width": 820,
+    "height": 3868,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/padel-cup-5",
+    "viewport": 390,
+    "title": "Padel Cup 5.0 — Corpverse UAE",
+    "h1": "Padel Cup 5.0",
+    "width": 390,
+    "height": 3515,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/padel-cup-4",
+    "viewport": 1920,
+    "title": "Padel Cup 4.0 — Corpverse UAE",
+    "h1": "Padel Cup 4.0",
+    "width": 1920,
+    "height": 4002,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/padel-cup-4",
+    "viewport": 1440,
+    "title": "Padel Cup 4.0 — Corpverse UAE",
+    "h1": "Padel Cup 4.0",
+    "width": 1440,
+    "height": 3320,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/padel-cup-4",
+    "viewport": 820,
+    "title": "Padel Cup 4.0 — Corpverse UAE",
+    "h1": "Padel Cup 4.0",
+    "width": 820,
+    "height": 3846,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/padel-cup-4",
+    "viewport": 390,
+    "title": "Padel Cup 4.0 — Corpverse UAE",
+    "h1": "Padel Cup 4.0",
+    "width": 390,
+    "height": 3476,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/padel-cup-3",
+    "viewport": 1920,
+    "title": "Padel Cup — Edition 3 — Corpverse UAE",
+    "h1": "Padel Cup — Edition 3",
+    "width": 1920,
+    "height": 4083,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/padel-cup-3",
+    "viewport": 1440,
+    "title": "Padel Cup — Edition 3 — Corpverse UAE",
+    "h1": "Padel Cup — Edition 3",
+    "width": 1440,
+    "height": 3381,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/padel-cup-3",
+    "viewport": 820,
+    "title": "Padel Cup — Edition 3 — Corpverse UAE",
+    "h1": "Padel Cup — Edition 3",
+    "width": 820,
+    "height": 3712,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/padel-cup-3",
+    "viewport": 390,
+    "title": "Padel Cup — Edition 3 — Corpverse UAE",
+    "h1": "Padel Cup — Edition 3",
+    "width": 390,
+    "height": 3294,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/season-2",
+    "viewport": 1920,
+    "title": "Season 2.0 — Corpverse UAE",
+    "h1": "Season 2.0",
+    "width": 1920,
+    "height": 3979,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/season-2",
+    "viewport": 1440,
+    "title": "Season 2.0 — Corpverse UAE",
+    "h1": "Season 2.0",
+    "width": 1440,
+    "height": 3303,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/season-2",
+    "viewport": 820,
+    "title": "Season 2.0 — Corpverse UAE",
+    "h1": "Season 2.0",
+    "width": 820,
+    "height": 3640,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/season-2",
+    "viewport": 390,
+    "title": "Season 2.0 — Corpverse UAE",
+    "h1": "Season 2.0",
+    "width": 390,
+    "height": 3217,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/sports-fiesta-cricket-cup",
+    "viewport": 1920,
+    "title": "Sports Fiesta & Cricket Cup — Corpverse UAE",
+    "h1": "Sports Fiesta & Cricket Cup",
+    "width": 1920,
+    "height": 4055,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/sports-fiesta-cricket-cup",
+    "viewport": 1440,
+    "title": "Sports Fiesta & Cricket Cup — Corpverse UAE",
+    "h1": "Sports Fiesta & Cricket Cup",
+    "width": 1440,
+    "height": 3360,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/sports-fiesta-cricket-cup",
+    "viewport": 820,
+    "title": "Sports Fiesta & Cricket Cup — Corpverse UAE",
+    "h1": "Sports Fiesta & Cricket Cup",
+    "width": 820,
+    "height": 3770,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/tournaments/sports-fiesta-cricket-cup",
+    "viewport": 390,
+    "title": "Sports Fiesta & Cricket Cup — Corpverse UAE",
+    "h1": "Sports Fiesta & Cricket Cup",
+    "width": 390,
+    "height": 3328,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/for-companies",
+    "viewport": 1920,
+    "title": "For Companies — Corpverse UAE",
+    "h1": "For companies",
+    "width": 1920,
+    "height": 6573,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/for-companies",
+    "viewport": 1440,
+    "title": "For Companies — Corpverse UAE",
+    "h1": "For companies",
+    "width": 1440,
+    "height": 6046,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/for-companies",
+    "viewport": 820,
+    "title": "For Companies — Corpverse UAE",
+    "h1": "For companies",
+    "width": 820,
+    "height": 6214,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/for-companies",
+    "viewport": 390,
+    "title": "For Companies — Corpverse UAE",
+    "h1": "For companies",
+    "width": 390,
+    "height": 7714,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/about",
+    "viewport": 1920,
+    "title": "About — Corpverse UAE",
+    "h1": "About us",
+    "width": 1920,
+    "height": 6566,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/about",
+    "viewport": 1440,
+    "title": "About — Corpverse UAE",
+    "h1": "About us",
+    "width": 1440,
+    "height": 5850,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/about",
+    "viewport": 820,
+    "title": "About — Corpverse UAE",
+    "h1": "About us",
+    "width": 820,
+    "height": 5875,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/about",
+    "viewport": 390,
+    "title": "About — Corpverse UAE",
+    "h1": "About us",
+    "width": 390,
+    "height": 6221,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/media",
+    "viewport": 1920,
+    "title": "Media — Corpverse UAE",
+    "h1": "Media",
+    "width": 1920,
+    "height": 6215,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/media",
+    "viewport": 1440,
+    "title": "Media — Corpverse UAE",
+    "h1": "Media",
+    "width": 1440,
+    "height": 5077,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/media",
+    "viewport": 820,
+    "title": "Media — Corpverse UAE",
+    "h1": "Media",
+    "width": 820,
+    "height": 6887,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/media",
+    "viewport": 390,
+    "title": "Media — Corpverse UAE",
+    "h1": "Media",
+    "width": 390,
+    "height": 7604,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/contact",
+    "viewport": 1920,
+    "title": "Contact — Corpverse UAE",
+    "h1": "Get in touch",
+    "width": 1920,
+    "height": 3335,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/contact",
+    "viewport": 1440,
+    "title": "Contact — Corpverse UAE",
+    "h1": "Get in touch",
+    "width": 1440,
+    "height": 3051,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/contact",
+    "viewport": 820,
+    "title": "Contact — Corpverse UAE",
+    "h1": "Get in touch",
+    "width": 820,
+    "height": 3498,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/contact",
+    "viewport": 390,
+    "title": "Contact — Corpverse UAE",
+    "h1": "Get in touch",
+    "width": 390,
+    "height": 4018,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/route-that-does-not-exist",
+    "viewport": 1920,
+    "title": "Not found — Corpverse UAE",
+    "h1": "Out of court",
+    "width": 1920,
+    "height": 1935,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/route-that-does-not-exist",
+    "viewport": 1440,
+    "title": "Not found — Corpverse UAE",
+    "h1": "Out of court",
+    "width": 1440,
+    "height": 1632,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/route-that-does-not-exist",
+    "viewport": 820,
+    "title": "Not found — Corpverse UAE",
+    "h1": "Out of court",
+    "width": 820,
+    "height": 1974,
+    "internal": true
+  },
+  {
+    "state": "after",
+    "route": "/route-that-does-not-exist",
+    "viewport": 390,
+    "title": "Not found — Corpverse UAE",
+    "h1": "Out of court",
+    "width": 390,
+    "height": 1721,
+    "internal": true
+  }
+]

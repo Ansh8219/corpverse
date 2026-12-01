@@ -1,0 +1,421 @@
+{
+  "section": "JournalIndex_sec__Sd8To",
+  "rect": [
+    0,
+    14813.6,
+    820,
+    1505
+  ],
+  "style": {
+    "display": "block",
+    "position": "static",
+    "top": "auto",
+    "zIndex": "auto",
+    "gridTemplateColumns": "none",
+    "gap": "normal",
+    "padding": "0px 32.8px 96px",
+    "margin": "0px",
+    "fontFamily": "forma-djr-text, \"RC Text Repli\", Arial, sans-serif",
+    "fontSize": "17px",
+    "fontWeight": "400",
+    "lineHeight": "27.2px",
+    "letterSpacing": "normal",
+    "textTransform": "none",
+    "color": "rgb(18, 18, 15)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderRadius": "0px",
+    "cursor": "auto"
+  },
+  "elements": [
+    {
+      "class": "JournalIndex_head__fM_H0",
+      "tag": "DIV",
+      "rect": [
+        32.8,
+        14813.6,
+        754.4,
+        77
+      ],
+      "style": {
+        "display": "flex",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "32px",
+        "padding": "0px 0px 32px",
+        "margin": "0px 0px 32.8px",
+        "fontFamily": "forma-djr-text, \"RC Text Repli\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "27.2px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "auto"
+      }
+    },
+    {
+      "class": "JournalIndex_h2__OSNTB",
+      "tag": "H2",
+      "rect": [
+        32.8,
+        14816.7,
+        158.9,
+        40.9
+      ],
+      "style": {
+        "display": "block",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-display, \"RC Display Repli\", Arial, sans-serif",
+        "fontSize": "25.6px",
+        "fontWeight": "500",
+        "lineHeight": "40.96px",
+        "letterSpacing": "-0.512px",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "auto"
+      }
+    },
+    {
+      "class": "JournalIndex_more__9r0mR",
+      "tag": "A",
+      "rect": [
+        681,
+        14813.6,
+        106.2,
+        44
+      ],
+      "style": {
+        "display": "flex",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-text, \"RC Text Repli\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "600",
+        "lineHeight": "27.2px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "pointer"
+      }
+    },
+    {
+      "class": "JournalIndex_list__vQTVZ",
+      "tag": "OL",
+      "rect": [
+        32.8,
+        14923.4,
+        754.4,
+        1299.2
+      ],
+      "style": {
+        "display": "grid",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "361.203px 361.203px",
+        "gap": "64px 32px",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-text, \"RC Text Repli\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "27.2px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "auto"
+      }
+    },
+    {
+      "class": "JournalIndex_card__fDsHV",
+      "tag": "LI",
+      "rect": [
+        32.8,
+        14963.4,
+        361.2,
+        629.6
+      ],
+      "style": {
+        "display": "list-item",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-text, \"RC Text Repli\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "27.2px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "auto"
+      }
+    },
+    {
+      "class": "JournalIndex_link__M01Gf",
+      "tag": "A",
+      "rect": [
+        32.8,
+        14963.4,
+        361.2,
+        629.6
+      ],
+      "style": {
+        "display": "grid",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "361.203px",
+        "gap": "14.4px",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-text, \"RC Text Repli\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "27.2px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "pointer"
+      }
+    },
+    {
+      "class": "JournalIndex_frame__l9S9G",
+      "tag": "DIV",
+      "rect": [
+        32.8,
+        14963.4,
+        361.2,
+        451.5
+      ],
+      "style": {
+        "display": "block",
+        "position": "relative",
+        "top": "0px",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-text, \"RC Text Repli\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "27.2px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgb(230, 221, 206)",
+        "borderRadius": "4px",
+        "cursor": "pointer"
+      }
+    },
+    {
+      "class": "JournalIndex_img__m4OWD",
+      "tag": "IMG",
+      "rect": [
+        32.8,
+        14963.4,
+        361.2,
+        451.5
+      ],
+      "style": {
+        "display": "block",
+        "position": "absolute",
+        "top": "0px",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-text, \"RC Text Repli\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "27.2px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgba(0, 0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "pointer"
+      }
+    },
+    {
+      "class": "WarmReveal_canvas__c5TQU",
+      "tag": "CANVAS",
+      "rect": [
+        32.8,
+        14963.4,
+        361.2,
+        451.5
+      ],
+      "style": {
+        "display": "block",
+        "position": "absolute",
+        "top": "0px",
+        "zIndex": "1",
+        "gridTemplateColumns": "none",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-text, \"RC Text Repli\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "27.2px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "pointer"
+      }
+    },
+    {
+      "class": "JournalIndex_cartel__jDgfx",
+      "tag": "P",
+      "rect": [
+        32.8,
+        15429.3,
+        361.2,
+        14.3
+      ],
+      "style": {
+        "display": "flex",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "4.8px 19.2px",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-display, \"RC Display Repli\", Arial, sans-serif",
+        "fontSize": "11px",
+        "fontWeight": "500",
+        "lineHeight": "14.3px",
+        "letterSpacing": "-0.055px",
+        "textTransform": "none",
+        "color": "rgb(158, 150, 137)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "pointer"
+      }
+    },
+    {
+      "class": "JournalIndex_rub__fhwvO",
+      "tag": "SPAN",
+      "rect": [
+        32.8,
+        15429.3,
+        32.4,
+        14.3
+      ],
+      "style": {
+        "display": "block",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-display, \"RC Display Repli\", Arial, sans-serif",
+        "fontSize": "11px",
+        "fontWeight": "500",
+        "lineHeight": "14.3px",
+        "letterSpacing": "-0.055px",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "pointer"
+      }
+    },
+    {
+      "class": "JournalIndex_title__uFebd",
+      "tag": "H3",
+      "rect": [
+        32.8,
+        15458,
+        361.2,
+        24.6
+      ],
+      "style": {
+        "display": "block",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-display, \"RC Display Repli\", Arial, sans-serif",
+        "fontSize": "22.4px",
+        "fontWeight": "700",
+        "lineHeight": "24.64px",
+        "letterSpacing": "-0.448px",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "pointer"
+      }
+    },
+    {
+      "class": "JournalIndex_chapo__H_Xgy",
+      "tag": "P",
+      "rect": [
+        32.8,
+        15497,
+        361.2,
+        96
+      ],
+      "style": {
+        "display": "block",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-text, \"RC Text Repli\", Arial, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgba(18, 18, 15, 0.72)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "pointer"
+      }
+    }
+  ]
+}

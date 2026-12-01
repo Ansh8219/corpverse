@@ -1,0 +1,19 @@
+# Corpverse brand analysis
+
+**Positioning.** The clearest supported story starts on a Dubai court. Corpverse publishes tournament editions, invites team registration, names the venue and category, and shows players and winners. Start with a real point of play, move to the team behind it, then give a company captain a clear route to enquire. This is a proposed editorial direction grounded in the public event record. [Official profile](https://www.instagram.com/corpverse_uae/) · [Padel Cup 5.0 announcement](https://www.instagram.com/corpverse_uae/reel/DdoipktIgBT/)
+
+| Evidence level | Brand finding | Consequence for the website |
+|---|---|---|
+| Publicly observed | Display name Corpverse, handle @corpverse_uae. The small avatar has a black ground, an angular warm metallic-looking stroke, light Corpverse lettering and a small UAE descriptor. | Request the master lockup. Its angular stroke is a candidate for the hero trace. Preserve the approved lettering and clear space. |
+| Publicly observed | Padel Cup art uses edition numbers, oversized sports lettering, player portraits, green jerseys, gold/yellow accents and some red campaign backgrounds. Other posts show court scenes and a group. | Use edition numbers as wayfinding. Reserve saturated color for actual kit, court surfaces and brand-approved accents. Campaign colors do not establish official swatches. |
+| Publicly observed | Registration-led captions use the date, venue, category and concrete entry terms. Public collaborations and a fixture-specific venue post provide attribution. | Use plain action verbs and dated facts. Frame promotional superlatives as campaign language if ever quoted. |
+| Project-reported | “Dubai's corporate sports community”, end-to-end tournaments, open cups, private leagues, company sports days and sponsorship. Audience cues include company teams, organisers, HR and brands. | Keep paths for playing, hosting and partnering. Owner to confirm present scope, geography and terminology. |
+| Creative interpretation | The captain choosing an event needs date, category and next action. The company organiser needs format, scope and a contact. Sponsor enquiries need rights and deliverables. | Expose each path early. Keep cinematic transitions around the decisions, with readable details and persistent navigation. These personas are inferred from the offers. |
+
+## Proposed visual and verbal direction
+
+Use authentic movement for the opening: serve preparation, contact, follow-through, then teammates reacting. Hold a quiet region behind the headline and let one gesture finish before the cut. For the profile use a person in context, with a clean color original that becomes visible through the canvas print. Use ink rules, large edition figures and a restrained mono label to carry the rhythm into data-heavy sections. Retain the existing Archivo/mono pairing as a test candidate until the owner supplies font and logo guidance. Check long tournament names and the small UAE lettering at phone width.
+
+Treat Dubai through event-specific evidence such as a credited venue, real signage or a participant group in its setting. Generic skyline, boardroom and handshake imagery would add little information. Use company and team names only with the correct event and permission. Editorial voice should sound like a well-briefed organiser: identify what is happening, who can enquire and which edition the terms apply to. Avoid extrapolating historical prize money, capacity, turnaround time or attendance into a standing offer.
+
+**Open identity questions.** Exact logo geometry, official colors and typefaces, permissible monochrome variants, legal/trading name for enquiries, current offer boundaries and authorised spokespeople. The existing CV favicon is a project asset. Its construction differs visibly from the profile lockup. [Instagram findings](INSTAGRAM_ANALYSIS.md) · [Current project identity](EXISTING_PROJECT_AUDIT.md)

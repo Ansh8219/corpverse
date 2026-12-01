@@ -1,0 +1,421 @@
+{
+  "section": "Credibility_section__tRR5S",
+  "rect": [
+    0,
+    844,
+    390,
+    1287.6
+  ],
+  "style": {
+    "display": "block",
+    "position": "static",
+    "top": "auto",
+    "zIndex": "auto",
+    "gridTemplateColumns": "none",
+    "gap": "normal",
+    "padding": "135.04px 0px",
+    "margin": "0px",
+    "fontFamily": "forma-djr-text, \"RC Text Repli\", Arial, sans-serif",
+    "fontSize": "17px",
+    "fontWeight": "400",
+    "lineHeight": "27.2px",
+    "letterSpacing": "normal",
+    "textTransform": "none",
+    "color": "rgb(18, 18, 15)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "borderRadius": "0px",
+    "cursor": "auto"
+  },
+  "elements": [
+    {
+      "class": "Credibility_inner__PXBDV",
+      "tag": "DIV",
+      "rect": [
+        0,
+        979,
+        390,
+        1017.5
+      ],
+      "style": {
+        "display": "grid",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "358px",
+        "gap": "64px",
+        "padding": "0px 16px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-text, \"RC Text Repli\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "27.2px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "auto"
+      }
+    },
+    {
+      "class": "Credibility_figure__7j7JJ",
+      "tag": "P",
+      "rect": [
+        16,
+        979,
+        358,
+        135.3
+      ],
+      "style": {
+        "display": "flex",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-text, \"RC Text Repli\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "27.2px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "auto"
+      }
+    },
+    {
+      "class": "Credibility_numWrap__Va9pj",
+      "tag": "SPAN",
+      "rect": [
+        16,
+        1020,
+        358,
+        102.4
+      ],
+      "style": {
+        "display": "flex",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-display, \"RC Display Repli\", Arial, sans-serif",
+        "fontSize": "128px",
+        "fontWeight": "700",
+        "lineHeight": "102.4px",
+        "letterSpacing": "-7.68px",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "auto"
+      }
+    },
+    {
+      "class": "Credibility_num__yxNke tabular",
+      "tag": "SPAN",
+      "rect": [
+        16,
+        1020,
+        69.1,
+        102.4
+      ],
+      "style": {
+        "display": "block",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-display, \"RC Display Repli\", Arial, sans-serif",
+        "fontSize": "128px",
+        "fontWeight": "700",
+        "lineHeight": "102.4px",
+        "letterSpacing": "-7.68px",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "auto"
+      }
+    },
+    {
+      "class": "Credibility_plus__vZc0n",
+      "tag": "SPAN",
+      "rect": [
+        74.3,
+        1020,
+        21.6,
+        53.8
+      ],
+      "style": {
+        "display": "block",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px 0px 0px 2.1504px",
+        "fontFamily": "forma-djr-display, \"RC Display Repli\", Arial, sans-serif",
+        "fontSize": "53.76px",
+        "fontWeight": "700",
+        "lineHeight": "53.76px",
+        "letterSpacing": "-7.68px",
+        "textTransform": "none",
+        "color": "rgb(20, 69, 58)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "auto"
+      }
+    },
+    {
+      "class": "Credibility_figLabel__p5Jq_",
+      "tag": "SPAN",
+      "rect": [
+        16,
+        1115.4,
+        358,
+        16.9
+      ],
+      "style": {
+        "display": "block",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "16px 0px 0px",
+        "fontFamily": "forma-djr-display, \"RC Display Repli\", Arial, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "500",
+        "lineHeight": "16.9px",
+        "letterSpacing": "-0.065px",
+        "textTransform": "none",
+        "color": "rgb(94, 93, 87)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "auto"
+      }
+    },
+    {
+      "class": "Credibility_lead__NO7PU undefined",
+      "tag": "H2",
+      "rect": [
+        16,
+        1178.3,
+        358,
+        116.4
+      ],
+      "style": {
+        "display": "block",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-display, \"RC Display Repli\", Arial, sans-serif",
+        "fontSize": "26px",
+        "fontWeight": "500",
+        "lineHeight": "29.12px",
+        "letterSpacing": "-0.39px",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "auto"
+      }
+    },
+    {
+      "class": "Credibility_word__sHcjn",
+      "tag": "SPAN",
+      "rect": [
+        16,
+        1176.3,
+        23.3,
+        33
+      ],
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-display, \"RC Display Repli\", Arial, sans-serif",
+        "fontSize": "26px",
+        "fontWeight": "500",
+        "lineHeight": "29.12px",
+        "letterSpacing": "-0.39px",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "auto"
+      }
+    },
+    {
+      "class": "Credibility_bands__n1Ism",
+      "tag": "DIV",
+      "rect": [
+        0,
+        1358.8,
+        374,
+        73.8
+      ],
+      "style": {
+        "display": "flex",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "9.9px",
+        "padding": "0px",
+        "margin": "0px 0px 0px -16px",
+        "fontFamily": "forma-djr-text, \"RC Text Repli\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "27.2px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "auto"
+      }
+    },
+    {
+      "class": "Credibility_right__dvA2P undefined",
+      "tag": "P",
+      "rect": [
+        16,
+        1496.5,
+        358,
+        156
+      ],
+      "style": {
+        "display": "block",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-display, \"RC Display Repli\", Arial, sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "500",
+        "lineHeight": "26px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "auto"
+      }
+    },
+    {
+      "class": "Credibility_proofs__L0lHK",
+      "tag": "UL",
+      "rect": [
+        16,
+        1716.5,
+        358,
+        280
+      ],
+      "style": {
+        "display": "grid",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "358px",
+        "gap": "32px 64px",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-text, \"RC Text Repli\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "27.2px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "auto"
+      }
+    },
+    {
+      "class": "Credibility_proof__2PSSW",
+      "tag": "LI",
+      "rect": [
+        16,
+        1716.5,
+        358,
+        46
+      ],
+      "style": {
+        "display": "flex",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "16px",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-text, \"RC Text Repli\", Arial, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "27.2px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "auto"
+      }
+    },
+    {
+      "class": "Credibility_proofText__j3OOd",
+      "tag": "SPAN",
+      "rect": [
+        16,
+        1757.5,
+        358,
+        21
+      ],
+      "style": {
+        "display": "block",
+        "position": "static",
+        "top": "auto",
+        "zIndex": "auto",
+        "gridTemplateColumns": "none",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "fontFamily": "forma-djr-text, \"RC Text Repli\", Arial, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "500",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "color": "rgb(18, 18, 15)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "cursor": "auto"
+      }
+    }
+  ]
+}

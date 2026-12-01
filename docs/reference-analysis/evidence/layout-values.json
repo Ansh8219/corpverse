@@ -1,0 +1,2231 @@
+[
+  [
+    "base",
+    ".container",
+    {
+      "max-width": "1200px"
+    }
+  ],
+  [
+    "base",
+    ".container, .container--text",
+    {
+      "padding-inline": "clamp(1.25rem, 4vw, 2.5rem)"
+    }
+  ],
+  [
+    "base",
+    ".container--text",
+    {
+      "max-width": "72ch"
+    }
+  ],
+  [
+    "base",
+    ".container--text > h1",
+    {
+      "font-size": "2.125rem",
+      "font-weight": "700",
+      "line-height": "1.1"
+    }
+  ],
+  [
+    "(min-width: 768px)",
+    ".container--text > h1",
+    {
+      "font-size": "3rem"
+    }
+  ],
+  [
+    "base",
+    ".container--text > h1",
+    {
+      "letter-spacing": "-0.03em"
+    }
+  ],
+  [
+    "base",
+    ".container--text > h2",
+    {
+      "font-size": "1.25rem",
+      "font-weight": "600",
+      "line-height": "1.3"
+    }
+  ],
+  [
+    "(min-width: 768px)",
+    ".container--text > h2",
+    {
+      "font-size": "1.5rem"
+    }
+  ],
+  [
+    "base",
+    ".Hero_hero",
+    {
+      "position": "relative"
+    }
+  ],
+  [
+    "base",
+    ".Hero_media",
+    {
+      "position": "absolute",
+      "top": "0px"
+    }
+  ],
+  [
+    "base",
+    ".Hero_logo",
+    {
+      "position": "absolute",
+      "top": "auto"
+    }
+  ],
+  [
+    "base",
+    ".Hero_content",
+    {
+      "max-width": "min(99vw, 50rem)",
+      "column-gap": "clamp(1rem, 2vw, 2rem)",
+      "row-gap": "clamp(1rem, 2vw, 2rem)",
+      "position": "absolute",
+      "top": "calc(72px + clamp(1rem, 4vh, 4rem))"
+    }
+  ],
+  [
+    "base",
+    ".Hero_title",
+    {
+      "font-size": "clamp(2.25rem, 4.6vw, 4.75rem)",
+      "font-weight": "700",
+      "line-height": "1.05",
+      "letter-spacing": "-0.01em",
+      "max-width": "22ch"
+    }
+  ],
+  [
+    "base",
+    ".Hero_subtitle",
+    {
+      "font-size": "1.3rem"
+    }
+  ],
+  [
+    "(min-width: 768px)",
+    ".Hero_subtitle",
+    {
+      "font-size": "1.9rem"
+    }
+  ],
+  [
+    "base",
+    ".Hero_subtitle",
+    {
+      "line-height": "1.15",
+      "max-width": "30ch"
+    }
+  ],
+  [
+    "base",
+    ".JournalIndex_sec",
+    {
+      "max-width": "1600px"
+    }
+  ],
+  [
+    "base",
+    ".JournalIndex_head",
+    {
+      "column-gap": "2rem",
+      "row-gap": "2rem"
+    }
+  ],
+  [
+    "base",
+    ".JournalIndex_h2",
+    {
+      "font-size": "clamp(1.6rem, 2.6vw, 2.4rem)",
+      "font-weight": "500",
+      "letter-spacing": "-0.02em"
+    }
+  ],
+  [
+    "base",
+    ".JournalIndex_filters",
+    {
+      "column-gap": "0.5rem",
+      "row-gap": "0.5rem"
+    }
+  ],
+  [
+    "base",
+    ".JournalIndex_filter",
+    {
+      "font-size": "0.9375rem",
+      "font-weight": "500",
+      "border-radius": "2px"
+    }
+  ],
+  [
+    "base",
+    ".JournalIndex_list",
+    {
+      "column-gap": "clamp(2rem, 2.6vw, 2.5rem)",
+      "row-gap": "clamp(4rem, 4vw, 6rem)"
+    }
+  ],
+  [
+    "(min-width: 768px)",
+    ".JournalIndex_list",
+    {
+      "grid-template-columns": "repeat(2, minmax(0px, 1fr))"
+    }
+  ],
+  [
+    "(min-width: 1024px)",
+    ".JournalIndex_list",
+    {
+      "grid-template-columns": "repeat(3, minmax(0px, 1fr))"
+    }
+  ],
+  [
+    "base",
+    ".JournalIndex_link",
+    {
+      "column-gap": "0.9rem",
+      "row-gap": "0.9rem"
+    }
+  ],
+  [
+    "base",
+    ".JournalIndex_frame",
+    {
+      "position": "relative",
+      "border-radius": "4px"
+    }
+  ],
+  [
+    "base",
+    ".JournalIndex_cartel",
+    {
+      "font-size": "clamp(0.82rem, 0.9vw, 0.92rem)",
+      "font-weight": "500",
+      "line-height": "1.3",
+      "letter-spacing": "-0.005em"
+    }
+  ],
+  [
+    "base",
+    ".JournalIndex_cartel",
+    {
+      "font-size": "0.6875rem",
+      "column-gap": "1.2rem",
+      "row-gap": "0.3rem"
+    }
+  ],
+  [
+    "base",
+    ".JournalIndex_title",
+    {
+      "font-size": "clamp(1.4rem, 2vw, 1.9rem)",
+      "font-weight": "700",
+      "line-height": "1.1",
+      "letter-spacing": "-0.02em"
+    }
+  ],
+  [
+    "base",
+    ".JournalIndex_chapo",
+    {
+      "font-size": "0.9375rem",
+      "max-width": "48ch"
+    }
+  ],
+  [
+    "base",
+    ".JournalIndex_more",
+    {
+      "font-weight": "600"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_head",
+    {
+      "column-gap": "2rem",
+      "row-gap": "2rem"
+    }
+  ],
+  [
+    "(min-width: 1024px)",
+    ".Pricing_head",
+    {
+      "column-gap": "6rem",
+      "row-gap": "6rem",
+      "grid-template-columns": "1.4fr 1fr"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_title",
+    {
+      "font-size": "clamp(2.5rem, 4.8vw, 5rem)",
+      "font-weight": "700",
+      "line-height": "1",
+      "letter-spacing": "-0.03em",
+      "max-width": "20ch",
+      "position": "relative"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_signature",
+    {
+      "font-size": "clamp(1.0625rem, 1.3vw, 1.25rem)",
+      "line-height": "1.4",
+      "column-gap": "0.35rem",
+      "row-gap": "0.35rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_signatureLine",
+    {
+      "column-gap": "0.9rem",
+      "row-gap": "0.9rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_sigNum",
+    {
+      "font-size": "clamp(0.82rem, 0.9vw, 0.92rem)",
+      "font-weight": "500",
+      "line-height": "1.3",
+      "letter-spacing": "-0.005em"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_plans",
+    {
+      "column-gap": "4rem",
+      "row-gap": "4rem"
+    }
+  ],
+  [
+    "(min-width: 768px)",
+    ".Pricing_plans",
+    {
+      "column-gap": "clamp(1rem, 2.4vw, 2.5rem)",
+      "row-gap": "clamp(1rem, 2.4vw, 2.5rem)",
+      "grid-template-columns": "repeat(3, minmax(0px, 1fr))"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_plan",
+    {
+      "column-gap": "clamp(1rem, 1.6vw, 2rem)",
+      "row-gap": "clamp(1rem, 1.6vw, 2rem)"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_planNum",
+    {
+      "font-size": "clamp(1rem, 1.2vw, 1.25rem)",
+      "font-weight": "700"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_planTitle",
+    {
+      "font-size": "clamp(1.375rem, 1.9vw, 1.875rem)",
+      "font-weight": "600",
+      "line-height": "1.15"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_planDetail",
+    {
+      "font-size": "0.9375rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_price",
+    {
+      "column-gap": "0.5rem",
+      "row-gap": "0.5rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_priceFrom, .Pricing_pricePer",
+    {
+      "font-size": "0.9375rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_priceValue",
+    {
+      "font-size": "clamp(3.5rem, 5.4vw, 6rem)",
+      "font-weight": "700",
+      "line-height": "0.9",
+      "letter-spacing": "-0.04em"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_planNote",
+    {
+      "font-size": "0.9375rem",
+      "line-height": "1.5",
+      "max-width": "34ch"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_bar",
+    {
+      "column-gap": "2rem",
+      "row-gap": "2rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_barActions",
+    {
+      "column-gap": "1rem",
+      "row-gap": "1rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_toggle",
+    {
+      "font-size": "inherit",
+      "font-weight": "600",
+      "line-height": "inherit",
+      "column-gap": "0.6rem",
+      "row-gap": "0.6rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_detail",
+    {
+      "column-gap": "clamp(2rem, 3vw, 4rem)",
+      "row-gap": "clamp(2rem, 3vw, 4rem)"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_seasons",
+    {
+      "column-gap": "0.5rem",
+      "row-gap": "0.5rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_engageBtn, .Pricing_season",
+    {
+      "font-size": "0.9375rem",
+      "font-weight": "500",
+      "line-height": "inherit",
+      "border-radius": "2px"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_ticket",
+    {
+      "position": "relative",
+      "border-radius": "4px"
+    }
+  ],
+  [
+    "(min-width: 1024px)",
+    ".Pricing_ticket",
+    {
+      "grid-template-columns": "minmax(0px, 0.9fr) auto minmax(0px, 1.1fr)"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_stub",
+    {
+      "column-gap": "2rem",
+      "row-gap": "2rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_engage",
+    {
+      "column-gap": "0.5rem",
+      "row-gap": "0.5rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_engageBtn",
+    {
+      "column-gap": "0.45rem",
+      "row-gap": "0.45rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_engageNum",
+    {
+      "font-size": "0.8125rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_engageOnly",
+    {
+      "font-size": "1.5rem",
+      "font-weight": "600"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_unit",
+    {
+      "font-size": "0.8125rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_perf",
+    {
+      "position": "relative"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_tRow",
+    {
+      "padding-block": "0.6rem",
+      "column-gap": "1rem",
+      "row-gap": "1rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_tModality",
+    {
+      "font-weight": "500"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_tPrice",
+    {
+      "font-size": "clamp(2rem, 3.6vw, 3.25rem)",
+      "font-weight": "700",
+      "line-height": "1.05",
+      "letter-spacing": "-0.03em"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_extras",
+    {
+      "font-size": "0.9375rem",
+      "column-gap": "0.3rem",
+      "row-gap": "0.3rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_table",
+    {
+      "font-size": "clamp(0.75rem, 2.9vw, 0.9375rem)"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_table thead th",
+    {
+      "font-weight": "600"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_table tbody th",
+    {
+      "font-weight": "500"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_caption",
+    {
+      "font-size": "clamp(0.82rem, 0.9vw, 0.92rem)",
+      "font-weight": "500",
+      "line-height": "1.3",
+      "letter-spacing": "-0.005em"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_colOn",
+    {
+      "font-weight": "700"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_monthly",
+    {
+      "column-gap": "1rem",
+      "row-gap": "1rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_monthly ul",
+    {
+      "column-gap": "4rem",
+      "row-gap": "1rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_monthly li",
+    {
+      "column-gap": "0.6rem",
+      "row-gap": "0.6rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_monthly strong",
+    {
+      "font-size": "1.5rem"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_monthlyTitle",
+    {
+      "font-weight": "600"
+    }
+  ],
+  [
+    "base",
+    ".Pricing_notes",
+    {
+      "font-size": "0.8125rem"
+    }
+  ],
+  [
+    "base",
+    ".Process_section",
+    {
+      "padding-block": "clamp(6rem, 12vh, 10rem)"
+    }
+  ],
+  [
+    "base",
+    ".Process_inner",
+    {
+      "padding-inline": "clamp(1rem, 3vw, 2rem)",
+      "max-width": "1600px",
+      "column-gap": "4rem",
+      "row-gap": "4rem"
+    }
+  ],
+  [
+    "(min-width: 1024px)",
+    ".Process_inner",
+    {
+      "column-gap": "clamp(1rem, 2vw, 2rem)",
+      "grid-template-columns": "repeat(12, minmax(0px, 1fr))"
+    }
+  ],
+  [
+    "(min-width: 1024px)",
+    ".Process_sticky",
+    {
+      "position": "sticky",
+      "top": "calc(72px + 1.25rem)"
+    }
+  ],
+  [
+    "base",
+    ".Process_title",
+    {
+      "font-size": "clamp(2.25rem, min(3.8vw, 6.4vh), 4rem)",
+      "font-weight": "700",
+      "line-height": "1.02",
+      "letter-spacing": "-0.025em",
+      "max-width": "14ch",
+      "position": "relative"
+    }
+  ],
+  [
+    "(min-width: 1024px)",
+    ".Process_tracks",
+    {
+      "column-gap": "clamp(0.5rem, 1.4vh, 0.9rem)",
+      "row-gap": "clamp(0.5rem, 1.4vh, 0.9rem)"
+    }
+  ],
+  [
+    "base",
+    ".Process_track",
+    {
+      "column-gap": "0.45rem",
+      "row-gap": "0.45rem"
+    }
+  ],
+  [
+    "base",
+    ".Process_trackLabel",
+    {
+      "font-size": "0.9375rem",
+      "font-weight": "600",
+      "letter-spacing": "0.02em"
+    }
+  ],
+  [
+    "base",
+    ".Process_steps",
+    {
+      "column-gap": "clamp(6rem, 9vw, 9rem)",
+      "row-gap": "clamp(6rem, 9vw, 9rem)"
+    }
+  ],
+  [
+    "base",
+    ".Process_step",
+    {
+      "column-gap": "2rem",
+      "row-gap": "2rem",
+      "grid-template-columns": "minmax(0px, 1fr)"
+    }
+  ],
+  [
+    "(min-width: 768px)",
+    ".Process_step",
+    {
+      "column-gap": "clamp(1rem, 2.4vw, 2.5rem)",
+      "grid-template-columns": "minmax(0px, 1fr) minmax(0px, 1fr)"
+    }
+  ],
+  [
+    "base",
+    ".Process_numMask",
+    {
+      "line-height": "0.8"
+    }
+  ],
+  [
+    "base",
+    ".Process_num",
+    {
+      "font-size": "clamp(7rem, 17vw, 15rem)",
+      "font-weight": "700",
+      "line-height": "0.8",
+      "letter-spacing": "-0.06em"
+    }
+  ],
+  [
+    "base",
+    ".Process_copy",
+    {
+      "max-width": "34ch",
+      "column-gap": "0.6rem",
+      "row-gap": "0.6rem"
+    }
+  ],
+  [
+    "base",
+    ".Process_label",
+    {
+      "font-size": "clamp(0.82rem, 0.9vw, 0.92rem)",
+      "font-weight": "500",
+      "line-height": "1.3",
+      "letter-spacing": "-0.005em"
+    }
+  ],
+  [
+    "base",
+    ".Process_stepTitle",
+    {
+      "font-size": "clamp(2rem, 3vw, 3rem)",
+      "font-weight": "700",
+      "line-height": "1",
+      "letter-spacing": "-0.02em"
+    }
+  ],
+  [
+    "base",
+    ".Process_stepText",
+    {
+      "font-size": "1.0625rem",
+      "line-height": "1.6"
+    }
+  ],
+  [
+    "base",
+    ".Process_media",
+    {
+      "position": "relative",
+      "border-radius": "3px"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_sec",
+    {
+      "padding-block": "clamp(6rem, 12vw, 9rem)",
+      "position": "relative"
+    }
+  ],
+  [
+    "(max-width: 767px)",
+    ".ProgramIndex_sec",
+    {
+      "padding-block": "4rem"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_body, .ProgramIndex_foot, .ProgramIndex_head",
+    {
+      "padding-inline": "clamp(1.25rem, 4vw, 3rem)",
+      "max-width": "1600px"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_h2",
+    {
+      "font-size": "1.625rem",
+      "font-weight": "500",
+      "line-height": "1.2"
+    }
+  ],
+  [
+    "(min-width: 768px)",
+    ".ProgramIndex_h2",
+    {
+      "font-size": "2.125rem"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_h2",
+    {
+      "max-width": "22ch"
+    }
+  ],
+  [
+    "(min-width: 1024px)",
+    ".ProgramIndex_body",
+    {
+      "column-gap": "clamp(2rem, 6vw, 7rem)",
+      "grid-template-columns": "minmax(0px, 7fr) minmax(0px, 4fr)"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_row",
+    {
+      "column-gap": "clamp(0.75rem, 2vw, 1.75rem)",
+      "grid-template-columns": "2.6rem minmax(0px, 1fr)"
+    }
+  ],
+  [
+    "(min-width: 768px)",
+    ".ProgramIndex_row",
+    {
+      "grid-template-columns": "3.4rem minmax(0px, 1fr)"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_num",
+    {
+      "font-size": "0.8125rem",
+      "font-weight": "600",
+      "letter-spacing": "0.08em"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_word",
+    {
+      "font-size": "clamp(3.4rem, 15vw, 10.5rem)",
+      "font-weight": "700",
+      "line-height": "0.86",
+      "letter-spacing": "-0.045em"
+    }
+  ],
+  [
+    "(min-width: 1024px)",
+    ".ProgramIndex_word",
+    {
+      "font-size": "clamp(5rem, 9.5vw, 10.5rem)"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_txt",
+    {
+      "max-width": "46ch",
+      "column-gap": "0.5rem",
+      "row-gap": "0.5rem"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_lead",
+    {
+      "font-size": "clamp(1.15rem, 1.5vw, 1.4rem)",
+      "font-weight": "500",
+      "line-height": "1.25"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_text",
+    {
+      "font-size": "1.0625rem",
+      "line-height": "1.55"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_meta",
+    {
+      "column-gap": "1rem",
+      "row-gap": "1rem"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_meta > span",
+    {
+      "font-size": "clamp(0.82rem, 0.9vw, 0.92rem)",
+      "font-weight": "500",
+      "line-height": "1.3",
+      "letter-spacing": "-0.005em"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_meta > span",
+    {
+      "font-size": "0.6875rem"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_link",
+    {
+      "font-size": "0.9375rem",
+      "font-weight": "600"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_rowImg",
+    {
+      "position": "relative",
+      "border-radius": "3px"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_stage",
+    {
+      "position": "sticky",
+      "top": "calc(var(--ann-offset, 0px) + 96px)"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_frame",
+    {
+      "position": "relative",
+      "border-radius": "4px"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_layer",
+    {
+      "position": "absolute",
+      "top": "0px"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_foot",
+    {
+      "column-gap": "2rem",
+      "row-gap": "2rem"
+    }
+  ],
+  [
+    "base",
+    ".ProgramIndex_also",
+    {
+      "font-size": "clamp(1.4rem, 2.4vw, 2.1rem)",
+      "font-weight": "500",
+      "line-height": "1.15",
+      "letter-spacing": "-0.02em"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_sec",
+    {
+      "padding-block": "clamp(6rem, 12vw, 9rem)",
+      "position": "relative"
+    }
+  ],
+  [
+    "(max-width: 767px)",
+    ".ProgramQuiz_sec",
+    {
+      "padding-block": "4rem"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_fallback, .ProgramQuiz_head, .ProgramQuiz_stage",
+    {
+      "padding-inline": "clamp(1.25rem, 4vw, 3rem)",
+      "max-width": "1600px"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_head",
+    {
+      "column-gap": "2rem",
+      "row-gap": "1rem"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_h2",
+    {
+      "font-size": "1.625rem",
+      "font-weight": "500",
+      "line-height": "1.2"
+    }
+  ],
+  [
+    "(min-width: 768px)",
+    ".ProgramQuiz_h2",
+    {
+      "font-size": "2.125rem"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_h2",
+    {
+      "max-width": "22ch"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_progress",
+    {
+      "column-gap": "0.9rem",
+      "row-gap": "0.9rem"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_count",
+    {
+      "font-size": "clamp(0.82rem, 0.9vw, 0.92rem)",
+      "font-weight": "500",
+      "line-height": "1.3",
+      "letter-spacing": "-0.005em"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_bands",
+    {
+      "column-gap": "3px",
+      "row-gap": "3px"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_bands > i",
+    {
+      "position": "relative"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_fallback",
+    {
+      "column-gap": "0px",
+      "row-gap": "0px"
+    }
+  ],
+  [
+    "(min-width: 768px)",
+    ".ProgramQuiz_fallback",
+    {
+      "column-gap": "clamp(2rem, 5vw, 5rem)",
+      "grid-template-columns": "repeat(2, minmax(0px, 1fr))"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_fallback > li",
+    {
+      "column-gap": "0.35rem",
+      "row-gap": "0.35rem"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_fbName",
+    {
+      "font-size": "clamp(1.6rem, 3vw, 2.4rem)",
+      "font-weight": "700",
+      "line-height": "1",
+      "letter-spacing": "-0.03em"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_fbLead",
+    {
+      "font-size": "clamp(1.05rem, 1.4vw, 1.3rem)"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_fbFor, .ProgramQuiz_fbLead",
+    {
+      "font-weight": "500"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_fbFor",
+    {
+      "font-size": "clamp(0.82rem, 0.9vw, 0.92rem)",
+      "line-height": "1.3",
+      "letter-spacing": "-0.005em"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_fbFor",
+    {
+      "column-gap": "0.65em",
+      "row-gap": "0.65em"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_stage",
+    {
+      "position": "relative"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_legend",
+    {
+      "font-size": "clamp(2.2rem, 5.2vw, 5.25rem)",
+      "font-weight": "700",
+      "line-height": "0.95",
+      "letter-spacing": "-0.04em"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_legend > span",
+    {
+      "max-width": "18ch"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_cards",
+    {
+      "column-gap": "0.75rem",
+      "row-gap": "0.75rem"
+    }
+  ],
+  [
+    "(min-width: 768px)",
+    ".ProgramQuiz_cards",
+    {
+      "grid-template-columns": "repeat(2, minmax(0px, 1fr))"
+    }
+  ],
+  [
+    "(min-width: 1280px)",
+    ".ProgramQuiz_cards",
+    {
+      "column-gap": "1rem",
+      "row-gap": "1rem",
+      "grid-template-columns": "repeat(auto-fit, minmax(15rem, 1fr))"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_card",
+    {
+      "font-size": "inherit",
+      "font-weight": "inherit",
+      "line-height": "inherit",
+      "column-gap": "0.75rem",
+      "row-gap": "0.75rem",
+      "position": "relative",
+      "border-radius": "3px"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_cardMark",
+    {
+      "column-gap": "3px",
+      "row-gap": "3px"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_cardTitle",
+    {
+      "font-size": "clamp(1.45rem, 2.3vw, 2.35rem)",
+      "font-weight": "700",
+      "line-height": "1",
+      "letter-spacing": "-0.03em"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_cardText",
+    {
+      "font-size": "0.9375rem",
+      "line-height": "1.45"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_unsure .ProgramQuiz_cardTitle",
+    {
+      "font-weight": "500"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_link, .ProgramQuiz_textBtn",
+    {
+      "font-size": "0.9375rem",
+      "font-weight": "600",
+      "line-height": "inherit"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_result",
+    {
+      "column-gap": "clamp(2rem, 5vw, 6rem)",
+      "row-gap": "clamp(2rem, 5vw, 6rem)"
+    }
+  ],
+  [
+    "(min-width: 1024px)",
+    ".ProgramQuiz_result",
+    {
+      "grid-template-columns": "minmax(0px, 1.35fr) minmax(0px, 1fr)"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_copy",
+    {
+      "column-gap": "1rem",
+      "row-gap": "1rem"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_name",
+    {
+      "font-weight": "700",
+      "letter-spacing": "-0.045em"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_brand",
+    {
+      "font-size": "clamp(1.25rem, 2.2vw, 2rem)",
+      "font-weight": "500",
+      "line-height": "1.1",
+      "letter-spacing": "-0.02em"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_word",
+    {
+      "font-size": "clamp(3rem, 15vw, 9rem)",
+      "line-height": "0.86"
+    }
+  ],
+  [
+    "(min-width: 1024px)",
+    ".ProgramQuiz_word",
+    {
+      "font-size": "clamp(5rem, 7.6vw, 10.5rem)"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_lead",
+    {
+      "font-size": "clamp(1.5rem, 2.6vw, 2.4rem)",
+      "font-weight": "500",
+      "line-height": "1.15",
+      "letter-spacing": "-0.02em",
+      "max-width": "24ch"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_points",
+    {
+      "column-gap": "0.55rem",
+      "row-gap": "0.55rem"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_points li",
+    {
+      "font-size": "1.0625rem",
+      "column-gap": "0.75rem",
+      "row-gap": "0.75rem"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_glyph",
+    {
+      "column-gap": "2px",
+      "row-gap": "2px"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_actions",
+    {
+      "column-gap": "2rem",
+      "row-gap": "0.5rem"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_bilan",
+    {
+      "max-width": "40rem",
+      "column-gap": "0.6rem",
+      "row-gap": "0.6rem"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_bilanHead",
+    {
+      "column-gap": "0.9rem",
+      "row-gap": "0.3rem"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_bilanHead strong",
+    {
+      "font-size": "clamp(1.25rem, 1.8vw, 1.6rem)",
+      "letter-spacing": "-0.02em"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_bilanHead span",
+    {
+      "font-size": "clamp(0.82rem, 0.9vw, 0.92rem)",
+      "font-weight": "500",
+      "line-height": "1.3",
+      "letter-spacing": "-0.005em"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_bilanHead span",
+    {
+      "column-gap": "0.65em",
+      "row-gap": "0.65em"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_bilanText",
+    {
+      "font-size": "0.9375rem",
+      "line-height": "1.5"
+    }
+  ],
+  [
+    "base",
+    ".ProgramQuiz_frame",
+    {
+      "position": "relative",
+      "border-radius": "4px"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_section",
+    {
+      "padding-inline": "clamp(1rem, 5vw, 4rem)",
+      "padding-block": "clamp(6rem, 13vh, 9rem)"
+    }
+  ],
+  [
+    "(max-width: 767px)",
+    ".Testimonials_section",
+    {
+      "padding-block": "4rem"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_inner",
+    {
+      "max-width": "112rem"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_head",
+    {
+      "column-gap": "clamp(2rem, 4vw, 4rem)",
+      "row-gap": "clamp(2rem, 4vw, 4rem)"
+    }
+  ],
+  [
+    "(min-width: 1024px)",
+    ".Testimonials_head",
+    {
+      "column-gap": "clamp(4rem, 6vw, 8rem)",
+      "grid-template-columns": "minmax(0px, 7fr) minmax(0px, 4fr)"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_title",
+    {
+      "font-size": "clamp(2.4rem, 5.6vw, 6.5rem)",
+      "font-weight": "700",
+      "line-height": "1",
+      "letter-spacing": "-0.025em",
+      "max-width": "16ch"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_score",
+    {
+      "font-weight": "700",
+      "line-height": "0.8",
+      "letter-spacing": "-0.05em"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_scoreValue",
+    {
+      "font-size": "clamp(5.5rem, 11vw, 12rem)"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_scoreMax",
+    {
+      "font-size": "clamp(1.5rem, 2.4vw, 2.6rem)",
+      "letter-spacing": "-0.02em"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_lead",
+    {
+      "font-size": "1.0625rem",
+      "line-height": "1.5",
+      "max-width": "40ch"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_link",
+    {
+      "font-size": "0.9375rem",
+      "font-weight": "600",
+      "column-gap": "0.65rem",
+      "row-gap": "0.65rem"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_glyph",
+    {
+      "column-gap": "2px",
+      "row-gap": "2px"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_reviews",
+    {
+      "column-gap": "2rem",
+      "row-gap": "2rem",
+      "position": "relative"
+    }
+  ],
+  [
+    "(min-width: 1024px)",
+    ".Testimonials_reviews",
+    {
+      "column-gap": "clamp(4rem, 6vw, 8rem)",
+      "grid-template-columns": "minmax(0px, 3fr) minmax(0px, 8fr)"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_index",
+    {
+      "font-size": "clamp(7rem, 13vw, 15rem)",
+      "font-weight": "700",
+      "line-height": "0.78",
+      "letter-spacing": "-0.06em"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_stage",
+    {
+      "column-gap": "4rem",
+      "row-gap": "4rem",
+      "position": "relative"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_isSlider .Testimonials_stage",
+    {
+      "column-gap": "0px",
+      "row-gap": "0px"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_slide",
+    {
+      "column-gap": "clamp(1rem, 2.4vw, 2rem)",
+      "row-gap": "clamp(1rem, 2.4vw, 2rem)"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_quoteLead",
+    {
+      "font-size": "clamp(1.7rem, 3.5vw, 3.9rem)",
+      "font-weight": "700",
+      "line-height": "1.04",
+      "letter-spacing": "-0.025em",
+      "max-width": "22ch"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_quoteRest",
+    {
+      "font-size": "clamp(1.0625rem, 1.25vw, 1.25rem)",
+      "line-height": "1.55",
+      "max-width": "58ch"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_author",
+    {
+      "font-size": "0.9375rem",
+      "column-gap": "1rem",
+      "row-gap": "0.35rem"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_name",
+    {
+      "font-size": "1.25rem",
+      "font-weight": "700",
+      "letter-spacing": "-0.01em"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_source",
+    {
+      "font-size": "clamp(0.82rem, 0.9vw, 0.92rem)",
+      "font-weight": "500",
+      "line-height": "1.3",
+      "letter-spacing": "-0.005em"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_source",
+    {
+      "column-gap": "0.65em",
+      "row-gap": "0.65em"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_stars",
+    {
+      "column-gap": "3px",
+      "row-gap": "3px"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_stars i",
+    {
+      "border-radius": "1px"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_cover",
+    {
+      "position": "absolute",
+      "top": "-0.35rem"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_isSlider .Testimonials_controls",
+    {
+      "column-gap": "clamp(1rem, 2vw, 2rem)",
+      "row-gap": "clamp(1rem, 2vw, 2rem)"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_counter",
+    {
+      "font-size": "clamp(1.4rem, 1.8vw, 1.9rem)",
+      "font-weight": "700",
+      "line-height": "1",
+      "letter-spacing": "-0.02em"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_progress",
+    {
+      "position": "relative"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_progress span",
+    {
+      "position": "absolute",
+      "top": "0px"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_buttons",
+    {
+      "column-gap": "0.5rem",
+      "row-gap": "0.5rem"
+    }
+  ],
+  [
+    "base",
+    ".Testimonials_btn",
+    {
+      "border-radius": "3px"
+    }
+  ],
+  [
+    "base",
+    ".About_section",
+    {
+      "padding-block": "clamp(6rem, 14vh, 11rem)"
+    }
+  ],
+  [
+    "base",
+    ".About_inner",
+    {
+      "padding-inline": "clamp(1rem, 3vw, 2rem)",
+      "max-width": "1600px"
+    }
+  ],
+  [
+    "base",
+    ".About_quote p",
+    {
+      "font-size": "clamp(2.6rem, 7.4vw, 8.5rem)",
+      "font-weight": "700",
+      "line-height": "0.98",
+      "letter-spacing": "-0.035em",
+      "max-width": "17ch",
+      "position": "relative"
+    }
+  ],
+  [
+    "base",
+    ".About_cite",
+    {
+      "font-size": "0.9375rem",
+      "font-weight": "600",
+      "letter-spacing": "0.08em",
+      "column-gap": "2rem",
+      "row-gap": "2rem"
+    }
+  ],
+  [
+    "base",
+    ".About_quoteBands",
+    {
+      "column-gap": "calc(0.275 * clamp(18px, 2.4vw, 40px))",
+      "row-gap": "calc(0.275 * clamp(18px, 2.4vw, 40px))"
+    }
+  ],
+  [
+    "base",
+    ".About_body",
+    {
+      "column-gap": "4rem",
+      "row-gap": "4rem"
+    }
+  ],
+  [
+    "(min-width: 1024px)",
+    ".About_body",
+    {
+      "column-gap": "clamp(1rem, 2vw, 2rem)",
+      "grid-template-columns": "repeat(12, minmax(0px, 1fr))"
+    }
+  ],
+  [
+    "base",
+    ".About_mediaCol",
+    {
+      "max-width": "28rem"
+    }
+  ],
+  [
+    "(min-width: 1024px)",
+    ".About_mediaCol",
+    {
+      "max-width": "none",
+      "position": "sticky",
+      "top": "7rem"
+    }
+  ],
+  [
+    "base",
+    ".About_media",
+    {
+      "position": "relative",
+      "border-radius": "3px"
+    }
+  ],
+  [
+    "base",
+    ".About_name",
+    {
+      "font-size": "clamp(2rem, 3.6vw, 3.5rem)",
+      "font-weight": "700",
+      "line-height": "1",
+      "letter-spacing": "-0.02em",
+      "column-gap": "0.3rem",
+      "row-gap": "0.3rem"
+    }
+  ],
+  [
+    "base",
+    ".About_role",
+    {
+      "font-size": "clamp(0.82rem, 0.9vw, 0.92rem)",
+      "font-weight": "500",
+      "line-height": "1.3",
+      "letter-spacing": "-0.005em"
+    }
+  ],
+  [
+    "base",
+    ".About_chapo",
+    {
+      "font-size": "clamp(1.25rem, 1.8vw, 1.75rem)",
+      "font-weight": "500",
+      "line-height": "1.3",
+      "max-width": "34ch"
+    }
+  ],
+  [
+    "(min-width: 768px)",
+    ".About_columns",
+    {
+      "column-gap": "clamp(2rem, 3vw, 4rem)"
+    }
+  ],
+  [
+    "base",
+    ".About_bio",
+    {
+      "font-size": "1.0625rem",
+      "line-height": "1.6"
+    }
+  ],
+  [
+    "base",
+    ".Contact_section",
+    {
+      "padding-inline": "clamp(1rem, 3vw, 2rem)",
+      "padding-block": "clamp(6rem, 12vh, 9rem)"
+    }
+  ],
+  [
+    "base",
+    ".Contact_inner",
+    {
+      "max-width": "1440px"
+    }
+  ],
+  [
+    "base",
+    ".Contact_book",
+    {
+      "column-gap": "clamp(2rem, 4vw, 6rem)",
+      "row-gap": "clamp(2rem, 4vw, 6rem)",
+      "position": "relative",
+      "border-radius": "4px"
+    }
+  ],
+  [
+    "(min-width: 1024px)",
+    ".Contact_book",
+    {
+      "grid-template-columns": "minmax(0px, 0.85fr) minmax(0px, 1.15fr)"
+    }
+  ],
+  [
+    "base",
+    ".Contact_bookBands",
+    {
+      "column-gap": "4px",
+      "row-gap": "4px",
+      "position": "absolute",
+      "top": "clamp(1rem, 2vw, 1.75rem)"
+    }
+  ],
+  [
+    "base",
+    ".Contact_head",
+    {
+      "max-width": "34rem"
+    }
+  ],
+  [
+    "base",
+    ".Contact_title",
+    {
+      "font-size": "clamp(2.25rem, 4.4vw, 4.5rem)",
+      "font-weight": "700",
+      "line-height": "1",
+      "letter-spacing": "-0.03em",
+      "position": "relative"
+    }
+  ],
+  [
+    "base",
+    ".Contact_lead",
+    {
+      "font-size": "clamp(1rem, 1.2vw, 1.25rem)",
+      "line-height": "1.55",
+      "max-width": "44ch"
+    }
+  ],
+  [
+    "base",
+    ".Contact_grid",
+    {
+      "column-gap": "clamp(4rem, 5vw, 6rem)",
+      "row-gap": "clamp(4rem, 5vw, 6rem)"
+    }
+  ],
+  [
+    "(min-width: 1024px)",
+    ".Contact_grid",
+    {
+      "grid-template-columns": "minmax(0px, 0.8fr) minmax(0px, 1.2fr)"
+    }
+  ],
+  [
+    "base",
+    ".Contact_askTitle",
+    {
+      "font-size": "clamp(1.5rem, 2.2vw, 2.25rem)",
+      "font-weight": "700",
+      "letter-spacing": "-0.02em"
+    }
+  ],
+  [
+    "base",
+    ".Contact_direct",
+    {
+      "column-gap": "1.5rem",
+      "row-gap": "0.25rem"
+    }
+  ],
+  [
+    "base",
+    ".Contact_direct a",
+    {
+      "font-weight": "600"
+    }
+  ],
+  [
+    "base",
+    ".Contact_formToggle",
+    {
+      "font-size": "clamp(0.82rem, 0.9vw, 0.92rem)",
+      "font-weight": "500",
+      "line-height": "1.3",
+      "letter-spacing": "-0.005em"
+    }
+  ],
+  [
+    "base",
+    ".Contact_form",
+    {
+      "column-gap": "2rem",
+      "row-gap": "2rem"
+    }
+  ],
+  [
+    "base",
+    ".Contact_row",
+    {
+      "column-gap": "clamp(2rem, 3vw, 4rem)",
+      "row-gap": "clamp(2rem, 3vw, 4rem)"
+    }
+  ],
+  [
+    "(min-width: 480px)",
+    ".Contact_row",
+    {
+      "grid-template-columns": "1fr 1fr"
+    }
+  ],
+  [
+    "base",
+    ".Contact_field",
+    {
+      "column-gap": "0.6rem",
+      "row-gap": "0.6rem"
+    }
+  ],
+  [
+    "base",
+    ".Contact_field span",
+    {
+      "font-size": "clamp(0.82rem, 0.9vw, 0.92rem)",
+      "font-weight": "500",
+      "line-height": "1.3",
+      "letter-spacing": "-0.005em"
+    }
+  ],
+  [
+    "base",
+    ".Contact_field input, .Contact_field select, .Contact_field textarea",
+    {
+      "font-size": "1.0625rem",
+      "border-radius": "0px"
+    }
+  ],
+  [
+    "base",
+    ".Contact_honeypot",
+    {
+      "position": "absolute"
+    }
+  ],
+  [
+    "base",
+    ".Contact_error",
+    {
+      "font-size": "0.9375rem"
+    }
+  ],
+  [
+    "base",
+    ".Contact_submit",
+    {
+      "font-size": "1rem",
+      "font-weight": "600",
+      "line-height": "1",
+      "column-gap": "0.5rem",
+      "row-gap": "0.5rem",
+      "position": "relative",
+      "border-radius": "2px"
+    }
+  ],
+  [
+    "base",
+    ".Contact_success",
+    {
+      "border-radius": "4px"
+    }
+  ],
+  [
+    "base",
+    ".Contact_success p",
+    {
+      "font-size": "1.0625rem",
+      "line-height": "1.55"
+    }
+  ],
+  [
+    "base",
+    ".Contact_successTitle",
+    {
+      "font-size": "1.5rem",
+      "font-weight": "700"
+    }
+  ],
+  [
+    "base",
+    ".Contact_successLink",
+    {
+      "font-weight": "600"
+    }
+  ],
+  [
+    "base",
+    ".Contact_faqTitle",
+    {
+      "font-size": "clamp(0.82rem, 0.9vw, 0.92rem)",
+      "font-weight": "500",
+      "line-height": "1.3",
+      "letter-spacing": "-0.005em"
+    }
+  ],
+  [
+    "base",
+    ".Contact_faqQ",
+    {
+      "font-size": "1.1rem",
+      "font-weight": "500",
+      "line-height": "1.3",
+      "letter-spacing": "-0.01em",
+      "column-gap": "2rem",
+      "row-gap": "2rem"
+    }
+  ],
+  [
+    "(min-width: 768px)",
+    ".Contact_faqQ",
+    {
+      "font-size": "1.3rem"
+    }
+  ],
+  [
+    "base",
+    ".Contact_plus",
+    {
+      "position": "relative"
+    }
+  ],
+  [
+    "base",
+    ".Contact_faqA p",
+    {
+      "font-size": "clamp(1rem, 1.3vw, 1.0625rem)",
+      "line-height": "1.6",
+      "max-width": "60ch"
+    }
+  ],
+  [
+    "base",
+    ".Credibility_section",
+    {
+      "padding-block": "clamp(6rem, 16vh, 12rem)"
+    }
+  ],
+  [
+    "base",
+    ".Credibility_inner",
+    {
+      "padding-inline": "clamp(1rem, 3vw, 2rem)",
+      "max-width": "1600px",
+      "column-gap": "4rem",
+      "row-gap": "4rem"
+    }
+  ],
+  [
+    "(min-width: 1024px)",
+    ".Credibility_inner",
+    {
+      "column-gap": "clamp(1rem, 2vw, 2rem)",
+      "row-gap": "clamp(4rem, 7vw, 9rem)",
+      "grid-template-columns": "repeat(12, minmax(0px, 1fr))"
+    }
+  ],
+  [
+    "base",
+    ".Credibility_numWrap",
+    {
+      "font-size": "clamp(8rem, 26vw, 24rem)",
+      "font-weight": "700",
+      "line-height": "0.8",
+      "letter-spacing": "-0.06em"
+    }
+  ],
+  [
+    "base",
+    ".Credibility_plus",
+    {
+      "font-size": "0.42em",
+      "line-height": "1"
+    }
+  ],
+  [
+    "base",
+    ".Credibility_figLabel",
+    {
+      "font-size": "clamp(0.82rem, 0.9vw, 0.92rem)",
+      "font-weight": "500",
+      "line-height": "1.3",
+      "letter-spacing": "-0.005em"
+    }
+  ],
+  [
+    "base",
+    ".Credibility_figLabel",
+    {
+      "font-size": "clamp(0.8125rem, 1.1vw, 0.9375rem)"
+    }
+  ],
+  [
+    "base",
+    ".Credibility_lead",
+    {
+      "font-size": "1.625rem",
+      "font-weight": "500",
+      "line-height": "1.12",
+      "letter-spacing": "-0.015em"
+    }
+  ],
+  [
+    "(min-width: 768px)",
+    ".Credibility_lead",
+    {
+      "font-size": "clamp(1.75rem, 2.3vw, 2.75rem)"
+    }
+  ],
+  [
+    "base",
+    ".Credibility_bands",
+    {
+      "column-gap": "calc(0.55 * clamp(18px, 2.4vw, 40px))",
+      "row-gap": "calc(0.55 * clamp(18px, 2.4vw, 40px))"
+    }
+  ],
+  [
+    "base",
+    ".Credibility_right",
+    {
+      "font-size": "1.25rem",
+      "font-weight": "500",
+      "line-height": "1.3",
+      "max-width": "40ch"
+    }
+  ],
+  [
+    "(min-width: 768px)",
+    ".Credibility_right",
+    {
+      "font-size": "clamp(1.25rem, 1.45vw, 1.75rem)"
+    }
+  ],
+  [
+    "base",
+    ".Credibility_proofs",
+    {
+      "column-gap": "4rem",
+      "row-gap": "2rem",
+      "grid-template-columns": "1fr"
+    }
+  ],
+  [
+    "(min-width: 480px)",
+    ".Credibility_proofs",
+    {
+      "grid-template-columns": "repeat(2, minmax(0px, 1fr))"
+    }
+  ],
+  [
+    "(min-width: 1024px)",
+    ".Credibility_proofs",
+    {
+      "column-gap": "clamp(1rem, 2vw, 2rem)",
+      "grid-template-columns": "repeat(4, minmax(0px, 1fr))"
+    }
+  ],
+  [
+    "base",
+    ".Credibility_proof",
+    {
+      "column-gap": "1rem",
+      "row-gap": "1rem"
+    }
+  ],
+  [
+    "base",
+    ".Credibility_proofText",
+    {
+      "font-size": "0.9375rem",
+      "font-weight": "500",
+      "line-height": "1.4"
+    }
+  ]
+]

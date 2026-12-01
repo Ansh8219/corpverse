@@ -1,0 +1,355 @@
+{
+  "cycles": [
+    {
+      "cycle": 1,
+      "home": {
+        "path": "/",
+        "scroll": 0,
+        "canvases": 4,
+        "motion": {
+          "scrollTriggers": 31,
+          "tickerTime": 1.306
+        },
+        "lenis": {
+          "active": true,
+          "stopped": false,
+          "scroll": 0
+        },
+        "warm": {
+          "items": 4,
+          "running": false,
+          "floatingPoint": true,
+          "hoverless": true,
+          "lost": false,
+          "energy": 0,
+          "pointer": null,
+          "dye": null
+        },
+        "overflow": 0
+      },
+      "about": {
+        "path": "/about",
+        "scroll": 0,
+        "canvases": 0,
+        "motion": {
+          "scrollTriggers": 0,
+          "tickerTime": 3.117
+        },
+        "lenis": {
+          "active": true,
+          "stopped": false,
+          "scroll": 0
+        },
+        "warm": {
+          "items": 0,
+          "running": false,
+          "floatingPoint": true,
+          "hoverless": true,
+          "lost": true,
+          "energy": 0,
+          "pointer": null,
+          "dye": null
+        },
+        "overflow": 0
+      },
+      "returned": {
+        "path": "/",
+        "scroll": 0,
+        "canvases": 4,
+        "motion": {
+          "scrollTriggers": 31,
+          "tickerTime": 4.844
+        },
+        "lenis": {
+          "active": true,
+          "stopped": false,
+          "scroll": 0
+        },
+        "warm": {
+          "items": 4,
+          "running": false,
+          "floatingPoint": true,
+          "hoverless": true,
+          "lost": false,
+          "energy": 0,
+          "pointer": null,
+          "dye": null
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "cycle": 2,
+      "home": {
+        "path": "/",
+        "scroll": 0,
+        "canvases": 4,
+        "motion": {
+          "scrollTriggers": 31,
+          "tickerTime": 4.89
+        },
+        "lenis": {
+          "active": true,
+          "stopped": false,
+          "scroll": 0
+        },
+        "warm": {
+          "items": 4,
+          "running": false,
+          "floatingPoint": true,
+          "hoverless": true,
+          "lost": false,
+          "energy": 0,
+          "pointer": null,
+          "dye": null
+        },
+        "overflow": 0
+      },
+      "about": {
+        "path": "/about",
+        "scroll": 0,
+        "canvases": 0,
+        "motion": {
+          "scrollTriggers": 0,
+          "tickerTime": 6.647
+        },
+        "lenis": {
+          "active": true,
+          "stopped": false,
+          "scroll": 0
+        },
+        "warm": {
+          "items": 0,
+          "running": false,
+          "floatingPoint": true,
+          "hoverless": true,
+          "lost": true,
+          "energy": 0,
+          "pointer": null,
+          "dye": null
+        },
+        "overflow": 0
+      },
+      "returned": {
+        "path": "/",
+        "scroll": 0,
+        "canvases": 4,
+        "motion": {
+          "scrollTriggers": 31,
+          "tickerTime": 8.39
+        },
+        "lenis": {
+          "active": true,
+          "stopped": false,
+          "scroll": 0
+        },
+        "warm": {
+          "items": 4,
+          "running": false,
+          "floatingPoint": true,
+          "hoverless": true,
+          "lost": false,
+          "energy": 0,
+          "pointer": null,
+          "dye": null
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "cycle": 3,
+      "home": {
+        "path": "/",
+        "scroll": 0,
+        "canvases": 4,
+        "motion": {
+          "scrollTriggers": 31,
+          "tickerTime": 8.39
+        },
+        "lenis": {
+          "active": true,
+          "stopped": false,
+          "scroll": 0
+        },
+        "warm": {
+          "items": 4,
+          "running": false,
+          "floatingPoint": true,
+          "hoverless": true,
+          "lost": false,
+          "energy": 0,
+          "pointer": null,
+          "dye": null
+        },
+        "overflow": 0
+      },
+      "about": {
+        "path": "/about",
+        "scroll": 0,
+        "canvases": 0,
+        "motion": {
+          "scrollTriggers": 0,
+          "tickerTime": 10.18
+        },
+        "lenis": {
+          "active": true,
+          "stopped": false,
+          "scroll": 0
+        },
+        "warm": {
+          "items": 0,
+          "running": false,
+          "floatingPoint": true,
+          "hoverless": true,
+          "lost": true,
+          "energy": 0,
+          "pointer": null,
+          "dye": null
+        },
+        "overflow": 0
+      },
+      "returned": {
+        "path": "/",
+        "scroll": 0,
+        "canvases": 4,
+        "motion": {
+          "scrollTriggers": 31,
+          "tickerTime": 11.94
+        },
+        "lenis": {
+          "active": true,
+          "stopped": false,
+          "scroll": 0
+        },
+        "warm": {
+          "items": 4,
+          "running": false,
+          "floatingPoint": true,
+          "hoverless": true,
+          "lost": false,
+          "energy": 0,
+          "pointer": null,
+          "dye": null
+        },
+        "overflow": 0
+      }
+    }
+  ],
+  "restoration": {
+    "homeBefore": {
+      "path": "/",
+      "scroll": 1800,
+      "canvases": 4,
+      "motion": {
+        "scrollTriggers": 31,
+        "tickerTime": 12.18
+      },
+      "lenis": {
+        "active": true,
+        "stopped": false,
+        "scroll": 1800
+      },
+      "warm": {
+        "items": 4,
+        "running": false,
+        "floatingPoint": true,
+        "hoverless": true,
+        "lost": false,
+        "energy": 0,
+        "pointer": null,
+        "dye": null
+      },
+      "overflow": 0
+    },
+    "aboutBefore": {
+      "path": "/about",
+      "scroll": 720,
+      "canvases": 0,
+      "motion": {
+        "scrollTriggers": 0,
+        "tickerTime": 14.217
+      },
+      "lenis": {
+        "active": true,
+        "stopped": false,
+        "scroll": 720
+      },
+      "warm": {
+        "items": 0,
+        "running": false,
+        "floatingPoint": true,
+        "hoverless": true,
+        "lost": true,
+        "energy": 0,
+        "pointer": null,
+        "dye": null
+      },
+      "overflow": 0
+    },
+    "afterBack": {
+      "path": "/",
+      "scroll": 1800,
+      "canvases": 4,
+      "motion": {
+        "scrollTriggers": 31,
+        "tickerTime": 15.98
+      },
+      "lenis": {
+        "active": true,
+        "stopped": false,
+        "scroll": 1800
+      },
+      "warm": {
+        "items": 4,
+        "running": false,
+        "floatingPoint": true,
+        "hoverless": true,
+        "lost": false,
+        "energy": 0,
+        "pointer": null,
+        "dye": null
+      },
+      "overflow": 0
+    },
+    "afterForward": {
+      "path": "/about",
+      "scroll": 720,
+      "canvases": 0,
+      "motion": {
+        "scrollTriggers": 0,
+        "tickerTime": 17.73
+      },
+      "lenis": {
+        "active": true,
+        "stopped": false,
+        "scroll": 720
+      },
+      "warm": {
+        "items": 0,
+        "running": false,
+        "floatingPoint": true,
+        "hoverless": true,
+        "lost": true,
+        "energy": 0,
+        "pointer": null,
+        "dye": null
+      },
+      "overflow": 0
+    }
+  },
+  "reducedMotion": {
+    "path": "/",
+    "scroll": 0,
+    "canvases": 4,
+    "motion": {
+      "scrollTriggers": 0,
+      "tickerTime": 0.832
+    },
+    "lenis": {
+      "active": false,
+      "stopped": null,
+      "scroll": 0
+    },
+    "overflow": 0
+  }
+}

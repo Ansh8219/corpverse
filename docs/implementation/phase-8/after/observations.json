@@ -1,0 +1,25 @@
+{
+  "menu": {
+    "expanded": "true",
+    "focus": "01Home",
+    "bodyOverflow": "hidden",
+    "dialog": "dialog",
+    "width": 390
+  },
+  "filters": {
+    "active": "Cricket1",
+    "rows": 1,
+    "focus": "CORPVERSEUAETournamentsFor CompaniesAboutMediaContactRegister a teamMenu01Tournament record — 2026Corpverse UAETournamentsEvery Corpverse cup, every edition. Pick one to see the format, category, entry and prizes.All5Padel3Multi-sport1Cricket1CricketSports Fiesta & Cricket Cup24–25 Jan 2026→AnnouncementNew Corpverse studio at Ansar Gallery, DubaiStudio inauguration with Renjith Unni — 28 September 2026.Next edition loadingRegister / Enquire →Get your team in →Ready to compete?Enter your team ↗PagesTournamentsFor CompaniesAboutMediaContactConnectInstagram ↗Team enquiries →Home courtDanube Sports WorldDubai, United Arab EmiratesCorpverse© 2026 Corpverse UAEDubai's corporate sports community.Back to top ↑"
+  },
+  "lightbox": {
+    "open": true,
+    "role": "dialog",
+    "focus": "lightbox__close mono",
+    "bodyOverflow": "hidden"
+  },
+  "form": {
+    "errors": 5,
+    "focus": "type",
+    "invalid": 5
+  }
+}

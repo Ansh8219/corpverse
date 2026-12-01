@@ -1,0 +1,43 @@
+@layer tokens {
+  :root {
+    --cv-ink: #12120f;
+    --cv-paper: #f5f1e9;
+    --cv-print-paper: #e9d6c4;
+    --cv-green: #14453a;
+    --cv-white: #fff;
+    --cv-muted: #5e5d57;
+    --cv-font-display: 'Archivo', Arial, sans-serif;
+    --cv-font-text: 'Archivo', Arial, sans-serif;
+    --cv-font-mono: 'JetBrains Mono', monospace;
+    --cv-weight-regular: 400;
+    --cv-weight-medium: 500;
+    --cv-weight-bold: 700;
+    --cv-gutter: clamp(1rem, 3vw, 2rem);
+    --cv-grid-gap: clamp(1rem, 2vw, 2rem);
+    --cv-wide: 100rem;
+    --cv-content: 75rem;
+    --cv-section-space: clamp(6rem, 12vw, 11rem);
+    --cv-radius: 2px;
+    --cv-nav-layer: 100;
+    --cv-transition-layer: 90;
+    --cv-overlay-layer: 120;
+    --cv-fast: 400ms;
+    --cv-enter: 900ms;
+    --cv-ease-out: cubic-bezier(.22, 1, .36, 1);
+    --cv-ease-in-out: cubic-bezier(.37, 0, .63, 1);
+    --cv-step--1: clamp(.875rem, .8rem + .2vw, 1rem);
+    --cv-step-0: clamp(1rem, .95rem + .25vw, 1.125rem);
+    --cv-step-1: clamp(1.5rem, 1.15rem + 1vw, 2.125rem);
+    --cv-step-2: clamp(2.25rem, 1.5rem + 2.4vw, 4.75rem);
+    --cv-step-3: clamp(4rem, 2rem + 7vw, 10rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important;
+  }
+}

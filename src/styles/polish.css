@@ -1,0 +1,91 @@
+:root {
+  --cv-interaction-fast: 240ms;
+  --cv-interaction: 420ms;
+  --cv-focus: #14453a;
+}
+
+:where(a, button, input, textarea, summary):focus-visible {
+  outline: 2px solid var(--cv-focus);
+  outline-offset: 4px;
+}
+
+.internal-page :where(a, button, input, textarea):focus-visible,
+.footer :where(a, button):focus-visible,
+.menu :where(a, button):focus-visible {
+  outline-color: currentColor;
+}
+
+.curtain--paper { background: #fff; }
+.curtain--ink { background: var(--cv-green); }
+
+.route-loading {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  background: var(--cv-white);
+  color: var(--cv-ink);
+}
+
+.menu__links a {
+  transition: color var(--cv-interaction) var(--cv-ease-out), -webkit-text-stroke-color var(--cv-interaction) var(--cv-ease-out);
+}
+.menu__links a:is(:hover, :focus-visible, .is-active) {
+  color: transparent;
+  -webkit-text-stroke: 1.5px #0a0a0a;
+}
+.menu__links a:focus-visible { outline-offset: 2px; }
+
+.btn { transition: color var(--cv-interaction) var(--cv-ease-out), transform var(--cv-interaction-fast) var(--cv-ease-out); }
+.btn:is(:hover, :focus-visible)::before { transform: none; }
+.btn:active { transform: translateY(1px); }
+
+.internal-page .btn {
+  transition: background-color var(--cv-interaction) var(--cv-ease-out), color var(--cv-interaction) var(--cv-ease-out), border-color var(--cv-interaction) var(--cv-ease-out), transform var(--cv-interaction-fast) var(--cv-ease-out);
+}
+.internal-page .btn:is(:hover, :focus-visible) { background: var(--ip-green); border-color: var(--ip-green); color: #fff; }
+
+.internal-page .filters button {
+  transition: background-color var(--cv-interaction) var(--cv-ease-out), color var(--cv-interaction) var(--cv-ease-out), border-color var(--cv-interaction) var(--cv-ease-out);
+}
+.internal-page .filters button:is(:hover, :focus-visible):not(.is-on) { background: var(--ip-paper); }
+
+.erow:focus-visible .erow__title,
+.erow:hover .erow__title { transform: translateX(18px); color: transparent; -webkit-text-stroke: 1.5px var(--ip-ink, var(--fg)); }
+.erow:focus-visible .erow__arrow,
+.erow:hover .erow__arrow { transform: translateX(6px) rotate(-45deg); }
+
+
+
+
+.field input:focus-visible,
+.field textarea:focus-visible { outline: 0; border-color: currentColor; }
+.internal-page .field input:focus-visible,
+.internal-page .field textarea:focus-visible { border-color: #fff; box-shadow: 0 1px 0 #fff; }
+.form__error a { text-decoration: underline; text-underline-offset: .2em; }
+
+.lightbox__frame { max-width: 90vw; max-height: 85vh; display: grid; place-items: center; }
+.lightbox__close { padding:0.75rem 0.75rem; border: 1px solid rgba(255,255,255,.45); color: #fff; }
+.lightbox__close:is(:hover, :focus-visible) { background: #fff; color: #12120f; }
+
+.footer__col a:not(.footer__big-link),
+.contact__info a {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-position: 100% 100%;
+  background-repeat: no-repeat;
+  background-size: 0 1px;
+  transition: background-size var(--cv-interaction) var(--cv-ease-out), color var(--cv-interaction) var(--cv-ease-out);
+}
+.footer__col a:not(.footer__big-link):is(:hover, :focus-visible),
+.contact__info a:is(:hover, :focus-visible) {
+  background-position: 0 100%;
+  background-size: 100% 1px;
+  text-decoration: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .grain::before { animation: none; transform: none; }
+}
+
+@media (max-width: 640px) {
+  .menu__links a { font-size: clamp(2rem, 8.2vw, 2.5rem); letter-spacing: -.045em; }
+}

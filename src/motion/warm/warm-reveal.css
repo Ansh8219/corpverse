@@ -1,0 +1,5 @@
+.warm-reveal { position: relative; overflow: clip; margin: 0; background: var(--cv-print-paper); }
+.warm-reveal > img, .warm-reveal > canvas { display: block; width: 100%; height: 100%; object-fit: cover; }
+.warm-reveal > canvas { position: absolute; inset: 0; opacity: 0; pointer-events: none; }
+.warm-reveal[data-fallback] > canvas { display: none; }
+@media (prefers-reduced-motion: reduce) { .warm-reveal > canvas { display: none; } }

@@ -1,0 +1,442 @@
+[
+  {
+    "target": "Hero_hero__7U9Rp",
+    "start": "top top",
+    "end": "bottom top",
+    "from": 0,
+    "to": 900,
+    "once": false,
+    "scrub": true,
+    "pin": false
+  },
+  {
+    "target": "Credibility_figure__7j7JJ",
+    "start": "top 80%",
+    "end": null,
+    "from": 324,
+    "to": 1392,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "Credibility_lead__NO7PU undefined",
+    "start": "top 85%",
+    "end": "top 40%",
+    "from": 502,
+    "to": 907,
+    "once": false,
+    "scrub": true,
+    "pin": false
+  },
+  {
+    "target": "Credibility_right__dvA2P undefined",
+    "start": "top 85%",
+    "end": "top 40%",
+    "from": 728,
+    "to": 1133,
+    "once": false,
+    "scrub": true,
+    "pin": false
+  },
+  {
+    "target": "Credibility_bands__n1Ism",
+    "start": "top 90%",
+    "end": "top 45%",
+    "from": 683,
+    "to": 1088,
+    "once": false,
+    "scrub": 0.6,
+    "pin": false
+  },
+  {
+    "target": "Credibility_proof__2PSSW",
+    "start": "top 90%",
+    "end": null,
+    "from": 925,
+    "to": 1789,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "Credibility_proof__2PSSW",
+    "start": "top 90%",
+    "end": null,
+    "from": 925,
+    "to": 1789,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "Credibility_proof__2PSSW",
+    "start": "top 90%",
+    "end": null,
+    "from": 925,
+    "to": 1789,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "Credibility_proof__2PSSW",
+    "start": "top 90%",
+    "end": null,
+    "from": 925,
+    "to": 1789,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "Marquee_marquee__qa6iz",
+    "start": "top bottom",
+    "end": "bottom top",
+    "from": 1033,
+    "to": 2103,
+    "once": false,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "ProgramIndex_row__zJd3w",
+    "start": "top 88%",
+    "end": null,
+    "from": 1601,
+    "to": 2777,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "ProgramIndex_row__zJd3w",
+    "start": "top 88%",
+    "end": null,
+    "from": 1985,
+    "to": 3187,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "ProgramIndex_row__zJd3w",
+    "start": "top 88%",
+    "end": null,
+    "from": 2395,
+    "to": 3571,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "ProgramIndex_row__zJd3w",
+    "start": "top 88%",
+    "end": null,
+    "from": 2779,
+    "to": 3956,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "ProgramIndex_row__zJd3w",
+    "start": "top 58%",
+    "end": "bottom 58%",
+    "from": 1871,
+    "to": 2255,
+    "once": false,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "ProgramIndex_row__zJd3w",
+    "start": "top 58%",
+    "end": "bottom 58%",
+    "from": 2255,
+    "to": 2665,
+    "once": false,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "ProgramIndex_row__zJd3w",
+    "start": "top 58%",
+    "end": "bottom 58%",
+    "from": 2665,
+    "to": 3049,
+    "once": false,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "ProgramIndex_row__zJd3w",
+    "start": "top 58%",
+    "end": "bottom 58%",
+    "from": 3049,
+    "to": 3434,
+    "once": false,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "Bands_rule__y_oKE Bands_right__OQyjf ",
+    "start": "top 95%",
+    "end": "top 45%",
+    "from": 4064,
+    "to": 4514,
+    "once": false,
+    "scrub": 0.6,
+    "pin": false
+  },
+  {
+    "target": "Process_section__MrkaD",
+    "start": "top 75%",
+    "end": null,
+    "from": 4482,
+    "to": 8324,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "Process_step__NmVqW ",
+    "start": "top 78%",
+    "end": null,
+    "from": 4653,
+    "to": 6058,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "Process_step__NmVqW ",
+    "start": "top 65%",
+    "end": "bottom 45%",
+    "from": 4770,
+    "to": 5653,
+    "once": false,
+    "scrub": 0.4,
+    "pin": false
+  },
+  {
+    "target": "Process_step__NmVqW Process_off__1NRVk",
+    "start": "top 78%",
+    "end": null,
+    "from": 5485,
+    "to": 6720,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "Process_step__NmVqW Process_off__1NRVk",
+    "start": "top 65%",
+    "end": "bottom 45%",
+    "from": 5602,
+    "to": 6315,
+    "once": false,
+    "scrub": 0.4,
+    "pin": false
+  },
+  {
+    "target": "Process_step__NmVqW ",
+    "start": "top 78%",
+    "end": null,
+    "from": 6148,
+    "to": 7553,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "Process_step__NmVqW ",
+    "start": "top 65%",
+    "end": "bottom 45%",
+    "from": 6265,
+    "to": 7148,
+    "once": false,
+    "scrub": 0.4,
+    "pin": false
+  },
+  {
+    "target": "Process_step__NmVqW Process_off__1NRVk",
+    "start": "top 78%",
+    "end": null,
+    "from": 6981,
+    "to": 8216,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "Process_step__NmVqW Process_off__1NRVk",
+    "start": "top 65%",
+    "end": "bottom 45%",
+    "from": 7098,
+    "to": 7811,
+    "once": false,
+    "scrub": 0.4,
+    "pin": false
+  },
+  {
+    "target": "About_media__HNLVj",
+    "start": "top 82%",
+    "end": null,
+    "from": 8253,
+    "to": 9540,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "About_quote__g0d73",
+    "start": "top 85%",
+    "end": "bottom 55%",
+    "from": 7685,
+    "to": 8268,
+    "once": false,
+    "scrub": true,
+    "pin": false
+  },
+  {
+    "target": "About_quote__g0d73",
+    "start": "top 75%",
+    "end": "bottom 50%",
+    "from": 7775,
+    "to": 8313,
+    "once": false,
+    "scrub": 0.6,
+    "pin": false
+  },
+  {
+    "target": "About_name___de6Q undefined",
+    "start": "top 88%",
+    "end": null,
+    "from": 8227,
+    "to": 9102,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "About_chapo__6SxZ6 undefined",
+    "start": "top 88%",
+    "end": null,
+    "from": 8353,
+    "to": 9280,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "About_bio__B4DTK undefined",
+    "start": "top 88%",
+    "end": null,
+    "from": 8564,
+    "to": 9492,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "About_bio__B4DTK undefined",
+    "start": "top 88%",
+    "end": null,
+    "from": 8716,
+    "to": 9644,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "About_bio__B4DTK undefined",
+    "start": "top 88%",
+    "end": null,
+    "from": 8564,
+    "to": 9465,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "About_bio__B4DTK undefined",
+    "start": "top 88%",
+    "end": null,
+    "from": 8689,
+    "to": 9590,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "About_bio__B4DTK undefined",
+    "start": "top 88%",
+    "end": null,
+    "from": 8814,
+    "to": 9715,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "section Pricing_section__prq_7",
+    "start": "top 72%",
+    "end": null,
+    "from": 10449,
+    "to": 12248,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "Pricing_plans__A4kdO",
+    "start": "top 80%",
+    "end": null,
+    "from": 10815,
+    "to": 11937,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "Bands_rule__y_oKE Bands_left__gWTuh ",
+    "start": "top 95%",
+    "end": "top 45%",
+    "from": 11393,
+    "to": 11843,
+    "once": false,
+    "scrub": 0.6,
+    "pin": false
+  },
+  {
+    "target": "JournalIndex_sec__Sd8To",
+    "start": "top 85%",
+    "end": null,
+    "from": 11720,
+    "to": 13493,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "Contact_book__nfXh8",
+    "start": "top 75%",
+    "end": null,
+    "from": 12926,
+    "to": 14230,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  },
+  {
+    "target": "RLogoDraw_wrap__TWWPz Footer_logo___8UFn",
+    "start": "top 88%",
+    "end": null,
+    "from": 14715,
+    "to": 16083,
+    "once": true,
+    "scrub": false,
+    "pin": false
+  }
+]

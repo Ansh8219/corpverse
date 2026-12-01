@@ -1,0 +1,1589 @@
+[
+  {
+    "name": "desktop-01-start",
+    "y": 0,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": 0,
+    "height": 900,
+    "transforms": [
+      [
+        "Hero_media__1qD7Q",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "Hero_video___DszC",
+        "scale(1.05, 1.05)",
+        ""
+      ],
+      [
+        {},
+        "",
+        "1"
+      ],
+      [
+        {},
+        "",
+        "0"
+      ],
+      [
+        {},
+        "",
+        "1"
+      ],
+      [
+        {},
+        "",
+        "0"
+      ],
+      [
+        {},
+        "",
+        "1"
+      ],
+      [
+        {},
+        "",
+        "0"
+      ],
+      [
+        {},
+        "",
+        "0"
+      ],
+      [
+        {},
+        "",
+        "1"
+      ],
+      [
+        {},
+        "",
+        "0"
+      ],
+      [
+        {},
+        "",
+        "0"
+      ]
+    ]
+  },
+  {
+    "name": "desktop-01-middle",
+    "y": 0,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": 0,
+    "height": 900,
+    "transforms": [
+      [
+        "Hero_media__1qD7Q",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "Hero_video___DszC",
+        "scale(1.05, 1.05)",
+        ""
+      ],
+      [
+        {},
+        "",
+        "1"
+      ],
+      [
+        {},
+        "",
+        "0"
+      ],
+      [
+        {},
+        "",
+        "1"
+      ],
+      [
+        {},
+        "",
+        "0"
+      ],
+      [
+        {},
+        "",
+        "1"
+      ],
+      [
+        {},
+        "",
+        "0"
+      ],
+      [
+        {},
+        "",
+        "0"
+      ],
+      [
+        {},
+        "",
+        "1"
+      ],
+      [
+        {},
+        "",
+        "0"
+      ],
+      [
+        {},
+        "",
+        "0"
+      ]
+    ]
+  },
+  {
+    "name": "desktop-01-end",
+    "y": 108,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": -108,
+    "height": 900,
+    "transforms": [
+      [
+        "Hero_media__1qD7Q",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "Hero_video___DszC",
+        "translate(0%, 0.96%) translate3d(0px, 0px, 0px) scale(1.068, 1.068)",
+        ""
+      ],
+      [
+        {},
+        "",
+        "1"
+      ],
+      [
+        {},
+        "",
+        "0"
+      ],
+      [
+        {},
+        "",
+        "1"
+      ],
+      [
+        {},
+        "",
+        "0"
+      ],
+      [
+        {},
+        "",
+        "1"
+      ],
+      [
+        {},
+        "",
+        "0"
+      ],
+      [
+        {},
+        "",
+        "0"
+      ],
+      [
+        {},
+        "",
+        "1"
+      ],
+      [
+        {},
+        "",
+        "0"
+      ],
+      [
+        {},
+        "",
+        "0"
+      ]
+    ]
+  },
+  {
+    "name": "desktop-02-start",
+    "y": 738,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": 162,
+    "height": 1033,
+    "transforms": [
+      [
+        "Credibility_numWrap__Va9pj",
+        "translate(0%, 0.1142%) translate3d(0px, 0px, 0px)",
+        "0.9971"
+      ],
+      [
+        "Credibility_plus__vZc0n",
+        "translate(-57.0558%, 0%) translate3d(0px, 0px, 0px)",
+        "0.0491"
+      ],
+      [
+        "Credibility_figLabel__p5Jq_",
+        "translate3d(0px, 3.3244px, 0px)",
+        "0.8153"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ]
+    ]
+  },
+  {
+    "name": "desktop-02-middle",
+    "y": 940,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": -40,
+    "height": 1033,
+    "transforms": [
+      [
+        "Credibility_numWrap__Va9pj",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "Credibility_plus__vZc0n",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "Credibility_figLabel__p5Jq_",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ]
+    ]
+  },
+  {
+    "name": "desktop-02-end",
+    "y": 1141,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": -241,
+    "height": 1033,
+    "transforms": [
+      [
+        "Credibility_numWrap__Va9pj",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "Credibility_plus__vZc0n",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "Credibility_figLabel__p5Jq_",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ],
+      [
+        "Credibility_word__sHcjn",
+        "",
+        "1"
+      ]
+    ]
+  },
+  {
+    "name": "desktop-03-start",
+    "y": 1941,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": 162.203125,
+    "height": 2100,
+    "transforms": [
+      [
+        "ProgramIndex_h2__f3Yl4",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "translate3d(0px, 0px, 0px) scale(0.0019, 1)",
+        ""
+      ],
+      [
+        "",
+        "translate3d(0px, 0px, 0px) scale(0.0874, 1)",
+        ""
+      ],
+      [
+        "",
+        "translate3d(0px, 0px, 0px) scale(0.0199, 1)",
+        ""
+      ],
+      [
+        "ProgramIndex_row__zJd3w",
+        "",
+        ""
+      ],
+      [
+        "",
+        "translate(0%, 0.123%) translate3d(0px, 0px, 0px)",
+        ""
+      ],
+      [
+        "ProgramIndex_txt__xa0v1",
+        "translate3d(0px, 0.0205px, 0px)",
+        "0.9989"
+      ],
+      [
+        "ProgramIndex_row__zJd3w",
+        "",
+        ""
+      ],
+      [
+        "ProgramIndex_layer__WqhlA",
+        "",
+        ""
+      ],
+      [
+        "ProgramIndex_img__WPoqs",
+        "",
+        ""
+      ],
+      [
+        "ProgramIndex_layer__WqhlA",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "name": "desktop-03-middle",
+    "y": 2676,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": -572.796875,
+    "height": 2100,
+    "transforms": [
+      [
+        "ProgramIndex_row__zJd3w",
+        "",
+        ""
+      ],
+      [
+        "ProgramIndex_txt__xa0v1",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "ProgramIndex_row__zJd3w",
+        "",
+        ""
+      ],
+      [
+        "",
+        "translate(0%, 0.0808%) translate3d(0px, 0px, 0px)",
+        ""
+      ],
+      [
+        "ProgramIndex_txt__xa0v1",
+        "translate3d(0px, 0.0067px, 0px)",
+        "0.9996"
+      ],
+      [
+        "ProgramIndex_row__zJd3w",
+        "",
+        ""
+      ],
+      [
+        "",
+        "translate(0%, 0.0808%) translate3d(0px, 0px, 0px)",
+        ""
+      ],
+      [
+        "ProgramIndex_txt__xa0v1",
+        "translate3d(0px, 0.0067px, 0px)",
+        "0.9996"
+      ],
+      [
+        "ProgramIndex_row__zJd3w",
+        "",
+        ""
+      ],
+      [
+        "ProgramIndex_layer__WqhlA",
+        "",
+        ""
+      ],
+      [
+        "ProgramIndex_img__WPoqs",
+        "",
+        ""
+      ],
+      [
+        "ProgramIndex_layer__WqhlA",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "name": "desktop-03-end",
+    "y": 3411,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": -1307.796875,
+    "height": 2100,
+    "transforms": [
+      [
+        "ProgramIndex_row__zJd3w",
+        "",
+        ""
+      ],
+      [
+        "ProgramIndex_txt__xa0v1",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "ProgramIndex_row__zJd3w",
+        "",
+        ""
+      ],
+      [
+        "",
+        "translate(0%, 0.077%) translate3d(0px, 0px, 0px)",
+        ""
+      ],
+      [
+        "ProgramIndex_txt__xa0v1",
+        "translate3d(0px, 0.0058px, 0px)",
+        "0.9997"
+      ],
+      [
+        "ProgramIndex_layer__WqhlA",
+        "",
+        ""
+      ],
+      [
+        "ProgramIndex_img__WPoqs",
+        "",
+        ""
+      ],
+      [
+        "ProgramIndex_layer__WqhlA",
+        "",
+        ""
+      ],
+      [
+        "ProgramIndex_img__WPoqs",
+        "",
+        ""
+      ],
+      [
+        "ProgramIndex_layer__WqhlA",
+        "",
+        ""
+      ],
+      [
+        "ProgramIndex_img__WPoqs",
+        "",
+        ""
+      ],
+      [
+        "ProgramIndex_layer__WqhlA",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "name": "desktop-04-start",
+    "y": 4041,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": 162.046875,
+    "height": 716,
+    "transforms": []
+  },
+  {
+    "name": "desktop-04-middle",
+    "y": 4084,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": 119.046875,
+    "height": 716,
+    "transforms": []
+  },
+  {
+    "name": "desktop-04-end",
+    "y": 4127,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": 76.046875,
+    "height": 716,
+    "transforms": []
+  },
+  {
+    "name": "desktop-05-start",
+    "y": 4995,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": 161.609375,
+    "height": 3167,
+    "transforms": [
+      [
+        "Process_trackFill__Rnws1",
+        "translate3d(0px, 0px, 0px) scale(0.2548, 1)",
+        ""
+      ],
+      [
+        "Process_trackFill__Rnws1",
+        "scale(0, 1)",
+        ""
+      ],
+      [
+        "Process_trackFill__Rnws1",
+        "scale(0, 1)",
+        ""
+      ],
+      [
+        "Process_trackFill__Rnws1",
+        "scale(0, 1)",
+        ""
+      ],
+      [
+        "Process_num__7047O",
+        "translate(0%, 0.0178%) translate3d(0px, 0px, 0px)",
+        ""
+      ],
+      [
+        "Process_media__qIbGX",
+        "",
+        ""
+      ],
+      [
+        "Process_img__jlfQ2",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "name": "desktop-05-middle",
+    "y": 6263,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": -1106.390625,
+    "height": 3167,
+    "transforms": [
+      [
+        "Process_trackFill__Rnws1",
+        "translate(0px, 0px)",
+        ""
+      ],
+      [
+        "Process_trackFill__Rnws1",
+        "translate3d(0px, 0px, 0px) scale(0.9271, 1)",
+        ""
+      ],
+      [
+        "Process_trackFill__Rnws1",
+        "scale(0, 1)",
+        ""
+      ],
+      [
+        "Process_trackFill__Rnws1",
+        "scale(0, 1)",
+        ""
+      ],
+      [
+        "Process_num__7047O",
+        "translate(0%, 0.0087%) translate3d(0px, 0px, 0px)",
+        ""
+      ],
+      [
+        "Process_stepTitle__oGgSf",
+        "translate3d(0px, 0.0096px, 0px)",
+        "0.9996"
+      ],
+      [
+        "Process_stepText__Txnod",
+        "translate3d(0px, 0.273px, 0px)",
+        "0.9829"
+      ],
+      [
+        "Process_media__qIbGX",
+        "",
+        ""
+      ],
+      [
+        "Process_img__jlfQ2",
+        "",
+        ""
+      ],
+      [
+        "Process_num__7047O",
+        "translate(0%, 0.0087%) translate3d(0px, 0px, 0px)",
+        ""
+      ],
+      [
+        "Process_media__qIbGX",
+        "",
+        ""
+      ],
+      [
+        "Process_img__jlfQ2",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "name": "desktop-05-end",
+    "y": 7532,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": -2375.390625,
+    "height": 3167,
+    "transforms": [
+      [
+        "Process_trackFill__Rnws1",
+        "translate(0px, 0px)",
+        ""
+      ],
+      [
+        "Process_trackFill__Rnws1",
+        "translate(0px, 0px)",
+        ""
+      ],
+      [
+        "Process_trackFill__Rnws1",
+        "translate(0px, 0px)",
+        ""
+      ],
+      [
+        "Process_trackFill__Rnws1",
+        "translate3d(0px, 0px, 0px) scale(0.6087, 1)",
+        ""
+      ],
+      [
+        "Process_stepText__Txnod",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "Process_media__qIbGX",
+        "",
+        ""
+      ],
+      [
+        "Process_img__jlfQ2",
+        "",
+        ""
+      ],
+      [
+        "Process_num__7047O",
+        "translate(0%, 0.0036%) translate3d(0px, 0px, 0px)",
+        ""
+      ],
+      [
+        "Process_stepTitle__oGgSf",
+        "translate3d(0px, 0.0034px, 0px)",
+        "0.9999"
+      ],
+      [
+        "Process_stepText__Txnod",
+        "translate3d(0px, 0.1769px, 0px)",
+        "0.9889"
+      ],
+      [
+        "Process_media__qIbGX",
+        "",
+        ""
+      ],
+      [
+        "Process_img__jlfQ2",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "name": "desktop-06-start",
+    "y": 8162,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": 161.796875,
+    "height": 1489,
+    "transforms": [
+      [
+        "About_word__KhxNp",
+        "",
+        "1"
+      ],
+      [
+        "About_word__KhxNp",
+        "",
+        "1"
+      ],
+      [
+        "About_word__KhxNp",
+        "",
+        "1"
+      ],
+      [
+        "About_word__KhxNp",
+        "",
+        "1"
+      ],
+      [
+        "About_word__KhxNp",
+        "",
+        "1"
+      ],
+      [
+        "About_word__KhxNp",
+        "",
+        "1"
+      ],
+      [
+        "About_word__KhxNp",
+        "",
+        "1"
+      ],
+      [
+        "About_word__KhxNp",
+        "",
+        "1"
+      ],
+      [
+        "About_word__KhxNp",
+        "",
+        "1"
+      ],
+      [
+        "About_word__KhxNp",
+        "",
+        "1"
+      ],
+      [
+        "About_word__KhxNp",
+        "",
+        "0.7967"
+      ],
+      [
+        "About_word__KhxNp",
+        "",
+        "0.5387"
+      ]
+    ]
+  },
+  {
+    "name": "desktop-06-middle",
+    "y": 8591,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": -267.203125,
+    "height": 1489,
+    "transforms": [
+      [
+        "About_word__KhxNp",
+        "",
+        "1"
+      ],
+      [
+        "About_word__KhxNp",
+        "",
+        "1"
+      ],
+      [
+        "About_word__KhxNp",
+        "",
+        "1"
+      ],
+      [
+        "About_word__KhxNp",
+        "",
+        "1"
+      ],
+      [
+        "About_word__KhxNp",
+        "",
+        "1"
+      ],
+      [
+        "About_word__KhxNp",
+        "",
+        "1"
+      ],
+      [
+        "About_word__KhxNp",
+        "",
+        "1"
+      ],
+      [
+        "About_word__KhxNp",
+        "",
+        "1"
+      ],
+      [
+        "About_word__KhxNp",
+        "",
+        "1"
+      ],
+      [
+        "About_quoteBand___lwEO",
+        "translate(0px, 0px)",
+        ""
+      ],
+      [
+        "About_quoteBand___lwEO",
+        "translate(0px, 0px)",
+        ""
+      ],
+      [
+        "About_media__HNLVj",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "name": "desktop-06-end",
+    "y": 9021,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": -697.203125,
+    "height": 1489,
+    "transforms": [
+      [
+        "About_media__HNLVj",
+        "",
+        ""
+      ],
+      [
+        "About_img__WHPrL",
+        "",
+        ""
+      ],
+      [
+        "WarmReveal_canvas__c5TQU",
+        "",
+        "1"
+      ],
+      [
+        "About_name___de6Q undefined",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "About_chapo__6SxZ6 undefined",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "About_bio__B4DTK undefined",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "About_bio__B4DTK undefined",
+        "translate3d(0px, 0.0397px, 0px)",
+        "0.9986"
+      ],
+      [
+        "About_bio__B4DTK undefined",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "About_bio__B4DTK undefined",
+        "translate3d(0px, 0.0397px, 0px)",
+        "0.9986"
+      ],
+      [
+        "About_bio__B4DTK undefined",
+        "translate3d(0px, 0.0047px, 0px)",
+        "0.9998"
+      ]
+    ]
+  },
+  {
+    "name": "desktop-07-start",
+    "y": 9651,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": 161.515625,
+    "height": 1284,
+    "transforms": [
+      [
+        "Testimonials_title__wvOZj",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "translate3d(0px, 0px, 0px) scale(0.0059, 1)",
+        ""
+      ],
+      [
+        "",
+        "translate3d(0px, 0px, 0px) scale(0.1665, 1)",
+        ""
+      ],
+      [
+        "",
+        "translate3d(0px, 0px, 0px) scale(0.0116, 1)",
+        ""
+      ],
+      [
+        "",
+        "translate3d(0px, 0px, 0px) scale(0.2274, 1)",
+        ""
+      ],
+      [
+        "",
+        "translate3d(0px, 0px, 0px) scale(0.0209, 1)",
+        ""
+      ],
+      [
+        "",
+        "translate3d(0px, 0px, 0px) scale(0.3036, 1)",
+        ""
+      ],
+      [
+        "",
+        "translate3d(0px, 0px, 0px) scale(0.0348, 1)",
+        ""
+      ],
+      [
+        "",
+        "translate3d(0px, 0px, 0px) scale(0.3975, 1)",
+        ""
+      ],
+      [
+        "",
+        "translate3d(0px, 0px, 0px) scale(0.0547, 1)",
+        ""
+      ],
+      [
+        "",
+        "translate3d(0px, 0px, 0px) scale(0.5115, 1)",
+        ""
+      ]
+    ]
+  },
+  {
+    "name": "desktop-07-middle",
+    "y": 9978,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": -165.484375,
+    "height": 1284,
+    "transforms": [
+      [
+        "Testimonials_title__wvOZj",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "name": "desktop-07-end",
+    "y": 10305,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": -492.484375,
+    "height": 1284,
+    "transforms": [
+      [
+        "",
+        "translate3d(0px, 0px, 0px) scale(0.9126, 1)",
+        ""
+      ]
+    ]
+  },
+  {
+    "name": "desktop-08-start",
+    "y": 10935,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": 161.859375,
+    "height": 1151,
+    "transforms": [
+      [
+        "Pricing_signatureLine__yBYjc",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "Pricing_signatureLine__yBYjc",
+        "translate3d(0px, 0px, 0px)",
+        "1"
+      ],
+      [
+        "Pricing_signatureLine__yBYjc",
+        "translate3d(0px, 0.0113px, 0px)",
+        "0.9992"
+      ],
+      [
+        "Pricing_planBar__NXsIF",
+        "translate3d(0px, 0px, 0px)",
+        ""
+      ],
+      [
+        "Pricing_planBody__pP1ij",
+        "translate3d(0px, 0.2831px, 0px)",
+        "0.9921"
+      ],
+      [
+        "Pricing_planBar__NXsIF",
+        "translate3d(0px, 0px, 0px) scale(0.9973, 1)",
+        ""
+      ],
+      [
+        "Pricing_planBody__pP1ij",
+        "translate3d(0px, 1.5205px, 0px)",
+        "0.9578"
+      ],
+      [
+        "Pricing_planBar__NXsIF",
+        "translate3d(0px, 0px, 0px) scale(0.9363, 1)",
+        ""
+      ],
+      [
+        "Pricing_planBody__pP1ij",
+        "translate3d(0px, 4.9483px, 0px)",
+        "0.8625"
+      ]
+    ]
+  },
+  {
+    "name": "desktop-08-middle",
+    "y": 11195,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": -98.140625,
+    "height": 1151,
+    "transforms": [
+      [
+        "Pricing_signatureLine__yBYjc",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "Pricing_signatureLine__yBYjc",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "Pricing_signatureLine__yBYjc",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "Pricing_planBar__NXsIF",
+        "translate(0px, 0px)",
+        ""
+      ],
+      [
+        "Pricing_planBody__pP1ij",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "Pricing_planBar__NXsIF",
+        "translate(0px, 0px)",
+        ""
+      ],
+      [
+        "Pricing_planBody__pP1ij",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "Pricing_planBar__NXsIF",
+        "translate(0px, 0px)",
+        ""
+      ],
+      [
+        "Pricing_planBody__pP1ij",
+        "translate(0px, 0px)",
+        "1"
+      ]
+    ]
+  },
+  {
+    "name": "desktop-08-end",
+    "y": 11456,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": -359.140625,
+    "height": 1151,
+    "transforms": [
+      [
+        "Pricing_planBar__NXsIF",
+        "translate(0px, 0px)",
+        ""
+      ],
+      [
+        "Pricing_planBody__pP1ij",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "Pricing_planBar__NXsIF",
+        "translate(0px, 0px)",
+        ""
+      ],
+      [
+        "Pricing_planBody__pP1ij",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "Pricing_planBar__NXsIF",
+        "translate(0px, 0px)",
+        ""
+      ],
+      [
+        "Pricing_planBody__pP1ij",
+        "translate(0px, 0px)",
+        "1"
+      ]
+    ]
+  },
+  {
+    "name": "desktop-09-start",
+    "y": 12323,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": 162.1875,
+    "height": 1008,
+    "transforms": [
+      [
+        "JournalIndex_card__fDsHV",
+        "translate3d(0px, 0.0052px, 0px)",
+        "0.9999"
+      ],
+      [
+        "JournalIndex_img__m4OWD",
+        "",
+        ""
+      ],
+      [
+        "WarmReveal_canvas__c5TQU",
+        "",
+        "1"
+      ],
+      [
+        "JournalIndex_card__fDsHV",
+        "translate3d(0px, 0.1062px, 0px)",
+        "0.9973"
+      ],
+      [
+        "JournalIndex_img__m4OWD",
+        "",
+        ""
+      ],
+      [
+        "WarmReveal_canvas__c5TQU",
+        "",
+        "1"
+      ],
+      [
+        "JournalIndex_card__fDsHV",
+        "translate3d(0px, 0.5799px, 0px)",
+        "0.9855"
+      ],
+      [
+        "JournalIndex_img__m4OWD",
+        "",
+        ""
+      ],
+      [
+        "WarmReveal_canvas__c5TQU",
+        "",
+        "1"
+      ]
+    ]
+  },
+  {
+    "name": "desktop-09-middle",
+    "y": 12512,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": -26.8125,
+    "height": 1008,
+    "transforms": [
+      [
+        "JournalIndex_card__fDsHV",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "JournalIndex_img__m4OWD",
+        "",
+        ""
+      ],
+      [
+        "WarmReveal_canvas__c5TQU",
+        "",
+        "1"
+      ],
+      [
+        "JournalIndex_card__fDsHV",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "JournalIndex_img__m4OWD",
+        "",
+        ""
+      ],
+      [
+        "WarmReveal_canvas__c5TQU",
+        "",
+        "1"
+      ],
+      [
+        "JournalIndex_card__fDsHV",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "JournalIndex_img__m4OWD",
+        "",
+        ""
+      ],
+      [
+        "WarmReveal_canvas__c5TQU",
+        "",
+        "1"
+      ]
+    ]
+  },
+  {
+    "name": "desktop-09-end",
+    "y": 12701,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": -215.8125,
+    "height": 1008,
+    "transforms": [
+      [
+        "JournalIndex_card__fDsHV",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "JournalIndex_img__m4OWD",
+        "",
+        ""
+      ],
+      [
+        "WarmReveal_canvas__c5TQU",
+        "",
+        "1"
+      ],
+      [
+        "JournalIndex_card__fDsHV",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "JournalIndex_img__m4OWD",
+        "",
+        ""
+      ],
+      [
+        "WarmReveal_canvas__c5TQU",
+        "",
+        "1"
+      ],
+      [
+        "JournalIndex_card__fDsHV",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "JournalIndex_img__m4OWD",
+        "",
+        ""
+      ],
+      [
+        "WarmReveal_canvas__c5TQU",
+        "",
+        "1"
+      ]
+    ]
+  },
+  {
+    "name": "desktop-10-start",
+    "y": 13331,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": 162.28125,
+    "height": 1393,
+    "transforms": [
+      [
+        "Contact_bookBand__uI0Ni",
+        "translate(0px, 0px)",
+        ""
+      ],
+      [
+        "Contact_bookBand__uI0Ni",
+        "translate3d(0px, 0px, 0px)",
+        ""
+      ],
+      [
+        "Contact_bookBand__uI0Ni",
+        "translate3d(0px, 0px, 0px) scale(0.9996, 1)",
+        ""
+      ],
+      [
+        "Contact_lead__T4odX",
+        "translate3d(0px, 0.6445px, 0px)",
+        "0.9642"
+      ],
+      [
+        "Contact_bookTool__WRvV1",
+        "translate3d(0px, 4.1236px, 0px)",
+        "0.8625"
+      ]
+    ]
+  },
+  {
+    "name": "desktop-10-middle",
+    "y": 13713,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": -219.71875,
+    "height": 1393,
+    "transforms": [
+      [
+        "Contact_lead__T4odX",
+        "translate(0px, 0px)",
+        "1"
+      ],
+      [
+        "Contact_bookTool__WRvV1",
+        "translate(0px, 0px)",
+        "1"
+      ]
+    ]
+  },
+  {
+    "name": "desktop-10-end",
+    "y": 14095,
+    "viewport": [
+      1440,
+      900
+    ],
+    "top": -601.71875,
+    "height": 1393,
+    "transforms": [
+      [
+        "Contact_bookTool__WRvV1",
+        "translate(0px, 0px)",
+        "1"
+      ]
+    ]
+  }
+]

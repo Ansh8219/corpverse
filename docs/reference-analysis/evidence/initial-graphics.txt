@@ -1,0 +1,4 @@
+Script ran on page and returned:
+```json
+{"contexts":[{"type":"webgl2","ok":true,"version":"WebGL 2.0 (OpenGL ES 3.0 Chromium)","index":-1,"class":"","connected":false},{"type":"2d","ok":true,"index":0,"class":"WarmReveal_canvas__c5TQU","connected":true},{"type":"2d","ok":true,"index":1,"class":"WarmReveal_canvas__c5TQU","connected":true},{"type":"2d","ok":true,"index":2,"class":"WarmReveal_canvas__c5TQU","connected":true},{"type":"2d","ok":true,"index":3,"class":"WarmReveal_canvas__c5TQU","connected":true}],"video":"https://www.reconnectmethod.fr/videos/reconnect-hero-bassin-arcachon.mp4","libraries":[["4bd1b696-291fb3e011b7bcee.js",["react-dom"]],["c15bf2b0-a9491707a80155af.js",["gsap.registerPlugin"]],["5756-b2f56b869475f5ad.js",["gsap.registerPlugin","GSAP 3.11.0"]],["3343-2c5d02b3e6cc8e39.js",["gsap.registerPlugin","lenisVersion","lenis-smooth"]]]}
+```

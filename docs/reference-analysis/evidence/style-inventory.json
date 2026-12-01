@@ -1,0 +1,813 @@
+{
+  "root": {
+    "--ann-offset": "44px"
+  },
+  "media": {
+    "(prefers-reduced-motion: reduce)": 17,
+    "(max-width: 767px)": 21,
+    "(min-width: 768px)": 38,
+    "(min-width: 1024px)": 71,
+    "(min-width: 1280px)": 2,
+    "(max-width: 1023px)": 7,
+    "(max-width: 479px)": 3,
+    "(min-width: 480px)": 3
+  },
+  "colors": {
+    "rgb(18, 18, 15)": 259,
+    "rgba(0, 0, 0, 0)": 64,
+    "rgb(255, 255, 255)": 39,
+    "rgb(245, 241, 233)": 97,
+    "rgb(14, 42, 36)": 4,
+    "rgb(230, 221, 206)": 16,
+    "rgb(94, 93, 87)": 44,
+    "rgba(245, 241, 233, 0.78)": 3,
+    "rgb(20, 69, 58)": 8,
+    "rgba(18, 18, 15, 0.82)": 2,
+    "rgba(245, 241, 233, 0.74)": 1,
+    "rgba(245, 241, 233, 0.5)": 1,
+    "rgba(245, 241, 233, 0.45)": 1,
+    "rgba(245, 241, 233, 0.75)": 2,
+    "rgb(139, 138, 133)": 30,
+    "rgb(0, 0, 0)": 2,
+    "rgba(14, 42, 36, 0.35)": 3,
+    "rgba(18, 18, 15, 0.65)": 1,
+    "rgba(255, 255, 255, 0.96)": 1,
+    "rgba(18, 18, 15, 0.08)": 3,
+    "rgba(18, 18, 15, 0.25)": 6,
+    "rgba(18, 18, 15, 0.06)": 1,
+    "rgba(18, 18, 15, 0.6)": 3,
+    "rgba(18, 18, 15, 0.14)": 22,
+    "rgba(245, 241, 233, 0.7)": 1,
+    "rgba(18, 18, 15, 0.55)": 3,
+    "rgba(18, 18, 15, 0.7)": 9,
+    "rgba(18, 18, 15, 0.28)": 1,
+    "rgba(245, 241, 233, 0.72)": 4,
+    "rgba(245, 241, 233, 0.28)": 12,
+    "rgba(245, 241, 233, 0.55)": 4,
+    "rgba(0, 0, 0, 0.35)": 1,
+    "rgba(255, 255, 255, 0.88)": 1,
+    "rgba(18, 18, 15, 0.2)": 14,
+    "rgb(158, 150, 137)": 12,
+    "rgba(18, 18, 15, 0.72)": 4,
+    "rgba(18, 18, 15, 0.8)": 4,
+    "rgba(18, 18, 15, 0.45)": 1,
+    "rgba(18, 18, 15, 0.22)": 8,
+    "rgba(255, 255, 255, 0.6)": 1,
+    "rgba(18, 18, 15, 0.12)": 8,
+    "rgba(18, 18, 15, 0.75)": 4,
+    "rgba(18, 18, 15, 0.05)": 1,
+    "rgba(18, 18, 15, 0.4)": 2,
+    "#12120F": 6,
+    "rgba(18, 18, 15, 0.78)": 4,
+    "rgba(18, 18, 15, 0.66)": 2,
+    "rgba(18, 18, 15, 0.18)": 5,
+    "rgba(18, 18, 15, 0.36)": 1,
+    "rgba(18, 18, 15, 0.07)": 1,
+    "rgba(18, 18, 15, 0.86)": 2,
+    "rgba(18, 18, 15, 0.38)": 2,
+    "rgb(138, 66, 32)": 1,
+    "rgba(18, 18, 15, 0.1)": 5,
+    "rgba(18, 18, 15, 0.16)": 9,
+    "rgba(18, 18, 15, 0.5)": 7,
+    "rgba(18, 18, 15, 0.35)": 1,
+    "rgba(245, 241, 233, 0.2)": 4,
+    "rgba(245, 241, 233, 0.82)": 1,
+    "rgba(18, 18, 15, 0.62)": 1
+  },
+  "fontSizes": [
+    "1.0625rem",
+    "inherit",
+    "clamp(0.82rem, 0.9vw, 0.92rem)",
+    "2.125rem",
+    "3rem",
+    "1.25rem",
+    "1.5rem",
+    "clamp(1.35rem, 2vw, 1.9rem)",
+    "clamp(0.98rem, 1.05vw, 1.05rem)",
+    "0.9375rem",
+    "1.4rem",
+    "0.8125rem",
+    "clamp(2.6rem, 4vw, 3.6rem)",
+    "1rem",
+    "clamp(1.6rem, 6vw, 2.6rem)",
+    "clamp(1.9rem, 2.6vw, 2.9rem)",
+    "clamp(2.4rem, 8vw, 6.5rem)",
+    "1.2rem",
+    "0.6875rem",
+    "0.625rem",
+    "clamp(2.25rem, 4.6vw, 4.75rem)",
+    "1.3rem",
+    "1.9rem",
+    "clamp(1.6rem, 2.6vw, 2.4rem)",
+    "clamp(1.4rem, 2vw, 1.9rem)",
+    "clamp(2.25rem, 7vw, 6.5rem)",
+    "clamp(2.5rem, 6vw, 6rem)",
+    "clamp(1rem, 1.3vw, 1.25rem)",
+    "clamp(4.5rem, 10vw, 8.5rem)",
+    "clamp(2.5rem, 4.8vw, 5rem)",
+    "clamp(1.0625rem, 1.3vw, 1.25rem)",
+    "clamp(1rem, 1.2vw, 1.25rem)",
+    "clamp(1.375rem, 1.9vw, 1.875rem)",
+    "clamp(3.5rem, 5.4vw, 6rem)",
+    "clamp(2rem, 3.6vw, 3.25rem)",
+    "clamp(0.75rem, 2.9vw, 0.9375rem)",
+    "clamp(2.25rem, min(3.8vw, 6.4vh), 4rem)",
+    "clamp(7rem, 17vw, 15rem)",
+    "clamp(2rem, 3vw, 3rem)",
+    "clamp(0.95rem, 1.1vw, 1.05rem)",
+    "clamp(1.25rem, 2.2vw, 2rem)",
+    "clamp(3rem, 15vw, 9rem)",
+    "clamp(5rem, 7.6vw, 10.5rem)",
+    "clamp(1.5rem, 2.6vw, 2.4rem)",
+    "clamp(1rem, 1.2vw, 1.15rem)",
+    "clamp(2.2rem, 4.6vw, 4.4rem)",
+    "clamp(1.9rem, 3.4vw, 3.2rem)",
+    "clamp(1.1rem, 1.35vw, 1.3rem)",
+    "clamp(2.6rem, 6.5vw, 6.5rem)",
+    "clamp(1.2rem, 1.6vw, 1.5rem)",
+    "1.625rem",
+    "clamp(3.4rem, 15vw, 10.5rem)",
+    "clamp(5rem, 9.5vw, 10.5rem)",
+    "clamp(1.15rem, 1.5vw, 1.4rem)",
+    "clamp(1.4rem, 2.4vw, 2.1rem)",
+    "clamp(1.6rem, 3vw, 2.4rem)",
+    "clamp(1.05rem, 1.4vw, 1.3rem)",
+    "clamp(2.2rem, 5.2vw, 5.25rem)",
+    "clamp(1.45rem, 2.3vw, 2.35rem)",
+    "clamp(1.25rem, 1.8vw, 1.6rem)",
+    "clamp(2.4rem, 5.6vw, 6.5rem)",
+    "clamp(5.5rem, 11vw, 12rem)",
+    "clamp(1.5rem, 2.4vw, 2.6rem)",
+    "clamp(7rem, 13vw, 15rem)",
+    "clamp(1.7rem, 3.5vw, 3.9rem)",
+    "clamp(1.0625rem, 1.25vw, 1.25rem)",
+    "clamp(1.4rem, 1.8vw, 1.9rem)",
+    "clamp(2.4rem, 4vw, 3.4rem)",
+    "clamp(1.05rem, 1.15vw, 1.2rem)",
+    "clamp(1.7rem, 2.8vw, 2.6rem)",
+    "clamp(2.6rem, 6.2vw, 6.4rem)",
+    "clamp(1.2rem, 1.7vw, 1.6rem)",
+    "clamp(1.1rem, 1.4vw, 1.3rem)",
+    "0.75rem",
+    "clamp(1.7rem, 3vw, 2.8rem)",
+    "1.6rem",
+    "clamp(1.0625rem, 1.4vw, 1.25rem)",
+    "clamp(2rem, 3.6vw, 3.4rem)",
+    "clamp(2.6rem, 6.4vw, 6.6rem)",
+    "clamp(2.4rem, 5vw, 5rem)",
+    "clamp(1.25rem, 1.6vw, 1.5rem)",
+    "clamp(1.9rem, 4.2vw, 4.2rem)",
+    "clamp(2.4rem, 5.2vw, 5rem)",
+    "clamp(1.45rem, 2vw, 2rem)",
+    "clamp(2.1rem, 4.6vw, 4.6rem)",
+    "max(.8125rem,var(--u)*4.6)",
+    "max(.75rem,var(--u)*5.64)",
+    "calc(var(--u)*64.35)",
+    "max(.75rem,var(--u)*3.7)",
+    "max(1.05rem,var(--u)*7.76)",
+    "max(.6875rem,var(--u)*3)",
+    "max(.6875rem,var(--u)*3.3)",
+    "max(.8125rem,var(--u)*3.9)",
+    "clamp(1.6rem, 3.4vw, 2.3rem)",
+    "clamp(1.8rem, 3vw, 2.8rem)",
+    "clamp(1.15rem, 1.6vw, 1.5rem)",
+    "clamp(2.25rem, 4.4vw, 4.5rem)",
+    "calc(1.5rem + var(--size)*3rem)",
+    "calc(1.75rem + var(--size)*clamp(2rem,5vw,6rem))",
+    "clamp(1rem, 1.25vw, 1.25rem)",
+    "clamp(2.6rem, 7.4vw, 8.5rem)",
+    "clamp(2rem, 3.6vw, 3.5rem)",
+    "clamp(1.25rem, 1.8vw, 1.75rem)",
+    "4.6em",
+    "clamp(2.1rem, 4.4vw, 4.4rem)",
+    "clamp(1.125rem, 1.5vw, 1.375rem)",
+    "clamp(1rem, 1.4vw, 1.25rem)",
+    "clamp(1.5rem, 2.2vw, 2.25rem)",
+    "1.1rem",
+    "clamp(1rem, 1.3vw, 1.0625rem)",
+    "clamp(8rem, 26vw, 24rem)",
+    "0.42em",
+    "clamp(0.8125rem, 1.1vw, 0.9375rem)",
+    "clamp(1.75rem, 2.3vw, 2.75rem)",
+    "clamp(1.25rem, 1.45vw, 1.75rem)"
+  ],
+  "cursor": [
+    "pointer",
+    "not-allowed",
+    "inherit",
+    "default"
+  ],
+  "hover": [
+    [
+      "all",
+      ".container--text a:hover",
+      {
+        "color": "rgb(94, 93, 87)"
+      }
+    ],
+    [
+      "all",
+      ".Footer_cta__lP2ez:hover",
+      {
+        "opacity": "0.86"
+      }
+    ],
+    [
+      "all",
+      ".Footer_col__rWJao a:focus-visible, .Footer_col__rWJao a:hover",
+      {
+        "color": "rgb(245, 241, 233)"
+      }
+    ],
+    [
+      "all",
+      ".Footer_meta__TdTfd a:hover",
+      {
+        "color": "rgb(245, 241, 233)"
+      }
+    ],
+    [
+      "all",
+      ".Button_btn__nhntQ:focus-visible, .Button_btn__nhntQ:hover",
+      {
+        "color": "rgb(245, 241, 233)"
+      }
+    ],
+    [
+      "all",
+      ".Button_btn__nhntQ:focus-visible::before, .Button_btn__nhntQ:hover::before",
+      {
+        "transform": "translate(-50%, -50%) scale(1)"
+      }
+    ],
+    [
+      "all",
+      ".Button_primary__swzAa:focus-visible, .Button_primary__swzAa:hover",
+      {
+        "color": "rgb(245, 241, 233)"
+      }
+    ],
+    [
+      "all",
+      ".Button_primary__swzAa:focus-visible::before, .Button_primary__swzAa:hover::before",
+      {
+        "transform": "translate(-50%, -50%) scale(1)"
+      }
+    ],
+    [
+      "all",
+      ".Button_primary__swzAa:focus-visible, .Button_primary__swzAa:hover",
+      {
+        "color": "rgb(18, 18, 15)"
+      }
+    ],
+    [
+      "all",
+      ".Button_ghost__lEOCo:focus-visible, .Button_ghost__lEOCo:hover",
+      {
+        "color": "rgb(245, 241, 233)"
+      }
+    ],
+    [
+      "all",
+      ".Button_ghost__lEOCo:focus-visible::before, .Button_ghost__lEOCo:hover::before",
+      {
+        "transform": "translate(-50%, -50%) scale(1)"
+      }
+    ],
+    [
+      "all",
+      ".Nav_cta__O1lPr:hover",
+      {
+        "background-color": "rgb(255, 255, 255)",
+        "color": "rgb(0, 0, 0)",
+        "opacity": "0.86"
+      }
+    ],
+    [
+      "all",
+      ".Nav_solid__UfM_N .Nav_cta__O1lPr:hover",
+      {
+        "opacity": "1",
+        "background-color": "rgb(14, 42, 36)"
+      }
+    ],
+    [
+      "all",
+      ".Nav_burger__oG599:hover .Nav_burgerIcon__JXMQq span:last-child",
+      {
+        "width": "24px"
+      }
+    ],
+    [
+      "all",
+      ".Nav_panelLinks__paf_n > li > a:hover",
+      {
+        "translate": "0.35rem"
+      }
+    ],
+    [
+      "all",
+      ".Nav_sub__Dm5R7 a:hover",
+      {
+        "color": "rgb(18, 18, 15)"
+      }
+    ],
+    [
+      "all",
+      ".BookWidget_pill__bjweb:hover",
+      {
+        "background-color": "rgb(14, 42, 36)"
+      }
+    ],
+    [
+      "all",
+      ".BookWidget_barBook__xyx11:focus-visible, .BookWidget_barBook__xyx11:hover",
+      {
+        "color": "rgb(245, 241, 233)"
+      }
+    ],
+    [
+      "all",
+      ".BookWidget_barBook__xyx11:focus-visible::before, .BookWidget_barBook__xyx11:hover::before",
+      {
+        "transform": "translate(-50%, -50%) scale(1)"
+      }
+    ],
+    [
+      "all",
+      ".BookWidget_barBook__xyx11:focus-visible, .BookWidget_barBook__xyx11:hover",
+      {
+        "color": "rgb(18, 18, 15)"
+      }
+    ],
+    [
+      "all",
+      ".BookWidget_barCall__KMMU8:focus-visible, .BookWidget_barCall__KMMU8:hover",
+      {
+        "color": "rgb(245, 241, 233)"
+      }
+    ],
+    [
+      "all",
+      ".BookWidget_barCall__KMMU8:focus-visible::before, .BookWidget_barCall__KMMU8:hover::before",
+      {
+        "transform": "translate(-50%, -50%) scale(1)"
+      }
+    ],
+    [
+      "all",
+      ".BookWidget_close__RkjJq:hover",
+      {
+        "background-color": "rgb(245, 241, 233)"
+      }
+    ],
+    [
+      "all",
+      ".BookWidget_next__iBn4d:focus-visible, .BookWidget_next__iBn4d:hover",
+      {
+        "color": "rgb(245, 241, 233)"
+      }
+    ],
+    [
+      "all",
+      ".BookWidget_next__iBn4d:focus-visible::before, .BookWidget_next__iBn4d:hover::before",
+      {
+        "transform": "translate(-50%, -50%) scale(1)"
+      }
+    ],
+    [
+      "all",
+      ".BookWidget_next__iBn4d:focus-visible, .BookWidget_next__iBn4d:hover",
+      {
+        "color": "rgb(18, 18, 15)"
+      }
+    ],
+    [
+      "all",
+      ".CookieConsent_text__Z6dYZ a:hover",
+      {
+        "color": "rgb(94, 93, 87)"
+      }
+    ],
+    [
+      "all",
+      ".CookieConsent_refuse__KBnbD:hover",
+      {
+        "color": "rgb(245, 241, 233)",
+        "border-top-color": "rgba(245, 241, 233, 0.55)",
+        "border-right-color": "rgba(245, 241, 233, 0.55)",
+        "border-bottom-color": "rgba(245, 241, 233, 0.55)",
+        "border-left-color": "rgba(245, 241, 233, 0.55)"
+      }
+    ],
+    [
+      "all",
+      ".CookieConsent_accept__WaPJV:hover",
+      {
+        "background-color": "rgb(18, 18, 15)",
+        "border-top-color": "rgb(18, 18, 15)",
+        "border-right-color": "rgb(18, 18, 15)",
+        "border-bottom-color": "rgb(18, 18, 15)",
+        "border-left-color": "rgb(18, 18, 15)"
+      }
+    ],
+    [
+      "all",
+      ".CookieConsent_settingsLink__JmnSc:hover",
+      {
+        "color": "rgb(94, 93, 87)"
+      }
+    ],
+    [
+      "all",
+      ".JournalIndex_filter__nXney:hover",
+      {
+        "border-top-color": "rgb(18, 18, 15)",
+        "border-right-color": "rgb(18, 18, 15)",
+        "border-bottom-color": "rgb(18, 18, 15)",
+        "border-left-color": "rgb(18, 18, 15)"
+      }
+    ],
+    [
+      "all",
+      ".JournalIndex_link__M01Gf:hover .JournalIndex_img__m4OWD",
+      {
+        "transform": "scale(1.04)"
+      }
+    ],
+    [
+      "all",
+      ".JournalIndex_link__M01Gf:hover .JournalIndex_title__uFebd",
+      {
+        "color": "rgb(94, 93, 87)"
+      }
+    ],
+    [
+      "all",
+      ".JournalIndex_more__9r0mR:hover",
+      {
+        "color": "rgb(94, 93, 87)",
+        "text-decoration-thickness": "2px"
+      }
+    ],
+    [
+      "all",
+      ".Marquee_link__GjVXr:hover",
+      {
+        "text-decoration-line": "underline"
+      }
+    ],
+    [
+      "all",
+      ".GiftTeaser_stage__PLRmU:hover .GiftTeaser_tilt__46F8l",
+      {
+        "transform": "rotate(-2deg)"
+      }
+    ],
+    [
+      "all",
+      ".Pricing_toggle__iQJLQ:hover",
+      {
+        "color": "rgb(94, 93, 87)"
+      }
+    ],
+    [
+      "all",
+      ".Pricing_engageBtn__1EXS2:hover, .Pricing_season__kw61R:hover",
+      {
+        "border-top-color": "rgb(18, 18, 15)",
+        "border-right-color": "rgb(18, 18, 15)",
+        "border-bottom-color": "rgb(18, 18, 15)",
+        "border-left-color": "rgb(18, 18, 15)"
+      }
+    ],
+    [
+      "all",
+      ".ProgramHero_crumb__pcfrQ ol a:focus-visible, .ProgramHero_crumb__pcfrQ ol a:hover",
+      {
+        "color": "rgb(18, 18, 15)"
+      }
+    ],
+    [
+      "all",
+      ".ProgramHero_crumb__pcfrQ ol a:focus-visible::after, .ProgramHero_crumb__pcfrQ ol a:hover::after",
+      {
+        "transform": "scaleX(1)",
+        "transform-origin": "left center"
+      }
+    ],
+    [
+      "all",
+      ".ProgramIndex_link__y8lEp:hover",
+      {
+        "text-decoration-thickness": "2px",
+        "color": "rgb(94, 93, 87)"
+      }
+    ],
+    [
+      "all",
+      ".ProgramQuiz_card__nxI1k:focus-visible, .ProgramQuiz_card__nxI1k:hover",
+      {
+        "background-color": "rgb(18, 18, 15)",
+        "color": "rgb(245, 241, 233)"
+      }
+    ],
+    [
+      "all",
+      ".ProgramQuiz_link__5EZgf:hover, .ProgramQuiz_textBtn__ayp7g:hover",
+      {
+        "text-decoration-thickness": "2px",
+        "color": "rgb(94, 93, 87)"
+      }
+    ],
+    [
+      "all",
+      ".Testimonials_link__J0X1Q:focus-visible svg, .Testimonials_link__J0X1Q:hover svg",
+      {
+        "transform": "translateX(4px)"
+      }
+    ],
+    [
+      "all",
+      ".Testimonials_btn__vb_RO:hover",
+      {
+        "background-image": "initial",
+        "background-position-x": "initial",
+        "background-position-y": "initial",
+        "background-size": "initial",
+        "background-repeat": "initial",
+        "background-attachment": "initial",
+        "background-origin": "initial",
+        "background-clip": "initial",
+        "background-color": "rgb(20, 69, 58)",
+        "color": "rgb(245, 241, 233)"
+      }
+    ],
+    [
+      "all",
+      ".PortableText_link__MAgS3:hover",
+      {
+        "color": "rgb(94, 93, 87)"
+      }
+    ],
+    [
+      "all",
+      ".Article_crumbs__poaGh a:hover",
+      {
+        "color": "rgb(18, 18, 15)"
+      }
+    ],
+    [
+      "all",
+      ".Article_toc__Gah92 a:hover, .Article_toc__Gah92 a[data-on]",
+      {
+        "color": "rgb(18, 18, 15)"
+      }
+    ],
+    [
+      "all",
+      ".Article_nextLink__zao7u:hover",
+      {
+        "color": "rgb(94, 93, 87)"
+      }
+    ],
+    [
+      "all",
+      ".RequestFallback_primary__I5Hy5:focus-visible, .RequestFallback_primary__I5Hy5:hover",
+      {
+        "color": "rgb(245, 241, 233)"
+      }
+    ],
+    [
+      "all",
+      ".RequestFallback_primary__I5Hy5:focus-visible::before, .RequestFallback_primary__I5Hy5:hover::before",
+      {
+        "transform": "translate(-50%, -50%) scale(1)"
+      }
+    ],
+    [
+      "all",
+      ".RequestFallback_primary__I5Hy5:focus-visible, .RequestFallback_primary__I5Hy5:hover",
+      {
+        "color": "rgb(18, 18, 15)"
+      }
+    ],
+    [
+      "all",
+      ".RequestFallback_ghost__zmCTF:focus-visible, .RequestFallback_ghost__zmCTF:hover",
+      {
+        "color": "rgb(245, 241, 233)"
+      }
+    ],
+    [
+      "all",
+      ".RequestFallback_ghost__zmCTF:focus-visible::before, .RequestFallback_ghost__zmCTF:hover::before",
+      {
+        "transform": "translate(-50%, -50%) scale(1)"
+      }
+    ],
+    [
+      "all",
+      ".RequestFallback_link__qzIIA:hover",
+      {
+        "color": "rgb(94, 93, 87)"
+      }
+    ],
+    [
+      "all",
+      ".Form_chip__OF16A input:hover + span",
+      {
+        "border-top-color": "rgb(18, 18, 15)",
+        "border-right-color": "rgb(18, 18, 15)",
+        "border-bottom-color": "rgb(18, 18, 15)",
+        "border-left-color": "rgb(18, 18, 15)"
+      }
+    ],
+    [
+      "all",
+      ".Form_submit__OvJzY:focus-visible, .Form_submit__OvJzY:hover",
+      {
+        "color": "rgb(245, 241, 233)"
+      }
+    ],
+    [
+      "all",
+      ".Form_submit__OvJzY:focus-visible::before, .Form_submit__OvJzY:hover::before",
+      {
+        "transform": "translate(-50%, -50%) scale(1)"
+      }
+    ],
+    [
+      "all",
+      ".Form_submit__OvJzY:focus-visible, .Form_submit__OvJzY:hover",
+      {
+        "color": "rgb(18, 18, 15)"
+      }
+    ],
+    [
+      "all",
+      ".Booking_recapPhone__LKPEu:hover",
+      {
+        "color": "rgb(94, 93, 87)"
+      }
+    ],
+    [
+      "all",
+      ".Booking_type__RLzdV:hover .Booking_typeBody___NswK",
+      {
+        "border-top-color": "rgba(18, 18, 15, 0.5)",
+        "border-right-color": "rgba(18, 18, 15, 0.5)",
+        "border-bottom-color": "rgba(18, 18, 15, 0.5)",
+        "border-left-color": "rgba(18, 18, 15, 0.5)"
+      }
+    ],
+    [
+      "all",
+      ".Booking_day__GF0uL:hover:not(.Booking_off__e9X2q) .Booking_dayBody__MFzAd",
+      {
+        "border-top-color": "rgb(18, 18, 15)",
+        "border-right-color": "rgb(18, 18, 15)",
+        "border-bottom-color": "rgb(18, 18, 15)",
+        "border-left-color": "rgb(18, 18, 15)"
+      }
+    ],
+    [
+      "all",
+      ".Booking_back__o4LZr:hover",
+      {
+        "color": "rgb(94, 93, 87)"
+      }
+    ],
+    [
+      "all",
+      ".Booking_next__qy9G_:focus-visible, .Booking_next__qy9G_:hover",
+      {
+        "color": "rgb(245, 241, 233)"
+      }
+    ],
+    [
+      "all",
+      ".Booking_next__qy9G_:focus-visible::before, .Booking_next__qy9G_:hover::before",
+      {
+        "transform": "translate(-50%, -50%) scale(1)"
+      }
+    ],
+    [
+      "all",
+      ".Editorial_crumb__10GdN ol a:hover",
+      {
+        "color": "rgb(18, 18, 15)"
+      }
+    ],
+    [
+      "all",
+      ".Editorial_ctaPhone__l681g:hover",
+      {
+        "color": "rgb(94, 93, 87)"
+      }
+    ],
+    [
+      "all",
+      ".GiftCard_pack__Zuf9j input:hover + .GiftCard_packFace__YnQLw",
+      {
+        "border-top-color": "rgb(18, 18, 15)",
+        "border-right-color": "rgb(18, 18, 15)",
+        "border-bottom-color": "rgb(18, 18, 15)",
+        "border-left-color": "rgb(18, 18, 15)"
+      }
+    ],
+    [
+      "all",
+      ".GiftCard_link__sIyKg:focus-visible, .GiftCard_link__sIyKg:hover",
+      {
+        "color": "rgb(245, 241, 233)"
+      }
+    ],
+    [
+      "all",
+      ".GiftCard_link__sIyKg:focus-visible::before, .GiftCard_link__sIyKg:hover::before",
+      {
+        "transform": "translate(-50%, -50%) scale(1)"
+      }
+    ],
+    [
+      "all",
+      "a.Coordinates_item__UqC30:hover .Coordinates_value__IeSkF",
+      {
+        "color": "rgb(94, 93, 87)"
+      }
+    ],
+    [
+      "all",
+      ".EntryPoints_card__BiiyU:hover",
+      {
+        "border-top-color": "rgb(18, 18, 15)",
+        "border-right-color": "rgb(18, 18, 15)",
+        "border-bottom-color": "rgb(18, 18, 15)",
+        "border-left-color": "rgb(18, 18, 15)",
+        "transform": "translateY(-3px)"
+      }
+    ],
+    [
+      "all",
+      ".Faq_item__k_Kgf[open] .Faq_q__ZMeV5, .Faq_summary__uPx35:hover .Faq_q__ZMeV5",
+      {
+        "color": "rgb(18, 18, 15)"
+      }
+    ],
+    [
+      "all",
+      ".BookingQuick_type__NMeC6:hover .BookingQuick_typeCard__mBa2m",
+      {
+        "border-top-color": "rgb(245, 241, 233)",
+        "border-right-color": "rgb(245, 241, 233)",
+        "border-bottom-color": "rgb(245, 241, 233)",
+        "border-left-color": "rgb(245, 241, 233)"
+      }
+    ],
+    [
+      "all",
+      ".BookingQuick_next__h_jJk:hover",
+      {
+        "background-image": "initial",
+        "background-position-x": "initial",
+        "background-position-y": "initial",
+        "background-size": "initial",
+        "background-repeat": "initial",
+        "background-attachment": "initial",
+        "background-origin": "initial",
+        "background-clip": "initial",
+        "background-color": "rgb(255, 255, 255)"
+      }
+    ],
+    [
+      "all",
+      ".Contact_direct__0sfYY a:hover",
+      {
+        "color": "rgb(94, 93, 87)"
+      }
+    ],
+    [
+      "all",
+      ".Contact_submit__mPOhr:focus-visible, .Contact_submit__mPOhr:hover",
+      {
+        "color": "rgb(245, 241, 233)"
+      }
+    ],
+    [
+      "all",
+      ".Contact_submit__mPOhr:focus-visible::before, .Contact_submit__mPOhr:hover::before",
+      {
+        "transform": "translate(-50%, -50%) scale(1)"
+      }
+    ],
+    [
+      "all",
+      ".Contact_submit__mPOhr:focus-visible, .Contact_submit__mPOhr:hover",
+      {
+        "color": "rgb(18, 18, 15)"
+      }
+    ]
+  ]
+}
