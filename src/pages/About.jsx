@@ -1,3 +1,4 @@
+import { sportsImage } from '../config/sportsImagery'
 import Page from '../components/Page'
 import PageHero from '../components/PageHero'
 import ScrollText from '../components/ScrollText'
@@ -8,20 +9,22 @@ import Img from '../components/Img'
 import { Lines, Reveal } from '../components/Reveal'
 import { about, news } from '../data/content'
 
+const venueIllustration = sportsImage['padel-cup']
+const appearanceIllustration = sportsImage['courtside-strategy']
+
 export default function About() {
   return (
     <Page title="About">
-      <PageHero index="03" kicker="Dubai's corporate sports community" title="About us" />
+      <PageHero image={sportsImage["post-match"]} index="03" kicker="Dubai's corporate sports community" title="About us" />
 
       <section className="statement wrap">
         <span className="mono statement__k">( The idea )</span>
         <ScrollText text={about.intro} className="display-text" />
       </section>
 
-      <section className="pillars">
+      <section className="pillars wrap" aria-label="What brings teams together">
         {about.pillars.map((p, i) => (
           <Reveal className="pillar" key={p.title} delay={i * 0.08}>
-            <span className="mono">0{i + 1}</span>
             <h3 className="display">{p.title}</h3>
             <p>{p.text}</p>
           </Reveal>
@@ -30,7 +33,8 @@ export default function About() {
 
       <section className="venue">
         <div className="venue__media">
-          <Img src={about.venue.image} alt={about.venue.name} className="cover" label="DSW" />
+          <Img src={venueIllustration.src} alt={venueIllustration.alt} className="cover" />
+          <span className="about-image-note">Illustrative image</span>
         </div>
         <div className="venue__body">
           <p className="mono">Home court</p>
@@ -39,7 +43,7 @@ export default function About() {
         </div>
       </section>
 
-      <Celebrity />
+      <Celebrity illustration={appearanceIllustration} />
 
       <section className="section section--tight wrap">
         <Reveal className="news">

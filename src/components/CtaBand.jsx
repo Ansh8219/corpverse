@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom'
 import Arrow from './Arrow'
-import FitText from './FitText'
 
 export default function CtaBand({ kicker = 'Next cup loading', line = 'Get your team in' }) {
   return (
@@ -10,7 +9,7 @@ export default function CtaBand({ kicker = 'Next cup loading', line = 'Get your 
           <span>{kicker}</span>
           <span>Register / Enquire <Arrow/></span>
         </div>
-        <FitText className="display">{line} <Arrow/></FitText>
+        <div className="display cta__title">{line} <Arrow/></div>
       </Link>
     </section>
   )

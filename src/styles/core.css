@@ -1,11 +1,14 @@
 @layer tokens {
   :root {
-    --cv-ink: #12120f;
-    --cv-paper: #f5f1e9;
+    --cv-ink: #241318;
+    --cv-paper: #fff0e3;
     --cv-print-paper: #e9d6c4;
-    --cv-green: #14453a;
-    --cv-white: #fff;
-    --cv-muted: #5e5d57;
+    --cv-green: #8b3045;
+    --cv-white: #fff9f2;
+    --cv-accent: #ffbf74;
+    --cv-gradient: linear-gradient(125deg, #2a151c 0%, #6e293c 55%, #a84935 100%);
+    --cv-gradient-light: linear-gradient(135deg, #fff9f2, #ffecdc 58%, #f5dce1);
+    --cv-muted: #63464a;
     --cv-font-display: 'Archivo', Arial, sans-serif;
     --cv-font-text: 'Archivo', Arial, sans-serif;
     --cv-font-mono: 'JetBrains Mono', monospace;

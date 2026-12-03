@@ -1,3 +1,4 @@
+import { sportsImage } from '../config/sportsImagery'
 import { useState } from 'react'
 import Page from '../components/Page'
 import PageHero from '../components/PageHero'
@@ -24,11 +25,11 @@ export default function Tournaments() {
 
   return (
     <Page title="Tournaments">
-      <PageHero
+      <PageHero image={sportsImage["padel-cup"]}
         index="01"
         kicker="Tournament record — 2026"
         title="Tournaments"
-        intro="Every Corpverse cup, every edition. Pick one to see the format, category, entry and prizes."
+        intro="Explore past Corpverse tournaments in Dubai. Find match formats, venues and edition details by sport."
       />
       <section className="section section--tight wrap">
         <div className="filters" role="tablist" aria-label="Filter tournaments by sport">

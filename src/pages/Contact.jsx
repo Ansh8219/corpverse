@@ -1,3 +1,4 @@
+import { sportsImage } from '../config/sportsImagery'
 import Page from '../components/Page'
 import PageHero from '../components/PageHero'
 import EnquiryForm from '../components/EnquiryForm'
@@ -7,7 +8,7 @@ import { brand } from '../data/content'
 export default function Contact() {
   return (
     <Page title="Contact">
-      <PageHero index="05" kicker="Register · Host · Partner" title="Get in touch" />
+      <PageHero image={sportsImage["courtside-strategy"]} index="05" kicker="Register · Host · Partner" title="Get in touch" />
       <section className="contact wrap">
         <Reveal className="contact__info">
           <p className="lead">Register a team for the next cup, host a tournament for your company, or partner with Corpverse. We reply within 24 hours.</p>

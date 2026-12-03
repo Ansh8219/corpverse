@@ -108,19 +108,25 @@ export default function EnquiryForm() {
 
   return (
     <form ref={form} className="form" onSubmit={onSubmit} noValidate aria-busy={status === 'sending'}>
-      {choice('type', '01 — I want to *', enquiry.types)}
-      <div className="form__grid">
-        {input('name', 'Full name *', { autoComplete: 'name' })}
-        {input('company', 'Company *', { autoComplete: 'organization' })}
-        {input('email', 'Work email *', { type: 'email', autoComplete: 'email' })}
-        {input('phone', 'Phone *', { type: 'tel', autoComplete: 'tel', placeholder: '+971' })}
+      <div className="form__columns">
+        <div className="form__group">
+          {choice('type', '01 — I want to *', enquiry.types)}
+          <div className="form__grid">
+            {input('name', 'Full name *', { autoComplete: 'name' })}
+            {input('company', 'Company *', { autoComplete: 'organization' })}
+            {input('email', 'Work email *', { type: 'email', autoComplete: 'email' })}
+            {input('phone', 'Phone *', { type: 'tel', autoComplete: 'tel', placeholder: '+971' })}
+          </div>
+        </div>
+        <div className="form__group">
+          {choice('sport', '02 — Sport', enquiry.sports)}
+          {choice('size', '03 — Number of players', enquiry.sizes)}
+          <label className="field">
+            <span>Message</span>
+            <textarea id="enquiry-message" name="message" rows="3" value={values.message} onChange={set('message')} placeholder="Category, dates, anything else" />
+          </label>
+        </div>
       </div>
-      {choice('sport', '02 — Sport', enquiry.sports)}
-      {choice('size', '03 — Number of players', enquiry.sizes)}
-      <label className="field">
-        <span>Message</span>
-        <textarea id="enquiry-message" name="message" rows="3" value={values.message} onChange={set('message')} placeholder="Category, dates, anything else" />
-      </label>
       {status === 'error' && <p className="form__error" role="alert">Something went wrong. Please try again.</p>}
       {status === 'unconfigured' && <p className="form__error" role="alert">Online delivery is awaiting final configuration. Please contact <a href={brand.instagram} target="_blank" rel="noreferrer">{brand.instagramHandle} on Instagram <Arrow dir="upright"/></a>.</p>}
       <button type="submit" className="btn btn--xl" disabled={status === 'sending'}>

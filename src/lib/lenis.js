@@ -52,7 +52,7 @@ export function startLenis() {
 }
 
 export function scrollToPosition(top = 0) {
-  if (lenis) lenis.scrollTo(top, { immediate: true })
+  if (lenis) lenis.scrollTo(top, { immediate: true, force: true })
   else window.scrollTo({ top, behavior: 'instant' })
   requestAnimationFrame(() => ScrollTrigger.refresh())
 }

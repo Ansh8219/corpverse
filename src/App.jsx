@@ -1,5 +1,5 @@
-import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react'
-import { Routes, Route, useLocation, useNavigationType } from 'react-router-dom'
+import { lazy, Suspense, useCallback, useEffect, useState } from 'react'
+import { Routes, Route, useLocation } from 'react-router-dom'
 import { AnimatePresence } from 'motion/react'
 import Nav from './components/Nav'
 import Footer from './components/Footer'
@@ -21,9 +21,6 @@ const NotFound = lazy(() => import('./pages/NotFound'))
 
 export default function App() {
   const location = useLocation()
-  const navigationType = useNavigationType()
-  const scrollPositions = useRef(new Map())
-  const previousLocation = useRef(location.key)
   const [loading, setLoading] = useState(() => {
     const capture = import.meta.env.DEV && new URLSearchParams(location.search).get('capture') === '1'
     return location.pathname === '/' && !capture && !matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -37,16 +34,9 @@ export default function App() {
   }, [])
 
   useEffect(() => {
-    if (previousLocation.current !== location.key) {
-      scrollPositions.current.set(previousLocation.current, window.scrollY)
-      previousLocation.current = location.key
-    }
+    history.scrollRestoration = 'manual'
+    scrollToPosition(0)
   }, [location.key])
-
-  const restoreRouteScroll = useCallback(() => {
-    const top = navigationType === 'POP' ? scrollPositions.current.get(location.key) || 0 : 0
-    scrollToPosition(top)
-  }, [location.key, navigationType])
 
   const lab = import.meta.env.DEV && location.pathname === '/dev/motion-lab'
 
@@ -59,7 +49,7 @@ export default function App() {
       <AnimatePresence>{loading && <Preloader onDone={done} />}</AnimatePresence>
       <Cursor />
       <Nav />
-      <AnimatePresence mode="wait" onExitComplete={restoreRouteScroll}>
+      <AnimatePresence mode="wait" onExitComplete={() => scrollToPosition(0)}>
         <Suspense fallback={<div className="route-loading" role="status" aria-live="polite"><span className="mono">Loading route</span></div>}><Routes location={location} key={location.key}>
           <Route path="/" element={<Home />} />
           <Route path="/tournaments" element={<Tournaments />} />

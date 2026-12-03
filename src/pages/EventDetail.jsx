@@ -2,7 +2,6 @@ import { Link, useParams } from 'react-router-dom'
 import Arrow from '../components/Arrow'
 import { motion } from 'motion/react'
 import Page from '../components/Page'
-import FitText from '../components/FitText'
 import Img from '../components/Img'
 import CtaBand from '../components/CtaBand'
 import { Reveal } from '../components/Reveal'
@@ -19,25 +18,18 @@ export default function EventDetail() {
 
   return (
     <Page title={e.title}>
-      <section className="phero wrap">
-        <div className="phero__meta mono">
-          <Link to="/tournaments">← All tournaments</Link>
-          <span>{e.sport}</span>
-          <span>Edition {e.edition}</span>
-        </div>
-        <motion.div
-          className="phero__title"
-          initial={{ y: 80, opacity: 0 }}
-          animate={{ y: 0, opacity: 1 }}
-          transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: 0.35 }}
-        >
-          <FitText as="h1" className="display">{e.title}</FitText>
+      <header className="event-heading wrap">
+        <Link to="/tournaments" className="event-heading__back">← All tournaments</Link>
+        <motion.div initial={{ y: 18, opacity: 0 }} animate={{ y: 0, opacity: 1 }}>
+          <p className="mono">{e.sport} · {e.date}</p>
+          <h1 className="display">{e.title}</h1>
         </motion.div>
-      </section>
+      </header>
 
       <section className="detail wrap">
         <Reveal className="detail__media">
-          <Img src={e.image} alt={e.title} className="cover" label={e.edition} />
+          <Img src={e.image} alt={e.illustrationAlt || e.title} className="cover" label={e.edition} />
+          {e.illustrationAlt && <p className="detail__image-note mono">Illustrative image</p>}
           {e.tag && <span className="detail__tag mono">{e.tag}</span>}
         </Reveal>
         <div className="detail__body">
@@ -51,15 +43,15 @@ export default function EventDetail() {
             ))}
           </dl>
           <div className="detail__btns">
-            <Link to={`/contact?event=${e.slug}`} className="btn">Register for the next edition <Arrow/></Link>
-            <a href="https://www.instagram.com/corpverse_uae" target="_blank" rel="noreferrer" className="btn btn--line">Photos on Instagram <Arrow dir="upright"/></a>
+            <Link to={`/contact?event=${e.slug}`} className="btn">Enquire about the next edition <Arrow/></Link>
+            <a href="https://www.instagram.com/corpverse_uae" target="_blank" rel="noreferrer" className="btn btn--line">Corpverse on Instagram <Arrow dir="upright"/></a>
           </div>
         </div>
       </section>
 
       <Link to={`/tournaments/${next.slug}`} className="nextev wrap" data-cursor="Next">
         <span className="mono">Next tournament</span>
-        <FitText className="display outline-hover">{next.title} <Arrow/></FitText>
+        <div className="display nextev__title">{next.title} <Arrow/></div>
       </Link>
       <CtaBand />
     </Page>

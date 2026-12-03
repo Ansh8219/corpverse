@@ -1,3 +1,5 @@
+import { sportsImagery } from '../config/sportsImagery'
+
 // ─────────────────────────────────────────────────────────────
 //  CORPVERSE UAE — all site content lives here.
 //  Media files go in /public/media (paths below start with /media/...).
@@ -76,7 +78,8 @@ export const events = [
       ['Entry', 'AED 255 per player'],
     ],
     summary: 'The fifth edition of the Corpverse Padel Cup — a one-day corporate padel tournament for D and C- category players, with every team guaranteed at least three matches.',
-    image: '/media/events/padel-cup-5.jpg',
+    image: '/media/events/padel-cup-5-illustration.webp',
+    illustrationAlt: 'Padel player reaching for a volley',
   },
   {
     slug: 'padel-cup-4',
@@ -91,7 +94,8 @@ export const events = [
       ['Includes', 'Jerseys, medals & trophies'],
     ],
     summary: 'Twenty-four corporate teams across two match days, competing for an AED 3,000 cash prize, with jerseys, medals and trophies for the winners.',
-    image: '/media/events/padel-cup-4.jpg',
+    image: '/media/events/padel-cup-4-illustration.webp',
+    illustrationAlt: 'Players raising a trophy together',
   },
   {
     slug: 'padel-cup-3',
@@ -102,7 +106,8 @@ export const events = [
     venue: 'Danube Sports World, Dubai',
     facts: [['Format', 'Corporate padel']],
     summary: 'The third edition of the Corpverse Padel Cup, bringing corporate teams back onto the court at Danube Sports World.',
-    image: '/media/events/padel-cup-3.jpg',
+    image: '/media/events/padel-cup-3-illustration.webp',
+    illustrationAlt: 'Padel player returning a low ball',
   },
   {
     slug: 'season-2',
@@ -113,7 +118,8 @@ export const events = [
     venue: 'Danube Sports World, Dubai',
     facts: [['Format', 'Two-day tournament']],
     summary: 'A two-day Corpverse weekend of corporate competition.',
-    image: '/media/events/season-2.jpg',
+    image: '/media/events/season-2-illustration.webp',
+    illustrationAlt: 'Padel players posing together on court',
   },
   {
     slug: 'sports-fiesta-cricket-cup',
@@ -127,7 +133,8 @@ export const events = [
       ['Cricket', '8-over cup'],
     ],
     summary: 'Where it started for 2026 — a two-day multi-sport fiesta headlined by an 8-over corporate cricket cup.',
-    image: '/media/events/sports-fiesta.jpg',
+    image: '/media/corpverse/sports/cricket.webp',
+    illustrationAlt: 'Indoor cricket batter playing a shot',
   },
 ]
 
@@ -155,11 +162,11 @@ export const partners = [
 ]
 
 export const about = {
-  intro: 'Corpverse UAE is a Dubai-based corporate sports community and event organiser. We bring companies onto the court for real competition — proper formats, skill categories, referees, jerseys, medals, trophies and prize money.',
+  intro: 'Corpverse brings Dubai’s workplaces together through sport. We organise intercompany tournaments, private leagues and company sports days, from team registration to the final match.',
   pillars: [
-    { title: 'Compete', text: 'Real formats and fair categories, so every match means something.' },
-    { title: 'Connect', text: 'Meet professionals from across Dubai — on the court and off it.' },
-    { title: 'Celebrate', text: 'Trophies, medals, prize money and content worth posting.' },
+    { title: 'Compete', text: 'Play in a format suited to your team, with clear rules and skill categories where available.' },
+    { title: 'Connect', text: 'Get to know your colleagues outside work and meet teams from other companies across Dubai.' },
+    { title: 'Celebrate', text: 'Share the match-day moments with your team and celebrate the results together.' },
   ],
   venue: {
     name: 'Danube Sports World',
@@ -169,7 +176,7 @@ export const about = {
 }
 
 export const companies = {
-  intro: 'Running a tournament for hundreds of employees is a logistics game. We bring the formats, the officials, the venue and the platform — you bring the team.',
+  intro: 'Plan a company cup, league or sports day in Dubai. Tell us how many people are playing and what you want to run. We’ll help shape the format and organise match day.',
   formats: [
     { title: 'Inter-corporate cups', text: 'Enter a team into an open Corpverse Cup and compete against companies across Dubai.' },
     { title: 'Private company leagues', text: 'Department vs department. Your own league, your own branding, run by us.' },
@@ -185,18 +192,14 @@ export const companies = {
     { title: 'HR reports', text: 'Participation and engagement data for leadership.' },
   ],
   process: [
-    { title: 'Enquire', text: 'Tell us your team size, sport and dates.' },
-    { title: 'Register', text: 'Teams sign up and get placed in the right category.' },
-    { title: 'Compete', text: 'Fixtures, referees and live scores — we run game day.' },
-    { title: 'Win', text: 'Medals, trophies and prize money for the champions.' },
+    { title: 'Tell us what you’re planning', text: 'Share your sport, team size and preferred dates.' },
+    { title: 'Confirm the format', text: 'Agree the venue and schedule, then register your players.' },
+    { title: 'Show up and play', text: 'We coordinate the fixtures, officials and scoring on match day.' },
+    { title: 'Celebrate the result', text: 'Review the standings and recognise your teams at the finish.' },
   ],
 }
 
-// Add photos to /public/media/gallery/ as 1.jpg, 2.jpg ... and list them here.
-export const gallery = Array.from({ length: 8 }, (_, i) => ({
-  src: `/media/gallery/${i + 1}.jpg`,
-  alt: 'Corpverse match day',
-}))
+export const gallery = sportsImagery
 
 export const enquiry = {
   types: [

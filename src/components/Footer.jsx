@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom'
 import Arrow from './Arrow'
 import { brand, nav } from '../data/content'
-import FitText from './FitText'
 
 const YEAR = new Date().getFullYear()
 
@@ -32,7 +31,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="footer__word wrap">
-        <FitText className="display">Corpverse</FitText>
+        <div className="display">Corpverse</div>
       </div>
       <div className="footer__bottom wrap mono">
         <span>© {YEAR} {brand.name}</span>

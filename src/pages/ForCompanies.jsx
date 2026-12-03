@@ -1,3 +1,5 @@
+import { homepageMedia } from '../config/media'
+import { sportsImage } from '../config/sportsImagery'
 import Page from '../components/Page'
 import PageHero from '../components/PageHero'
 import Board from '../components/Board'
@@ -9,12 +11,13 @@ import { companies } from '../data/content'
 export default function ForCompanies() {
   return (
     <Page title="For Companies">
-      <PageHero index="02" kicker="Host · Manage · Compete" title="For companies" intro={companies.intro} />
+      <PageHero image={sportsImage["volleyball"]} index="02" kicker="Host · Manage · Compete" title="For companies" intro={companies.intro} />
 
       <section className="section section--tight wrap">
         <div className="formats">
           {companies.formats.map((f, i) => (
             <Reveal className="format" key={f.title} delay={i * 0.05}>
+              <img className="format__image" src={homepageMedia.programs[i].src} alt={homepageMedia.programs[i].alt} loading="lazy" />
               <span className="format__no display">{String(i + 1).padStart(2, '0')}</span>
               <h3 className="display">{f.title}</h3>
               <p>{f.text}</p>
@@ -42,13 +45,13 @@ export default function ForCompanies() {
         </div>
       </section>
 
-      <section className="section wrap">
-        <Lines className="display h-xl" lines={['How it', <span className="outline" key="w">works.</span>]} />
+      <section className="section section--tight wrap company-process" aria-labelledby="company-process-title">
+        <h2 className="display" id="company-process-title">How it works</h2>
         <div className="steps">
           {companies.process.map((s, i) => (
             <Reveal className="step" key={s.title} delay={i * 0.08}>
               <span className="step__no display">{i + 1}</span>
-              <h4 className="display">{s.title}</h4>
+              <h3>{s.title}</h3>
               <p>{s.text}</p>
             </Reveal>
           ))}

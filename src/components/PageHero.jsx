@@ -1,12 +1,11 @@
-import FitText from './FitText'
 import { Lines } from './Reveal'
 import { motion } from 'motion/react'
 import { motion as motionConfig } from '../config/motion'
 
-// Big page header: index number, kicker, fit-to-width title, intro.
-export default function PageHero({ index, kicker, title, intro, children }) {
+export default function PageHero({ index, kicker, title, intro, image, children }) {
   return (
-    <section className="phero wrap">
+    <section className={`phero wrap${image ? ' phero--image' : ''}`}>
+      {image && <img className="phero__image" src={image.src} width={image.width} height={image.height} alt="" fetchPriority="high" />}
       <div className="phero__meta mono">
         <span>{index}</span>
         <span>{kicker}</span>
@@ -18,7 +17,7 @@ export default function PageHero({ index, kicker, title, intro, children }) {
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 1.2, ease: motionConfig.easeOut, delay: 0.28 }}
       >
-        <FitText as="h1" className="display">{title}</FitText>
+        <h1 className="display">{title}</h1>
       </motion.div>
       {(intro || children) && (
         <div className="phero__row">

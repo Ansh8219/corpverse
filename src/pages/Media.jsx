@@ -1,3 +1,4 @@
+import { sportsImage } from '../config/sportsImagery'
 import { useEffect, useRef, useState } from 'react'
 import Arrow from '../components/Arrow'
 import { AnimatePresence, motion } from 'motion/react'
@@ -47,7 +48,7 @@ export default function Media() {
   }
   return (
     <Page title="Media">
-      <PageHero index="04" kicker="Match day, on record" title="Media">
+      <PageHero image={sportsImage["padel-volley"]} index="04" kicker="Match day, on record" title="Media">
         <a href={brand.instagram} target="_blank" rel="noreferrer" className="btn btn--line">{brand.instagramHandle} <Arrow dir="upright"/></a>
       </PageHero>
 
@@ -59,10 +60,11 @@ export default function Media() {
       </section>
 
       <section className="section section--tight wrap">
-        <Lines className="display h-l" lines={['Gallery']} />
+        <Lines className="display h-l" lines={['Sports gallery']} />
+        <p className="gallery-description">Illustrative scenes from corporate sport.</p>
         <div className="gal">
           {gallery.map((g, i) => (
-            <button key={g.src} className={`gal__item gal__item--${i}`} onClick={(event) => openPreview(i, event)} data-cursor="Open" aria-label={`Open image: ${g.alt}`}>
+            <button key={g.src} className="gal__item" onClick={(event) => openPreview(i, event)} data-cursor="Open" aria-label={`Open image: ${g.alt}`}>
               <Img src={g.src} alt={g.alt} className="cover" />
             </button>
           ))}

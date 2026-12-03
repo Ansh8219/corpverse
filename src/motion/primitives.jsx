@@ -1,7 +1,7 @@
 import { useRef } from 'react'
 import { gsap, ScrollTrigger, useScene } from './runtime'
 
-export function MaskedText({ children, as: Tag = 'h2', className = '' }) {
+export function MaskedText({ children, as: Tag = 'h2', className = '', id }) {
   const root = useRef(null)
   useScene(root, element => {
     const lines = element.querySelectorAll('[data-mask-line]')
@@ -14,7 +14,7 @@ export function MaskedText({ children, as: Tag = 'h2', className = '' }) {
     })
     return () => trigger.kill()
   })
-  return <Tag ref={root} className={className}>{children.map((line, index) => (
+  return <Tag ref={root} className={className} id={id}>{children.map((line, index) => (
     <span className="motion-mask" key={index}><span data-mask-line>{line}</span></span>
   ))}</Tag>
 }

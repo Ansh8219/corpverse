@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import Page from '../components/Page'
-import { HeroSection, CredibilitySection, ProgramsSection, EnquiryFinder, ProcessSection, AboutSection, ArchiveSection, ParticipationSection, JournalSection, ContactSection } from '../home/HomeSections'
+import IndoorSports from '../home/IndoorSports'
+import { HeroSection, CredibilitySection, ProgramsSection, EnquiryFinder, ProcessSection, AboutSection, ParticipationSection, JournalSection, ContactSection } from '../home/HomeSections'
 import '../home/home.css'
 
 export default function Home() {
@@ -14,5 +15,5 @@ export default function Home() {
     }
     return () => document.body.classList.remove('home-v2')
   }, [])
-  return <Page><main className="cvh-home"><HeroSection/><CredibilitySection/><ProgramsSection/><EnquiryFinder/><ProcessSection/><AboutSection/><ArchiveSection/><ParticipationSection/><JournalSection/><ContactSection/></main></Page>
+  return <Page><div className="cvh-home"><HeroSection/><CredibilitySection/><ProgramsSection/><IndoorSports/><EnquiryFinder/><ProcessSection/><AboutSection/><ParticipationSection/><JournalSection/><ContactSection/></div></Page>
 }
