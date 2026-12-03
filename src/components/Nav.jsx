@@ -136,7 +136,7 @@ export default function Nav() {
             </nav>
             <div className="menu__foot mono">
               <a href={brand.instagram} target="_blank" rel="noreferrer">Instagram <Arrow dir="upright"/></a>
-              <span>{brand.venue}, {brand.city}</span>
+              <span>{brand.location}</span>
             </div>
           </motion.div>
         )}

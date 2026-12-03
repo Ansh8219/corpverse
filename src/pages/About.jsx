@@ -9,13 +9,13 @@ import Img from '../components/Img'
 import { Lines, Reveal } from '../components/Reveal'
 import { about, news } from '../data/content'
 
-const venueIllustration = sportsImage['padel-cup']
+const eventIllustration = sportsImage['padel-cup']
 const appearanceIllustration = sportsImage['courtside-strategy']
 
 export default function About() {
   return (
     <Page title="About">
-      <PageHero image={sportsImage["post-match"]} index="03" kicker="Dubai's corporate sports community" title="About us" />
+      <PageHero image={sportsImage["post-match"]} index="03" kicker="Sports event agency · Dubai" title="About us" />
 
       <section className="statement wrap">
         <span className="mono statement__k">( The idea )</span>
@@ -33,13 +33,13 @@ export default function About() {
 
       <section className="venue">
         <div className="venue__media">
-          <Img src={venueIllustration.src} alt={venueIllustration.alt} className="cover" />
+          <Img src={eventIllustration.src} alt={eventIllustration.alt} className="cover" />
           <span className="about-image-note">Illustrative image</span>
         </div>
         <div className="venue__body">
-          <p className="mono">Home court</p>
-          <Lines className="display h-xl" lines={['Danube', <span className="outline" key="s">Sports World.</span>]} />
-          <Reveal><p className="lead">{about.venue.text}</p></Reveal>
+          <p className="mono">What we do</p>
+          <Lines className="display h-xl" lines={['We run', 'sports events.']} />
+          <Reveal><p className="lead">{about.events.text}</p></Reveal>
         </div>
       </section>
 

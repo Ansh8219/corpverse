@@ -12,7 +12,7 @@ export default function Page({ children, title }) {
     return () => cancelAnimationFrame(frame)
   }, [])
   useEffect(() => {
-    document.title = title ? `${title} — Corpverse UAE` : 'Corpverse UAE — Corporate Sports & Tournaments, Dubai'
+    document.title = title ? `${title} — Corpverse UAE` : 'Corpverse UAE — Sports Event Agency in Dubai'
   }, [title])
   return (
     <>

@@ -15,7 +15,7 @@ export default function EventList({ items }) {
             <div className="event-card__body">
               <p className="mono">{event.sport} · {event.date}</p>
               <h2>{event.title}</h2>
-              <span>{event.venue}</span>
+              <span>{event.location}</span>
               <span className="event-card__cta">View tournament <Arrow dir="upright" /></span>
             </div>
           </Link>

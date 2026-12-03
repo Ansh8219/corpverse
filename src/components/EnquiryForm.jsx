@@ -10,10 +10,13 @@ const WEB3FORMS_KEY = import.meta.env.VITE_WEB3FORMS_KEY
 
 function initial(params) {
   const ev = events.find((e) => e.slug === params.get('event'))
+  const intent = params.get('intent')
+  const typeIndex = ['Enter a team', 'Host an event', 'Partner with Corpverse'].indexOf(intent)
+  const sport = ev?.sport || params.get('sport')
   return {
     name: '', company: '', email: '', phone: '',
-    type: ev ? (ev.sport === 'Cricket' ? enquiry.types[1] : enquiry.types[0]) : '',
-    sport: ev && enquiry.sports.includes(ev.sport) ? ev.sport : '',
+    type: enquiry.types[ev ? 0 : typeIndex] || '',
+    sport: enquiry.sports.includes(sport) ? sport : '',
     size: '',
     message: ev ? `Interested in: ${ev.title}` : '',
   }

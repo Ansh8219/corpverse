@@ -14,7 +14,7 @@ export default function EventDetail() {
   if (i === -1) return <NotFound />
   const e = events[i]
   const next = events[(i + 1) % events.length]
-  const facts = [['Date', e.date], ['Venue', e.venue], ['Sport', e.sport], ...e.facts]
+  const facts = [['Date', e.date], ['Location', e.location], ['Sport', e.sport], ...e.facts]
 
   return (
     <Page title={e.title}>

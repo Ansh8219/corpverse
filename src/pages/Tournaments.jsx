@@ -29,7 +29,7 @@ export default function Tournaments() {
         index="01"
         kicker="Tournament record — 2026"
         title="Tournaments"
-        intro="Explore past Corpverse tournaments in Dubai. Find match formats, venues and edition details by sport."
+        intro="Explore past Corpverse tournaments in Dubai. Find match formats, dates and edition details by sport."
       />
       <section className="section section--tight wrap">
         <div className="filters" role="tablist" aria-label="Filter tournaments by sport">

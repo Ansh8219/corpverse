@@ -8,10 +8,8 @@ import { sportsImagery } from '../config/sportsImagery'
 export const brand = {
   name: 'Corpverse UAE',
   short: 'Corpverse',
-  tagline: "Dubai's corporate sports community.",
+  tagline: 'Sports event agency in Dubai.',
   location: 'Dubai, United Arab Emirates',
-  venue: 'Danube Sports World',
-  city: 'Dubai',
   instagram: 'https://www.instagram.com/corpverse_uae',
   instagramHandle: '@corpverse_uae',
   // These placeholders remain in configuration for easy client replacement,
@@ -38,13 +36,13 @@ export const instagramPosts = [
 
 export const hero = {
   rotating: ['Padel', 'Cricket', 'Football', 'Pickleball', 'Basketball'],
-  sub: 'Corpverse hosts and manages large-scale corporate tournaments in Dubai — with the formats, tools and match-day energy organisations need.',
+  sub: 'Corpverse plans and runs sports events in Dubai, from cricket and pickleball tournaments to padel cups and company sports days.',
   video: '/media/hero.mp4',
   poster: '/media/hero-poster.jpg',
 }
 
 export const statement =
-  'We turn offices into teams and colleagues into rivals. Padel cups, cricket cups and multi-sport fiestas — run end to end, so your people just show up and play.'
+  'We organise cricket, pickleball, padel and multi-sport events in Dubai, from team registration to match day.'
 
 export const stats = [
   { value: 5, label: 'Padel Cup editions' },
@@ -70,7 +68,7 @@ export const events = [
     title: 'Padel Cup 5.0',
     sport: 'Padel',
     date: '11 Oct 2026',
-    venue: 'Danube Sports World, Dubai',
+    location: 'Dubai, UAE',
     tag: 'Latest',
     facts: [
       ['Category', 'D / C-'],
@@ -87,7 +85,7 @@ export const events = [
     title: 'Padel Cup 4.0',
     sport: 'Padel',
     date: '30 Aug & 13 Sep 2026',
-    venue: 'Danube Sports World, Dubai',
+    location: 'Dubai, UAE',
     facts: [
       ['Teams', '24'],
       ['Prize', 'AED 3,000 cash'],
@@ -103,9 +101,9 @@ export const events = [
     title: 'Padel Cup — Edition 3',
     sport: 'Padel',
     date: '14 Jun 2026',
-    venue: 'Danube Sports World, Dubai',
+    location: 'Dubai, UAE',
     facts: [['Format', 'Corporate padel']],
-    summary: 'The third edition of the Corpverse Padel Cup, bringing corporate teams back onto the court at Danube Sports World.',
+    summary: 'The third Corpverse Padel Cup brought company teams together for a day of competitive padel in Dubai.',
     image: '/media/events/padel-cup-3-illustration.webp',
     illustrationAlt: 'Padel player returning a low ball',
   },
@@ -115,7 +113,7 @@ export const events = [
     title: 'Season 2.0',
     sport: 'Multi-sport',
     date: '16–17 May 2026',
-    venue: 'Danube Sports World, Dubai',
+    location: 'Dubai, UAE',
     facts: [['Format', 'Two-day tournament']],
     summary: 'A two-day Corpverse weekend of corporate competition.',
     image: '/media/events/season-2-illustration.webp',
@@ -127,7 +125,7 @@ export const events = [
     title: 'Sports Fiesta & Cricket Cup',
     sport: 'Cricket',
     date: '24–25 Jan 2026',
-    venue: 'Dubai',
+    location: 'Dubai, UAE',
     facts: [
       ['Format', 'Multi-sport fiesta'],
       ['Cricket', '8-over cup'],
@@ -162,21 +160,19 @@ export const partners = [
 ]
 
 export const about = {
-  intro: 'Corpverse brings Dubai’s workplaces together through sport. We organise intercompany tournaments, private leagues and company sports days, from team registration to the final match.',
+  intro: 'Corpverse is a Dubai-based sports event agency. We organise cricket, pickleball, padel, and other tournaments for companies and partners, from team registration to the final match.',
   pillars: [
     { title: 'Compete', text: 'Play in a format suited to your team, with clear rules and skill categories where available.' },
     { title: 'Connect', text: 'Get to know your colleagues outside work and meet teams from other companies across Dubai.' },
     { title: 'Celebrate', text: 'Share the match-day moments with your team and celebrate the results together.' },
   ],
-  venue: {
-    name: 'Danube Sports World',
-    text: 'Our home court. Indoor, air-conditioned, multi-sport — padel courts, cricket nets, football pitches and more under one roof in Dubai.',
-    image: '/media/venue.jpg',
+  events: {
+    text: 'Hire us to run a tournament, a company league, or a multi-sport day. We help choose a format, coordinate the venue and officials, manage registrations and fixtures, and run match day.',
   },
 }
 
 export const companies = {
-  intro: 'Plan a company cup, league or sports day in Dubai. Tell us how many people are playing and what you want to run. We’ll help shape the format and organise match day.',
+  intro: 'Host a cricket cup, pickleball tournament, private league, or company sports day in Dubai. Tell us your sport, team size, and dates. We’ll help plan the format and run match day.',
   formats: [
     { title: 'Inter-corporate cups', text: 'Enter a team into an open Corpverse Cup and compete against companies across Dubai.' },
     { title: 'Private company leagues', text: 'Department vs department. Your own league, your own branding, run by us.' },
@@ -203,12 +199,11 @@ export const gallery = sportsImagery
 
 export const enquiry = {
   types: [
-    'Register a team for the next Padel Cup',
-    'Register a team for a Cricket Cup',
+    'Register a team for a tournament',
     'Host a tournament for my company',
     'Sponsorship / partnership',
     'Something else',
   ],
-  sports: ['Padel', 'Cricket', 'Football', 'Basketball', 'Volleyball', 'Badminton', 'Pickleball', 'Multi-sport'],
+  sports: ['Padel', 'Cricket', 'Football', 'Basketball', 'Volleyball', 'Badminton', 'Pickleball', 'Table Tennis', 'Multi-sport'],
   sizes: ['Under 20', '20 – 50', '50 – 200', '200 – 500', '500+'],
 }

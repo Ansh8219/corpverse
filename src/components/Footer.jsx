@@ -25,8 +25,7 @@ export default function Footer() {
           {brand.contactVerified && <a href={`mailto:${brand.email}`}>{brand.email}</a>}
         </div>
         <div className="footer__col">
-          <p className="mono">Home court</p>
-          <span>{brand.venue}</span>
+          <p className="mono">Based in</p>
           <span>{brand.location}</span>
         </div>
       </div>
