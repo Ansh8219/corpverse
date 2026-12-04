@@ -167,7 +167,11 @@ export const about = {
 }
 
 export const companies = {
-  intro: 'Host a cricket cup, pickleball tournament, private league, or company sports day in Dubai. Tell us your sport, team size, and dates. We’ll help plan the format and run match day.',
+  intro: [
+    'Host a cricket cup, pickleball tournament, private league,',
+    'or company sports day in Dubai. Tell us your sport, team size,',
+    'and dates. We’ll help plan the format and run match day.',
+  ],
   formats: [
     { title: 'Inter-corporate cups', text: 'Enter a team into an open Corpverse Cup and compete against companies across Dubai.' },
     { title: 'Private company leagues', text: 'Department vs department. Your own league, your own branding, run by us.' },

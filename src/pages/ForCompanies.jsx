@@ -11,7 +11,7 @@ import { companies } from '../data/content'
 export default function ForCompanies() {
   return (
     <Page title="For Companies">
-      <PageHero image={instagramPhoto['badminton-courts']} index="02" kicker="Host · Manage · Compete" title="For companies" intro={companies.intro} />
+      <PageHero className="phero--companies" image={instagramPhoto['badminton-courts']} title="For companies" intro={companies.intro} />
 
       <section className="section section--tight wrap">
         <div className="formats">

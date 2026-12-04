@@ -2,15 +2,17 @@ import { Lines } from './Reveal'
 import { motion } from 'motion/react'
 import { motion as motionConfig } from '../config/motion'
 
-export default function PageHero({ index, kicker, title, intro, image, children }) {
+export default function PageHero({ index, kicker, title, intro, image, className = '', imageClassName = '', children }) {
   return (
-    <section className={`phero wrap${image ? ' phero--image' : ''}`}>
-      {image && <img className="phero__image" src={image.src} width={image.width} height={image.height} alt="" fetchPriority="high" />}
-      <div className="phero__meta mono">
-        <span>{index}</span>
-        <span>{kicker}</span>
-        <span>Corpverse UAE</span>
-      </div>
+    <section className={`phero wrap${image ? ' phero--image' : ''} ${className}`.trim()}>
+      {image && <img className={`phero__image ${imageClassName}`.trim()} src={image.src} width={image.width} height={image.height} alt="" fetchPriority="high" />}
+      {(index || kicker) && (
+        <div className="phero__meta mono">
+          <span>{index}</span>
+          <span>{kicker}</span>
+          <span>Corpverse UAE</span>
+        </div>
+      )}
       <motion.div
         className="phero__title"
         initial={{ y: 80, opacity: 0 }}
@@ -21,7 +23,7 @@ export default function PageHero({ index, kicker, title, intro, image, children 
       </motion.div>
       {(intro || children) && (
         <div className="phero__row">
-          {intro && <Lines as="p" className="phero__intro" lines={[intro]} delay={0.5} />}
+          {intro && <Lines as="p" className="phero__intro" lines={Array.isArray(intro) ? intro : [intro]} delay={0.5} />}
           {children}
         </div>
       )}

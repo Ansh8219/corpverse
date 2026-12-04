@@ -26,10 +26,10 @@ export default function Tournaments() {
   return (
     <Page title="Tournaments">
       <PageHero image={instagramPhoto['team']}
-        index="01"
-        kicker="Tournament record — 2026"
+        className="phero--tournaments"
+        imageClassName="phero__image--team"
         title="Tournaments"
-        intro="Explore past Corpverse tournaments in Dubai. Find match formats, dates and edition details by sport."
+        intro={['Explore past Corpverse tournaments in Dubai.', 'Find dates, formats and editions by sport.']}
       />
       <section className="section section--tight wrap">
         <div className="filters" role="tablist" aria-label="Filter tournaments by sport">

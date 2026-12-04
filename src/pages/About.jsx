@@ -15,7 +15,7 @@ const appearancePhoto = instagramPhoto['interview']
 export default function About() {
   return (
     <Page title="About">
-      <PageHero image={instagramPhoto['group-photo']} index="03" kicker="Sports event agency · Dubai" title="About us" />
+      <PageHero image={instagramPhoto['group-photo']} title="About us" />
 
       <section className="statement wrap">
         <span className="mono statement__k">( The idea )</span>

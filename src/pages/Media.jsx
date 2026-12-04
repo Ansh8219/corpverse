@@ -47,7 +47,7 @@ export default function Media() {
   }
   return (
     <Page title="Media">
-      <PageHero image={instagramPhoto['event-court']} index="04" kicker="Match day, on record" title="Media">
+      <PageHero image={instagramPhoto['event-court']} title="Media">
         <a href={brand.instagram} target="_blank" rel="noreferrer" className="btn btn--line">{brand.instagramHandle} <Arrow dir="upright"/></a>
       </PageHero>
 
