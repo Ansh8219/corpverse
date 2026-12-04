@@ -1,4 +1,4 @@
-import { sportsImage } from '../config/sportsImagery'
+import { instagramPhoto } from '../config/instagramMedia'
 import Page from '../components/Page'
 import PageHero from '../components/PageHero'
 import EnquiryForm from '../components/EnquiryForm'
@@ -8,7 +8,7 @@ import { brand } from '../data/content'
 export default function Contact() {
   return (
     <Page title="Contact">
-      <PageHero image={sportsImage["courtside-strategy"]} index="05" kicker="Register · Host · Partner" title="Get in touch" />
+      <PageHero image={instagramPhoto['courtside']} index="05" kicker="Register · Host · Partner" title="Get in touch" />
       <section className="contact wrap">
         <Reveal className="contact__info">
           <p className="lead">Planning a cricket cup, pickleball tournament, or company sports day? Share your sport, team size, and preferred dates. You can also ask about entering a team or partnering with us.</p>

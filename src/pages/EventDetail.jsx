@@ -28,8 +28,7 @@ export default function EventDetail() {
 
       <section className="detail wrap">
         <Reveal className="detail__media">
-          <Img src={e.image} alt={e.illustrationAlt || e.title} className="cover" label={e.edition} />
-          {e.illustrationAlt && <p className="detail__image-note mono">Illustrative image</p>}
+          <Img src={e.image} alt={e.imageAlt || ''} className={e.image ? 'cover detail__poster' : 'cover'} label={e.edition} />
           {e.tag && <span className="detail__tag mono">{e.tag}</span>}
         </Reveal>
         <div className="detail__body">

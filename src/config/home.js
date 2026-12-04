@@ -1,9 +1,8 @@
 import { homepageMedia } from './media'
 
 // Presentation consumes this schema; motion and rendering code contain no copy.
-// These original development assets are temporary and deliberately flagged.
 export const homeContent = Object.freeze({
-  hero: { eyebrow: 'Sports event agency · Dubai, UAE', title: ['Play for', 'your company.'], deck: 'We organise cricket, pickleball, padel, and multi-sport events in Dubai.', cta: { label: 'Explore tournaments', to: '/tournaments' }, video: homepageMedia.heroVideo },
+  hero: { eyebrow: 'Sports event agency · Dubai, UAE', title: ['Play for', 'your company.'], deck: 'We organise cricket, pickleball, padel, and multi-sport events in Dubai.', cta: { label: 'Explore tournaments', to: '/tournaments' } },
   credibility: { figure: 24, heading: 'teams. One Padel Cup.', text: 'For Padel Cup 4.0, Corpverse announced six groups and an AED 3,000 prize across two match days.', cta: { label: 'Inside Padel Cup 4.0', to: '/tournaments/padel-cup-4' }, proofs: [['Edition','Padel Cup 4.0'],['Groups','Six'],['Prize','AED 3,000'],['Match days','Two']], marquee: ['Cricket','Pickleball','Padel','Football','Badminton','Basketball','Volleyball','Table Tennis'] },
   programs: [['Cups','Intercompany tournaments','/tournaments'],['Leagues','Private company leagues','/for-companies'],['Sports days','Multi-sport company events','/for-companies'],['Partnerships','Brand and event partnerships','/contact']].map(([title,detail,to])=>({title,detail,to})),
   process: [['Enquire','Tell us your sport, team size and preferred format.'],['Register','Confirm the event details and your company team.'],['Compete','Arrive ready for a professionally run match day.'],['Celebrate','Share the result with the community on and off court.']],

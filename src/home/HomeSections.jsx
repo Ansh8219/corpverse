@@ -11,10 +11,8 @@ const Media=({className='',media,alt})=><div className={`cvh-media ${className}`
 
 export function HeroSection() {
   const root = useRef(null)
-  const video = useRef(null)
   const ready = useReady()
   const reducedMotion = useMedia('(prefers-reduced-motion: reduce)')
-  useEffect(() => { if (reducedMotion) video.current?.pause() }, [reducedMotion])
   useEffect(() => {
     if (!ready || reducedMotion) return
     const context = gsap.context(() => {
@@ -37,7 +35,11 @@ export function HeroSection() {
   return (
     <section className="cvh-hero" ref={root} aria-labelledby="home-title">
       <div className="cvh-hero__film">
-        <video ref={video} src={c.hero.video} autoPlay={!reducedMotion} muted loop playsInline aria-hidden="true" />
+        {!reducedMotion ? (
+          <video src={c.media.heroVideo} poster={c.media.heroPhoto.src} autoPlay muted loop playsInline aria-hidden="true" />
+        ) : (
+          <img src={c.media.heroPhoto.src} width={c.media.heroPhoto.width} height={c.media.heroPhoto.height} alt="" fetchPriority="high" />
+        )}
       </div>
       <div className="cvh-hero__wash" />
       <div className="cvh-hero__copy">
@@ -113,16 +115,52 @@ export function AboutSection(){const media=c.media.about;return <section classNa
 export function ParticipationSection(){return <section className="cvh-participation cvh-pad" aria-labelledby="participation-title"><div className="cvh-section-head"><span className="cvh-kicker">07 / Participate</span><MaskedText as="h2" className="cvh-title">{['Choose how to','take part.']}</MaskedText><p>Browse a past cup format, ask about a company event, or discuss a partnership.</p></div><div className="cvh-offers">{c.participation.map((x,i)=><article key={x.title}><Media media={c.media.participation[i]}/><span>{x.no} / {x.meta}</span><h3>{x.title}</h3><p>{x.text}</p><Link to={x.to}>{x.cta} <Arrow dir="upright"/></Link></article>)}</div><details className="cvh-ticket"><summary>Historical cup detail <span>Expand +</span></summary><div><span>Padel Cup 5.0</span><strong>AED 255 / player</strong><span>Minimum three matches</span><em>Historical announcement — not a live offer</em></div></details></section>}
 
 export function JournalSection() {
+  const grid = useRef(null)
+  const reducedMotion = useMedia('(prefers-reduced-motion: reduce)')
+  const [paused, setPaused] = useState(false)
+
+  useEffect(() => {
+    if (reducedMotion || paused) return
+
+    const videos = grid.current.querySelectorAll('video')
+    const observer = new IntersectionObserver(entries => {
+      for (const { target, intersectionRatio } of entries) {
+        if (intersectionRatio >= 0.4) {
+          target.play().catch(() => {})
+        } else {
+          target.pause()
+        }
+      }
+    }, { threshold: 0.4 })
+
+    videos.forEach(video => observer.observe(video))
+    return () => {
+      observer.disconnect()
+      videos.forEach(video => video.pause())
+    }
+  }, [paused, reducedMotion])
+
   return (
     <section className="cvh-journal cvh-pad" aria-labelledby="journal-title">
-      <div className="cvh-section-head">
-        <h2 className="cvh-title" id="journal-title">Life on court.</h2>
-        <p>Illustrative scenes from corporate sport.</p>
+      <div className="cvh-journal__intro">
+        <h2 className="cvh-title" id="journal-title">Life on<br />court.</h2>
+        <div className="cvh-journal__actions">
+          <Link className="cvh-link" to="/media">See all reels and photos <Arrow dir="upright" /></Link>
+          {!reducedMotion && (
+            <button type="button" onClick={() => setPaused(value => !value)}>
+              {paused ? 'Resume previews' : 'Pause previews'}
+            </button>
+          )}
+        </div>
       </div>
-      <div className="cvh-journal__grid">
-        {c.media.gallery.map(media => <Media key={media.id} media={media} />)}
+      <div className="cvh-journal__grid" ref={grid}>
+        {c.media.showcaseReels.map(reel => (
+          <figure className="cvh-journal__reel" key={reel.src}>
+            <video src={reducedMotion ? undefined : reel.src} poster={reel.poster} muted loop playsInline preload="none" aria-hidden="true" />
+            <figcaption>{reel.title}</figcaption>
+          </figure>
+        ))}
       </div>
-      <Link className="cvh-link cvh-link--dark" to="/media">See the gallery <Arrow dir="upright" /></Link>
     </section>
   )
 }

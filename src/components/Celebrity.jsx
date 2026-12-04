@@ -3,16 +3,13 @@ import { celebrity } from '../data/content'
 import Img from './Img'
 import { Lines, Reveal } from './Reveal'
 
-export default function Celebrity({ illustration }) {
+export default function Celebrity({ photo }) {
   const [videoOk, setVideoOk] = useState(true)
   return (
     <section className="celeb">
       <div className="celeb__media">
-        {illustration ? (
-          <>
-            <Img src={illustration.src} alt={illustration.alt} className="cover" />
-            <span className="about-image-note">Illustrative image</span>
-          </>
+        {photo ? (
+          <Img src={photo.src} alt={photo.alt} className="cover" />
         ) : videoOk ? (
           <video src={celebrity.video} poster={celebrity.image} autoPlay muted loop playsInline onError={() => setVideoOk(false)} />
         ) : (

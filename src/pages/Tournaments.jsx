@@ -1,4 +1,4 @@
-import { sportsImage } from '../config/sportsImagery'
+import { instagramPhoto } from '../config/instagramMedia'
 import { useState } from 'react'
 import Page from '../components/Page'
 import PageHero from '../components/PageHero'
@@ -25,7 +25,7 @@ export default function Tournaments() {
 
   return (
     <Page title="Tournaments">
-      <PageHero image={sportsImage["padel-cup"]}
+      <PageHero image={instagramPhoto['team']}
         index="01"
         kicker="Tournament record — 2026"
         title="Tournaments"

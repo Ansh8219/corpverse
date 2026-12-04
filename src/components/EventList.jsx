@@ -10,7 +10,7 @@ export default function EventList({ items }) {
         <Reveal as="article" className="event-card" key={event.slug} y={24}>
           <Link to={`/tournaments/${event.slug}`} className="event-card__link">
             <div className="event-card__image">
-              <Img src={event.image} alt="" className="cover" />
+              <Img src={event.image} alt="" className="cover" label={event.edition} />
             </div>
             <div className="event-card__body">
               <p className="mono">{event.sport} · {event.date}</p>

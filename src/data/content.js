@@ -1,4 +1,5 @@
-import { sportsImagery } from '../config/sportsImagery'
+import { homepageMedia } from '../config/media'
+import { instagramPhoto, instagramPhotos } from '../config/instagramMedia'
 
 // ─────────────────────────────────────────────────────────────
 //  CORPVERSE UAE — all site content lives here.
@@ -37,8 +38,8 @@ export const instagramPosts = [
 export const hero = {
   rotating: ['Padel', 'Cricket', 'Football', 'Pickleball', 'Basketball'],
   sub: 'Corpverse plans and runs sports events in Dubai, from cricket and pickleball tournaments to padel cups and company sports days.',
-  video: '/media/hero.mp4',
-  poster: '/media/hero-poster.jpg',
+  video: homepageMedia.heroVideo,
+  poster: homepageMedia.heroPhoto.src,
 }
 
 export const statement =
@@ -52,13 +53,13 @@ export const stats = [
 ]
 
 export const sports = [
-  { slug: 'padel', name: 'Padel', note: 'The flagship. Five editions of the Corpverse Padel Cup and counting.', tags: ['Doubles', 'Categories D / C-', 'Group + knockout'], image: '/media/sports/padel.jpg' },
-  { slug: 'cricket', name: 'Cricket', note: 'Fast 8-over cricket built for corporate squads.', tags: ['8 overs', 'Squads', 'Cricket Cup'], image: '/media/sports/cricket.jpg' },
-  { slug: 'football', name: 'Football', note: 'Small-sided, high-tempo corporate football.', tags: ['5s / 7s', 'Mixed squads'], image: '/media/sports/football.jpg' },
-  { slug: 'basketball', name: 'Basketball', note: 'Inter-company hoops on indoor courts.', tags: ['3x3 / 5x5'], image: '/media/sports/basketball.jpg' },
-  { slug: 'volleyball', name: 'Volleyball', note: 'Team showdowns that get the whole office cheering.', tags: ['6-a-side'], image: '/media/sports/volleyball.jpg' },
-  { slug: 'badminton', name: 'Badminton', note: 'Singles and doubles brackets for every level.', tags: ['Singles', 'Doubles'], image: '/media/sports/badminton.jpg' },
-  { slug: 'pickleball', name: 'Pickleball', note: 'The fastest-growing racket sport, now corporate.', tags: ['Doubles'], image: '/media/sports/pickleball.jpg' },
+  { slug: 'padel', name: 'Padel', note: 'The flagship. Five editions of the Corpverse Padel Cup and counting.', tags: ['Doubles', 'Categories D / C-', 'Group + knockout'] },
+  { slug: 'cricket', name: 'Cricket', note: 'Fast 8-over cricket built for corporate squads.', tags: ['8 overs', 'Squads', 'Cricket Cup'] },
+  { slug: 'football', name: 'Football', note: 'Small-sided, high-tempo corporate football.', tags: ['5s / 7s', 'Mixed squads'] },
+  { slug: 'basketball', name: 'Basketball', note: 'Inter-company hoops on indoor courts.', tags: ['3x3 / 5x5'] },
+  { slug: 'volleyball', name: 'Volleyball', note: 'Team showdowns that get the whole office cheering.', tags: ['6-a-side'] },
+  { slug: 'badminton', name: 'Badminton', image: instagramPhoto.badminton.src, note: 'Singles and doubles brackets for every level.', tags: ['Singles', 'Doubles'] },
+  { slug: 'pickleball', name: 'Pickleball', note: 'The fastest-growing racket sport, now corporate.', tags: ['Doubles'] },
 ]
 
 export const events = [
@@ -76,8 +77,6 @@ export const events = [
       ['Entry', 'AED 255 per player'],
     ],
     summary: 'The fifth edition of the Corpverse Padel Cup — a one-day corporate padel tournament for D and C- category players, with every team guaranteed at least three matches.',
-    image: '/media/events/padel-cup-5-illustration.webp',
-    illustrationAlt: 'Padel player reaching for a volley',
   },
   {
     slug: 'padel-cup-4',
@@ -92,8 +91,6 @@ export const events = [
       ['Includes', 'Jerseys, medals & trophies'],
     ],
     summary: 'Twenty-four corporate teams across two match days, competing for an AED 3,000 cash prize, with jerseys, medals and trophies for the winners.',
-    image: '/media/events/padel-cup-4-illustration.webp',
-    illustrationAlt: 'Players raising a trophy together',
   },
   {
     slug: 'padel-cup-3',
@@ -104,8 +101,8 @@ export const events = [
     location: 'Dubai, UAE',
     facts: [['Format', 'Corporate padel']],
     summary: 'The third Corpverse Padel Cup brought company teams together for a day of competitive padel in Dubai.',
-    image: '/media/events/padel-cup-3-illustration.webp',
-    illustrationAlt: 'Padel player returning a low ball',
+    image: instagramPhoto['padel-june'].src,
+    imageAlt: instagramPhoto['padel-june'].alt,
   },
   {
     slug: 'season-2',
@@ -116,8 +113,6 @@ export const events = [
     location: 'Dubai, UAE',
     facts: [['Format', 'Two-day tournament']],
     summary: 'A two-day Corpverse weekend of corporate competition.',
-    image: '/media/events/season-2-illustration.webp',
-    illustrationAlt: 'Padel players posing together on court',
   },
   {
     slug: 'sports-fiesta-cricket-cup',
@@ -131,8 +126,6 @@ export const events = [
       ['Cricket', '8-over cup'],
     ],
     summary: 'Where it started for 2026 — a two-day multi-sport fiesta headlined by an 8-over corporate cricket cup.',
-    image: '/media/corpverse/sports/cricket.webp',
-    illustrationAlt: 'Indoor cricket batter playing a shot',
   },
 ]
 
@@ -195,7 +188,7 @@ export const companies = {
   ],
 }
 
-export const gallery = sportsImagery
+export const gallery = instagramPhotos
 
 export const enquiry = {
   types: [

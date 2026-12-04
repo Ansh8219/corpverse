@@ -1,14 +1,13 @@
-import { sportsImage } from '../config/sportsImagery'
+import { instagramPhoto, instagramReels } from '../config/instagramMedia'
 import { useEffect, useRef, useState } from 'react'
 import Arrow from '../components/Arrow'
 import { AnimatePresence, motion } from 'motion/react'
 import Page from '../components/Page'
 import PageHero from '../components/PageHero'
-import InstaEmbed from '../components/InstaEmbed'
 import Img from '../components/Img'
 import CtaBand from '../components/CtaBand'
 import { Lines } from '../components/Reveal'
-import { instagramPosts, gallery, brand } from '../data/content'
+import { gallery, brand } from '../data/content'
 import { lenis } from '../lib/lenis'
 import { motion as motionConfig } from '../config/motion'
 
@@ -48,20 +47,24 @@ export default function Media() {
   }
   return (
     <Page title="Media">
-      <PageHero image={sportsImage["padel-volley"]} index="04" kicker="Match day, on record" title="Media">
+      <PageHero image={instagramPhoto['event-court']} index="04" kicker="Match day, on record" title="Media">
         <a href={brand.instagram} target="_blank" rel="noreferrer" className="btn btn--line">{brand.instagramHandle} <Arrow dir="upright"/></a>
       </PageHero>
 
       <section className="section section--tight wrap">
-        <Lines className="display h-l" lines={['Reels & posts']} />
-        <div className="feed feed--page">
-          {instagramPosts.map((u) => <InstaEmbed key={u} url={u} />)}
-        </div>
+        <Lines className="display h-l" lines={['Corpverse reels']} />
+        <ul className="media-reels">
+          {instagramReels.map(reel => (
+            <li key={reel.src}>
+              <video src={reel.src} poster={reel.poster} controls playsInline preload="none" aria-label={reel.title} />
+              <p>{reel.title}</p>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="section section--tight wrap">
         <Lines className="display h-l" lines={['Sports gallery']} />
-        <p className="gallery-description">Illustrative scenes from corporate sport.</p>
         <div className="gal">
           {gallery.map((g, i) => (
             <button key={g.src} className="gal__item" onClick={(event) => openPreview(i, event)} data-cursor="Open" aria-label={`Open image: ${g.alt}`}>

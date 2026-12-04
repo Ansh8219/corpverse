@@ -98,7 +98,6 @@
   color: var(--cv-ink);
 }
 .footer__big-link:is(:hover, :focus-visible) { color: var(--cv-accent); }
-.gallery-description { margin: -1rem 0 2rem; color: var(--cv-muted); }
 
 .internal-page .phero--image {
   position: relative;
@@ -147,11 +146,6 @@
   .internal-page .formats { grid-template-columns: 1fr; }
 }
 
-.detail__image-note {
-  margin: .75rem 0 0;
-  color: var(--cv-muted);
-}
-
 .internal-page .gal__item { min-width: 0; width: 100%; display: block; }
 .internal-page .gal__item > .cover { display: block; }
 
@@ -184,16 +178,6 @@
 }
 
 .venue__media, .celeb__media { position: relative; }
-.about-image-note {
-  position: absolute;
-  bottom: 1rem;
-  left: 1rem;
-  padding: .4rem .65rem;
-  background: var(--cv-ink);
-  color: var(--cv-white);
-  font: .75rem/1.3 var(--cv-font-mono);
-}
-
 .event-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -319,3 +303,20 @@
 }
 .footer__word .display { font-size: clamp(2.5rem, 14vw, 17rem); line-height: .92; }
 .internal-page .phero__row > .btn { max-width: 100%; white-space: normal; text-align: center; }
+
+.media-reels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: var(--cv-grid-gap);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.media-reels video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  background: var(--cv-ink);
+}
+.media-reels p { margin: .65rem 0 0; }
+.internal-page .detail__media .detail__poster { aspect-ratio: auto; object-fit: contain; }

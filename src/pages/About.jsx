@@ -1,4 +1,4 @@
-import { sportsImage } from '../config/sportsImagery'
+import { instagramPhoto } from '../config/instagramMedia'
 import Page from '../components/Page'
 import PageHero from '../components/PageHero'
 import ScrollText from '../components/ScrollText'
@@ -9,13 +9,13 @@ import Img from '../components/Img'
 import { Lines, Reveal } from '../components/Reveal'
 import { about, news } from '../data/content'
 
-const eventIllustration = sportsImage['padel-cup']
-const appearanceIllustration = sportsImage['courtside-strategy']
+const eventPhoto = instagramPhoto['badminton-courts']
+const appearancePhoto = instagramPhoto['interview']
 
 export default function About() {
   return (
     <Page title="About">
-      <PageHero image={sportsImage["post-match"]} index="03" kicker="Sports event agency · Dubai" title="About us" />
+      <PageHero image={instagramPhoto['group-photo']} index="03" kicker="Sports event agency · Dubai" title="About us" />
 
       <section className="statement wrap">
         <span className="mono statement__k">( The idea )</span>
@@ -33,8 +33,7 @@ export default function About() {
 
       <section className="venue">
         <div className="venue__media">
-          <Img src={eventIllustration.src} alt={eventIllustration.alt} className="cover" />
-          <span className="about-image-note">Illustrative image</span>
+          <Img src={eventPhoto.src} alt={eventPhoto.alt} className="cover" />
         </div>
         <div className="venue__body">
           <p className="mono">What we do</p>
@@ -43,7 +42,7 @@ export default function About() {
         </div>
       </section>
 
-      <Celebrity illustration={appearanceIllustration} />
+      <Celebrity photo={appearancePhoto} />
 
       <section className="section section--tight wrap">
         <Reveal className="news">
