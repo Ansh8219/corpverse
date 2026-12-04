@@ -91,6 +91,8 @@ export const events = [
       ['Includes', 'Jerseys, medals & trophies'],
     ],
     summary: 'Twenty-four corporate teams across two match days, competing for an AED 3,000 cash prize, with jerseys, medals and trophies for the winners.',
+    image: '/media/corpverse_insta/padel-cup-4-poster.webp',
+    video: '/media/corpverse_insta/AQOlSwxVgSHY4vpweoY1aFzg0gpCfkiIP_Z3iTG76Q67pVfSbG9z_wi1-XrD2MGUiGNvfbuSL83ORHqQOLQKfYWTNY-ytyPSc4h5-Vw.mp4',
   },
   {
     slug: 'padel-cup-3',

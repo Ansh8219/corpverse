@@ -28,7 +28,11 @@ export default function EventDetail() {
 
       <section className="detail wrap">
         <Reveal className="detail__media">
-          <Img src={e.image} alt={e.imageAlt || ''} className={e.image ? 'cover detail__poster' : 'cover'} label={e.edition} />
+          {e.video ? (
+            <video key={e.video} className="detail__video" src={e.video} poster={e.image} controls playsInline preload="none" aria-label={`${e.title} reel`} />
+          ) : (
+            <Img src={e.image} alt={e.imageAlt || ''} className={e.image ? 'cover detail__poster' : 'cover'} label={e.edition} />
+          )}
           {e.tag && <span className="detail__tag mono">{e.tag}</span>}
         </Reveal>
         <div className="detail__body">

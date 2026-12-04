@@ -191,6 +191,8 @@
 .event-card__link { display: flex; flex-direction: column; height: 100%; }
 .event-card__link:focus-visible { outline-offset: -3px; }
 .event-card__image { aspect-ratio: 16/10; overflow: hidden; }
+.event-card__image--video { background: var(--cv-ink); }
+.event-card__image--video .cover { object-fit: contain; }
 .event-card__image .cover { transition: transform .6s var(--cv-ease-out); }
 .event-card__link:is(:hover, :focus-visible) .cover { transform: scale(1.07); }
 .event-card__body {
@@ -253,7 +255,12 @@
   padding: clamp(1rem, 2vw, 2rem);
 }
 .internal-page .pillar h3 { font-size: clamp(1.5rem, 4vw, 3.3rem); margin: 0 0 .65rem; }
-.internal-page .pillar .lead { margin: 0; }
+.internal-page .pillar p,
+.internal-page .statement__k,
+.internal-page .venue__body > .mono,
+.internal-page .celeb__body > .mono,
+.internal-page .news > span { color: var(--cv-muted); }
+.internal-page .celeb__name .outline { -webkit-text-stroke-color: var(--ip-ink); }
 
 @media (max-width: 900px) {
   .event-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -320,3 +327,10 @@
 }
 .media-reels p { margin: .65rem 0 0; }
 .internal-page .detail__media .detail__poster { aspect-ratio: auto; object-fit: contain; }
+.detail__video {
+  display: block;
+  width: min(100%, 27rem);
+  aspect-ratio: 9 / 16;
+  margin-inline: auto;
+  background: var(--cv-ink);
+}
